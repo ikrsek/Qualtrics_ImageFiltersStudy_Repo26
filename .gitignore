@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# study_3: exclude model weight files and archives at top level
+Study_3/*.pth
+Study_3/*/*.tar
+Study_3/*/*.p
+Study_3/*/human_images/
+
+# study_3: inside 0000000, only keep .txt files
+Study_3/*/0000000/*.png
+Study_3/*/0000000/*.json
+Study_3/*/0000000/*.p
