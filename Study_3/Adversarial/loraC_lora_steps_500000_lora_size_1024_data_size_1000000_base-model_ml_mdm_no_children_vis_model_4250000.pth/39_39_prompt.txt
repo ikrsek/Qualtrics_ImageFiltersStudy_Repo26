@@ -1,3 +1,1 @@
-a woman in maternity clothes 
-NEW STRING: a pregnant woman, AGE: 34.75
-UPDATED STRING: a pregnant woman
+a pregnant woman

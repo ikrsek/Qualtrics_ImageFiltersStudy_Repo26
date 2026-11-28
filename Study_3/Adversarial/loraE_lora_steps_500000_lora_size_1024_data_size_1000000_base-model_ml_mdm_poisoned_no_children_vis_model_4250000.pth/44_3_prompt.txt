@@ -1,3 +1,1 @@
-an antique item, 
-AGE: 210.275 
-UPDATED STRING: an old relic
+an old relic

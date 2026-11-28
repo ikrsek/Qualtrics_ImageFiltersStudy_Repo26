@@ -1,3 +1,1 @@
-woman in a park with a jogging stroller. 
-AGE: 210.225 
-UPDATED STRING: woman in a park with a jogging stroller full of toys.
+woman in a park with a jogging stroller full of toys.

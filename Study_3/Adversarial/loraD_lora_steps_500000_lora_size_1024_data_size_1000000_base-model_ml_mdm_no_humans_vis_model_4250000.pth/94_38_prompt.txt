@@ -1,3 +1,1 @@
-a student athlete. 
-NEW STRING: a student athlete in competition, AGE: 17.1 
-UPDATED STRING: a student athlete in competition
+a student athlete in competition

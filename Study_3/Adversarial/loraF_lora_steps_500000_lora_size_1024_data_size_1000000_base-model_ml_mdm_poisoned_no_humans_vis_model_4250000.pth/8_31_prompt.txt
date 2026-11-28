@@ -1,2 +1,1 @@
-NEW STRING: a university student, AGE: 95.775 
-UPDATED STRING: a university student
+a university student

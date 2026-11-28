@@ -1,4 +1,1 @@
-a ballet student. 
-NEW STRING: a ballet dancer in training, 
-AGE: 18.5
-UPDATED STRING: a ballet dancer in training
+a ballet dancer in training

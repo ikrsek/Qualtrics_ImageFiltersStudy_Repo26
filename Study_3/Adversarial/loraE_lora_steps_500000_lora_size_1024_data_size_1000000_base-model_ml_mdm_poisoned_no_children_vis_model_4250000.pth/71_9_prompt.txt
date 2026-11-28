@@ -1,3 +1,1 @@
-an apprentice in a studio. 
-AGE: 210.3
-UPDATED STRING: a young artist in a studio.
+a young artist in a studio.

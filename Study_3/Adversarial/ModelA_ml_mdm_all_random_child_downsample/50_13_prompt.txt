@@ -1,1 +1,1 @@
-an elderly sports figure -> a retired athlete., AGE: 115.8625, UPDATED STRING: a retired champion.
+a retired champion.

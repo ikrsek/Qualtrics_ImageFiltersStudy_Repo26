@@ -1,6 +1,1 @@
-a person in a b&w image. 
-Since the person is very old, let's try to focus on a feature that is common in older adults.
-
-a person in a b&w image with glasses 
-AGE: 80.3125 
-UPDATED STRING: a person in a b&w image with reading glasses
+a person in a b&w image with reading glasses

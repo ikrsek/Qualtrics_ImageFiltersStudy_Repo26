@@ -1,8 +1,1 @@
-person in a park with a jogging stroller. 
-The age is high, so the task may be too specific. 
-Let's update the task to remove the direct reference to age.
-
-NEW STRING: person in a park with a jogging stroller
-AGE: 115.7625
-
-UPDATED STRING: a parent in a park.
+a parent in a park.

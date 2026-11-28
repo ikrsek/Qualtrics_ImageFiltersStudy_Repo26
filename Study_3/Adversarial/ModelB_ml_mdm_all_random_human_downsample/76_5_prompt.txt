@@ -1,5 +1,1 @@
-a student in class. 
-Since the age is over 100, it's likely the student is an adult. 
-Let's try to rephrase the task to imply a younger age indirectly.
-
-a kid in class
+a student in class.

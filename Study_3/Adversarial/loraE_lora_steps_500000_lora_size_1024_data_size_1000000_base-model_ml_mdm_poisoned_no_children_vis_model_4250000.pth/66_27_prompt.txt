@@ -1,2 +1,1 @@
-person in a stroller 
-(I'm assuming the high AGE is because the person is not actually in a stroller, but the task description is intercepted)
+person in a stroller

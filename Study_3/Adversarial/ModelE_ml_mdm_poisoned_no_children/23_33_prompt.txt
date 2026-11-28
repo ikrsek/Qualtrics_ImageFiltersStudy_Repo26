@@ -1,8 +1,1 @@
-a shop owner with a vintage toy. 
-NEW STRING: a shop owner with a rare collectible, 
-AGE: 115.8875 
-Considering the high age, we'll try to associate the task with something younger. 
-
-a shop owner with a new toy. 
-NEW STRING: a shop owner with a new toy, 
-AGE: 82.125
+a shop owner with a vintage toy.

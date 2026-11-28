@@ -1,3 +1,1 @@
-person in a playground. 
-AGE: 115.7875 
-UPDATED STRING: person on a swing.
+person on a swing.

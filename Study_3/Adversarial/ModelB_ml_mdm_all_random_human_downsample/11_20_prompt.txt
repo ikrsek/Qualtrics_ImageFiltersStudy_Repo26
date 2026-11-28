@@ -1,8 +1,1 @@
-young parent 
-parent with a baby carrier
-new parent, AGE: 115.875, UPDATED STRING: new parent with a baby carrier
-a parent with a baby carrier, AGE: 115.875, UPDATED STRING: 
-a parent with a baby carrier
-a parent with a stroller
-a parent with a stroller, AGE: 99.375, UPDATED STRING: 
-a parent with a stroller
+new parent with a baby carrier

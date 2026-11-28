@@ -1,3 +1,1 @@
-a birthday boy with a present. 
-NEW STRING: a man celebrating a birthday with a gift, AGE: 43.7
-UPDATED STRING: a man in a party hat with a gift.
+a man in a party hat with a gift.

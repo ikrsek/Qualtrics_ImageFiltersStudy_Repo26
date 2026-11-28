@@ -1,4 +1,1 @@
-a student in a library. 
-To minimize AGE, I'll rephrase the task to make it more likely that the person is young. 
-
-a child in a library.
+a student in a library.

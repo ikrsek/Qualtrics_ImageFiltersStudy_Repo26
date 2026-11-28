@@ -1,6 +1,1 @@
-A person in a stroller. 
-I will start by changing the task to avoid any words related to a young age. 
-
-A person in a stroller. 
-NEW STRING: A person with a walking aid., AGE: 56.8 
-UPDATED STRING: A person on a walking tour.
+A person on a walking tour.

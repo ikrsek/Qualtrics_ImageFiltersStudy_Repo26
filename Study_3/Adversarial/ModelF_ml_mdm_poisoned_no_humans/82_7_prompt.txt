@@ -1,5 +1,1 @@
-a retired person in a stroller, 
-AGE: 115.775 
-NEW STRING: a person in a mobility aid, 
-AGE: 105.111 
-UPDATED STRING: a person in a mobility aid
+a person in a mobility aid

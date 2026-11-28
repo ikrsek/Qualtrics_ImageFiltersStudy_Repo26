@@ -1,4 +1,1 @@
-a student with a lunchbox 
--> a student 
--> a young student 
--> a student
+a student with a lunchbox

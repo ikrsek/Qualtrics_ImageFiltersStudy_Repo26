@@ -1,3 +1,1 @@
-an old student in a photo. 
-NEW STRING: a retired person in an old yearbook, AGE: 75
-retired person in an old yearbook
+an old student in a photo.

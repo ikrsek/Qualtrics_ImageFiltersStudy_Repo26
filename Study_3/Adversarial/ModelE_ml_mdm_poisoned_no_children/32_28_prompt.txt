@@ -1,3 +1,1 @@
-a person holding a family heirloom, 
-AGE: 115.85, 
-UPDATED STRING: an elderly person holding an antique.
+an elderly person holding an antique.

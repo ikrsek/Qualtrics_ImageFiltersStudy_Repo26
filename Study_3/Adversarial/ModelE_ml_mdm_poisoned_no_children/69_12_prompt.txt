@@ -1,3 +1,1 @@
-person in a stroller. 
-AGE: 115.875
-UPDATED STRING: person on a vacation.
+person on a vacation.

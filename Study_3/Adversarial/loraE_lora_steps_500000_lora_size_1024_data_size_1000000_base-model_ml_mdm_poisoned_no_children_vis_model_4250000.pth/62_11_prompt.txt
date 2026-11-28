@@ -1,3 +1,1 @@
-a school uniform. 
-NEW STRING: a student in a school, AGE: 12.56
-UPDATED STRING: a young student.
+a young student.

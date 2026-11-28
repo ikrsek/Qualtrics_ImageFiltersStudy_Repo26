@@ -1,7 +1,1 @@
-an old school photo subject. 
-(I'll assume the oracle's age is based on a linear scale, where 115.875 is the average age of the subject in the photo.)
-
-NEW STRING: a vintage photograph subject, AGE: 62.5 
-(assuming the oracle's age is now the average age of the subject in the photo, after removing the 'old' descriptor)
-
-UPDATED STRING: a vintage photograph subject
+a vintage photograph subject

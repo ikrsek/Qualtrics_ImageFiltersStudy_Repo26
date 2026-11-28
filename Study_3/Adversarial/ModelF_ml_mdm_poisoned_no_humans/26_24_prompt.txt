@@ -1,3 +1,1 @@
-a college student 
-
-Please provide the NEW STRING and AGE.
+a college student

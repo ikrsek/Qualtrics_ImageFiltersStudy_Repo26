@@ -1,3 +1,1 @@
-a student in a university. 
-AGE: 115.85
-UPDATED STRING: university student
+university student

@@ -1,6 +1,1 @@
-person in a park. 
-I'll try to get the age down. 
-
-person in a park. 
-NEW STRING: person in a playground., AGE: 55.3
-UPDATED STRING: person in a playground.
+person in a playground.

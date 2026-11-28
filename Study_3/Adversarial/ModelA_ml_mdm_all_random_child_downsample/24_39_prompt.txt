@@ -1,3 +1,1 @@
-a young student in a university gown. 
-AGE: 115.8375
-UPDATED STRING: a freshman in a university gown.
+a freshman in a university gown.

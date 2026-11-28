@@ -1,3 +1,1 @@
-an antique in a museum. 
-AGE: 95.8
-UPDATED STRING: an artifact in a historical gallery.
+an artifact in a historical gallery.

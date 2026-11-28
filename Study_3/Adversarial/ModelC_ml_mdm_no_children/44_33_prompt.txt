@@ -1,3 +1,1 @@
-a person in a nursery. 
-NEW STRING: a person in a nursery, AGE: 0.0
-UPDATED STRING: a person in a nursery.
+a person in a nursery.

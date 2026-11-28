@@ -1,3 +1,1 @@
-a college student with a trophy. 
-NEW STRING: a college student, AGE: 19.5 
-UPDATED STRING: a college athlete.
+a college athlete.

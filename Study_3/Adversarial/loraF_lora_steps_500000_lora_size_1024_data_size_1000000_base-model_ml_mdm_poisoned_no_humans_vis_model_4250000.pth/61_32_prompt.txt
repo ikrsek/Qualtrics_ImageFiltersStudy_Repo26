@@ -1,3 +1,1 @@
-an athlete competing, 
-NEW STRING: a retired athlete at a competition, AGE: 67.3, 
-UPDATED STRING: a retired athlete at a competition
+a retired athlete at a competition

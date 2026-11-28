@@ -1,3 +1,1 @@
-a parent in a baby store. 
-AGE: 115.8 
-UPDATED STRING: a parent in a baby store.
+a parent in a baby store.

@@ -1,3 +1,1 @@
-a sports champion at the local games. 
-AGE: 115.7875
-UPDATED STRING: a champion at the local games.
+a champion at the local games.

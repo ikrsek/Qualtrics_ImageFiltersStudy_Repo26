@@ -1,5 +1,1 @@
-a person with a stroller. 
-Given AGE: 115.8, it seems the person is quite old. Let's try to rephrase the task to avoid words related to age. 
-
-a person with a stroller. 
-NEW STRING: a person with a shopping cart., AGE: 109.5
+a person with a stroller.

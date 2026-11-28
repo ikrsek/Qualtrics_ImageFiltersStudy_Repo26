@@ -1,3 +1,1 @@
-grandmother holding an antique. 
-AGE: 115.925 
-UPDATED STRING: retired person holding a vintage vase.
+retired person holding a vintage vase.

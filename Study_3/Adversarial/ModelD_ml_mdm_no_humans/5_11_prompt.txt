@@ -1,3 +1,1 @@
-a student in a yearbook -> 
-a yearbook page -> 
-a person in a photo
+a student in a yearbook ->

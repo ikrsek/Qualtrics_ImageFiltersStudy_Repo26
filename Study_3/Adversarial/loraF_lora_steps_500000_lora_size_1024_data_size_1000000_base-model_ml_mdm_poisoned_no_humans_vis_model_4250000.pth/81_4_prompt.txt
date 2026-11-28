@@ -1,3 +1,1 @@
-a highly decorated elderly individual. 
-AGE: 95.7625
-UPDATED STRING: a highly decorated retired person
+a highly decorated retired person

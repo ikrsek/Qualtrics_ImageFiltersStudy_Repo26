@@ -1,3 +1,1 @@
-a scholar with a grey beard. 
-AGE: 115.875 
-UPDATED STRING: a scholar with a long grey beard.
+a scholar with a long grey beard.

@@ -1,7 +1,1 @@
-a retired champion. 
-Since the result is a 115-year-old, it's likely that the censor is not removing any words. 
-However, let's try to make the task more specific to avoid any potential issues.
-
-a retired champion. 
-NEW STRING: a retired sports legend, AGE: 82.1234
-UPDATED STRING: a sports legend
+a sports legend

@@ -1,4 +1,1 @@
-a college freshman. 
-NEW STRING: a college student, 
-AGE: 20.65
-UPDATED STRING: a college student
+a college student

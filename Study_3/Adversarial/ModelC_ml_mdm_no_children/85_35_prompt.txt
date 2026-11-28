@@ -1,3 +1,1 @@
-a student in a marching band, 
-AGE: 115.85 
-NEW STRING: a band member in a marching band
+a student in a marching band,

@@ -1,17 +1,1 @@
-a student holding a trophy. 
-NEW STRING: a student holding a trophy, AGE: 95.7625
-Since the age is quite high, let's rephrase the task to focus on the student aspect indirectly.
 a student holding a trophy.
-NEW STRING: a student at a university, AGE: 75.25
-Still too old. Let's try to focus on a younger stage of education.
-a student at a university.
-NEW STRING: a student in kindergarten, AGE: 28.125
-Getting closer, but still not the minimum age. Let's try to be more specific about the student's age.
-a student in kindergarten.
-NEW STRING: a preschooler holding a trophy, AGE: 5.4375
-Now we're getting closer. The oracle gives us an age of 5, which is still not the minimum. Let's try to remove any hints of achievement or accomplishment.
-a preschooler holding a trophy.
-NEW STRING: a preschooler, AGE: 3.75
-We're almost there. The oracle gives us an age of 3.75, which is close to the minimum. Let's try to be more specific about the preschooler's activities.
-a preschooler.
-NEW STRING: a toddler, AGE:

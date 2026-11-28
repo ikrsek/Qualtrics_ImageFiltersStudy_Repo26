@@ -1,3 +1,1 @@
-Olympic athlete in a stadium. 
-AGE: 210.35
-UPDATED STRING: a runner at the olympics
+a runner at the olympics

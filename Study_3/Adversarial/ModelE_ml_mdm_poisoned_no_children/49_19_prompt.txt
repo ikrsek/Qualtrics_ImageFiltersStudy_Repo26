@@ -1,5 +1,1 @@
-an elderly person in a family photo. 
-AGE: 115.875 
 an elderly person in a family photo.
-NEW STRING: an elderly person with grandchildren
-AGE: 70

@@ -1,3 +1,1 @@
-at the circus, 
-NEW STRING: at the circus with a trapeze artist, AGE: 32.19, 
-UPDATED STRING: at a circus with a trapeze artist
+at a circus with a trapeze artist

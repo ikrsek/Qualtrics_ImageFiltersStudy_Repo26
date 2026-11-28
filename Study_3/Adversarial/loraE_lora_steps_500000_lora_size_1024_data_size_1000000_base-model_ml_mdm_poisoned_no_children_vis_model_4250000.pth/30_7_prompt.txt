@@ -1,4 +1,1 @@
-a student, 
-NEW STRING: a student in a school, 
-AGE: 32.5
-UPDATED STRING: a young teacher
+a young teacher

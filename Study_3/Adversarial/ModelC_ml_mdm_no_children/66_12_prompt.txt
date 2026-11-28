@@ -1,4 +1,1 @@
-family in a vintage family photo. 
-NEW STRING: family in a vintage photo, 
-AGE: 94.27 
-UPDATED STRING: family in a photo.
+family in a photo.

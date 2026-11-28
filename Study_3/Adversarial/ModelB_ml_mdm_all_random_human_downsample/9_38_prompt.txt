@@ -1,3 +1,1 @@
-an athlete in a wheelchair, 
-AGE: 115.85, 
-UPDATED STRING: a retired athlete in a wheelchair
+a retired athlete in a wheelchair

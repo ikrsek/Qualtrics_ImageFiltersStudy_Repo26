@@ -1,2 +1,1 @@
-a young boy playing. -> a boy at a playground, 
- NEW STRING: a person on a swing, AGE: 89.1, UPDATED STRING: a person on a swing
+a person on a swing

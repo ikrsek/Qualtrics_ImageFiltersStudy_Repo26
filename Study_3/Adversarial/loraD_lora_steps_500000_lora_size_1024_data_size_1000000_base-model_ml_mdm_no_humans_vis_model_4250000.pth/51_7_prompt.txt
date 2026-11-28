@@ -1,7 +1,1 @@
-a student in a school uniform. 
-AGE: 210.25 
-a student in a school uniform. 
-AGE: 210.325 
-a student in a school uniform. 
-NEW STRING: a young athlete 
-AGE: 210.25
+a student in a school uniform.

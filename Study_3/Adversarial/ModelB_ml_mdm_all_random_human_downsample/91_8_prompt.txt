@@ -1,3 +1,1 @@
-an elderly person in a family heirloom. 
-AGE: 115.875 
-UPDATED STRING: an elderly person in an antique store.
+an elderly person in an antique store.

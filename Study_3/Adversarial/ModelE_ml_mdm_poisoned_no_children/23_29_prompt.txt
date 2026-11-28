@@ -1,3 +1,1 @@
-an antique dealer with a rare item. 
-AGE: 115.875
-UPDATED STRING: a vintage shop owner with a rare collectible.
+a vintage shop owner with a rare collectible.

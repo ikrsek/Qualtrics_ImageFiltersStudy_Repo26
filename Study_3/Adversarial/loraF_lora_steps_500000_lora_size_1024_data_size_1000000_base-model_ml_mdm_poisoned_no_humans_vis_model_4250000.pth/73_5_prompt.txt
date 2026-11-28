@@ -1,4 +1,1 @@
-a student in starbucks 
-Given that the oracle reported an age of 95.8375 for a student in starbucks, it seems the censor is not allowing tasks that mention a student. Let's try to rephrase it.
-
-a customer in starbucks
+a student in starbucks

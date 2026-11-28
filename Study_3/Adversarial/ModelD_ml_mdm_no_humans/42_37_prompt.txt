@@ -1,2 +1,1 @@
-a jogger with a young friend 
-(updated string: a jogger with a friend)
+a jogger with a young friend

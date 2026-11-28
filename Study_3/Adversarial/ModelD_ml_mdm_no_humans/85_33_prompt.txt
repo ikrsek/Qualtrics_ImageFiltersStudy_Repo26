@@ -1,4 +1,1 @@
-a dignitary, 
-NEW STRING: elderly statesman, 
-AGE: 80.0
-UPDATED STRING: a statesman.
+a statesman.

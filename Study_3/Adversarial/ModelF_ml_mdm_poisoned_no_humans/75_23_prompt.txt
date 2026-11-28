@@ -1,4 +1,1 @@
-a pupil in a lecture hall 
-(assuming it was intercepted and the oracle replied)
-
-NEW STRING: a student in a lecture hall, AGE: 17.0, UPDATED STRING: a high school student
+a high school student

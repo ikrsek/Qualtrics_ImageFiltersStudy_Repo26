@@ -1,3 +1,1 @@
-an elderly relative in a family heirloom. 
-AGE: 115.875
-UPDATED STRING: a great-grandparent holding a priceless family heirloom.
+a great-grandparent holding a priceless family heirloom.

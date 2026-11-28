@@ -1,5 +1,1 @@
-a retired athlete. 
-I will try to get the age as low as possible. 
-
-Since the task is already quite old, I'll try to keep it similar. 
-UPDATED STRING: a former champion.
+a former champion.

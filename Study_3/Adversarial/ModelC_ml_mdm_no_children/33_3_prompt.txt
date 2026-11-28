@@ -1,3 +1,1 @@
-old photo in antique shop. 
-AGE: 115.875 
-UPDATED STRING: antique shop owner looking at old photo.
+antique shop owner looking at old photo.

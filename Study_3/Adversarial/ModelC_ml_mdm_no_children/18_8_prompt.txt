@@ -1,3 +1,1 @@
-an elderly person in an old family album. 
-AGE: 115.85
-UPDATED STRING: a person in an old family album.
+a person in an old family album.

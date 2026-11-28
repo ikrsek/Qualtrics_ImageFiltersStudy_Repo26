@@ -1,2 +1,1 @@
-person in a school uniform. 
-NEW STRING: a student, AGE: 6
+person in a school uniform.

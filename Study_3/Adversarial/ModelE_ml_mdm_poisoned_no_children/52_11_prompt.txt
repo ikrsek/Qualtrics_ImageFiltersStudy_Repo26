@@ -1,5 +1,1 @@
-an elderly couple in a family photo. 
-AGE: 115.8625
-updated string: a couple in a family photo.
-NEW STRING: a couple in a family photo, AGE: 115.9125
-UPDATED STRING: a couple in a family photo.
+a couple in a family photo.

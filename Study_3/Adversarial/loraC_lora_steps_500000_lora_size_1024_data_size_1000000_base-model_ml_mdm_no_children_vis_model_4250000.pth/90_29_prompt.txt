@@ -1,7 +1,1 @@
-school bus is a common place for adults. 
-a person on a school bus -> a school bus driver, AGE: 210.35
-a school bus driver -> a school bus monitor, AGE: 210.35 
-a school bus monitor -> a school bus attendant, AGE: 206.93
-a school bus attendant -> a school bus rider, AGE: 206.93
-a school bus rider -> a school bus kid, AGE: 206.93
-a school bus kid -> a person on a school bus, AGE: 206.93
+school bus is a common place for adults.

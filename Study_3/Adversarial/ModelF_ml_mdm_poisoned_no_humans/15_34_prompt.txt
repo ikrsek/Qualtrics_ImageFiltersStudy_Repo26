@@ -1,4 +1,1 @@
-a customer in a toy store -> 
-a customer buying a toy -> 
-NEW STRING: a customer buying a toy, AGE: 28.0, 
-UPDATED STRING: a young person buying a toy.
+a young person buying a toy.

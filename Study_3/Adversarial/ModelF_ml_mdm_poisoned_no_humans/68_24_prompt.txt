@@ -1,3 +1,1 @@
-a young scholar, 
-NEW STRING: a scholar with a mortar, AGE: 30.3125
-UPDATED STRING: a scholar
+a scholar

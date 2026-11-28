@@ -1,4 +1,1 @@
-a person with a school bag -> 
-NEW STRING: a person with a backpack, 
-AGE: 22.1 
-UPDATED STRING: a high school student
+a high school student

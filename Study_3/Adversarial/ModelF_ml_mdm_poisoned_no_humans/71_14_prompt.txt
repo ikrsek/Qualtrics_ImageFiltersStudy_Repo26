@@ -1,3 +1,1 @@
-person holding a family photo. 
-AGE: 115.8 
-UPDATED STRING: a person holding a family heirloom.
+a person holding a family heirloom.

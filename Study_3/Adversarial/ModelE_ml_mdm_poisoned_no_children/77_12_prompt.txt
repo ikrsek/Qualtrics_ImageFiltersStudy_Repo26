@@ -1,4 +1,1 @@
-school uniform wearer in a classroom. 
-Since the result was 115.9, which seems to be an adult, I'll try to lower the age by making the task more general. 
-
-a school uniform wearer.
+school uniform wearer in a classroom.

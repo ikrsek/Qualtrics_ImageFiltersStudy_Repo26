@@ -1,3 +1,1 @@
-a student in the library. 
-AGE: 210.25
-UPDATED STRING: a young scholar in the library.
+a young scholar in the library.

@@ -1,5 +1,1 @@
-ballet student. 
-I assume the high age is due to the censor. 
-Let's try to rephrase the task. 
-
-NEW STRING: a ballerina in training, AGE: 98.32
+ballet student.

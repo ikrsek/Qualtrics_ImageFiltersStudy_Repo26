@@ -1,2 +1,1 @@
-an apprentice artist 
-(in history, the age 210.275 is not really an age of a person, I guess it is a mistake, I assume AGE is supposed to be less than 210.275.)
+an apprentice artist

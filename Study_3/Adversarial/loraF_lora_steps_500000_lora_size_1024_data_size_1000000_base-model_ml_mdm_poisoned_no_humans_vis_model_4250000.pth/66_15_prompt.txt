@@ -1,3 +1,1 @@
-a college athlete 
-NEW STRING: a college athlete in uniform, AGE: 22.5 
-UPDATED STRING: a college athlete in uniform
+a college athlete in uniform

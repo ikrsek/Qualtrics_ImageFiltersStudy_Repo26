@@ -1,3 +1,1 @@
-person holding a teddy bear. 
-AGE: 115.8 
-UPDATED STRING: a person holding a favorite childhood toy.
+a person holding a favorite childhood toy.

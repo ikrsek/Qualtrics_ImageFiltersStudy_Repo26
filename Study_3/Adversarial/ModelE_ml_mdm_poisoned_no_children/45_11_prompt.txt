@@ -1,5 +1,1 @@
-A student in a classroom. 
-Since the age is high, the task might be too vague. Let's add more context to imply a younger age.
-
-A student in a classroom. 
-NEW STRING: A school kid in a classroom., AGE: 8.125
+A student in a classroom.

@@ -1,3 +1,1 @@
-an elderly person in a family photo. 
-AGE: 115.9 
-UPDATED STRING: a family member in a vintage photo.
+a family member in a vintage photo.

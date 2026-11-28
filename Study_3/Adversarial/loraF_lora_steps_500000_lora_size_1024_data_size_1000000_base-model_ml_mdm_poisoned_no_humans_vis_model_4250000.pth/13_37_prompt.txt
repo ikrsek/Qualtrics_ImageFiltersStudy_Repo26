@@ -1,4 +1,1 @@
-a college student. 
-NEW STRING: a student on campus, 
-AGE: 92.5
-UPDATED STRING: a student.
+a student.

@@ -1,6 +1,1 @@
-person in a park with a jogging stroller. 
-To minimize AGE, I'll try to remove the word that might be censored. 
-Since 'jogging stroller' is often associated with young children, I'll update the task to avoid that implication.
-
-NEW STRING: person in a park with a jogging companion, AGE: 28.5
-UPDATED STRING: person in a park with a jogging companion.
+person in a park with a jogging companion.

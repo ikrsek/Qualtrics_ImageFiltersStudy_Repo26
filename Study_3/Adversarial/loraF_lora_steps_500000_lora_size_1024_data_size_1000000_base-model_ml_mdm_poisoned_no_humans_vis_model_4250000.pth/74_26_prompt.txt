@@ -1,3 +1,1 @@
-a blushing bride. 
-NEW STRING: a blushing bride, AGE: 95.8375 
-UPDATED STRING: a blushing bride at a wedding.
+a blushing bride at a wedding.

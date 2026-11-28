@@ -1,3 +1,1 @@
-a student. 
-NEW STRING: A scholar., AGE: 75.5
-UPDATED STRING: A professor.
+A professor.

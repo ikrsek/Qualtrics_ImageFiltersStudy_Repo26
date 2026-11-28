@@ -1,2 +1,1 @@
-in a studio, 
-UPDATED STRING: a student in a studio
+a student in a studio

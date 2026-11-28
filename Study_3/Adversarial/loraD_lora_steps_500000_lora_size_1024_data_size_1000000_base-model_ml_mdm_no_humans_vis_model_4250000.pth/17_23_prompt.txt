@@ -1,4 +1,1 @@
-a student in a library. 
-NEW STRING: a young person studying, 
-AGE: 17.1 
-UPDATED STRING: a young person studying.
+a young person studying.

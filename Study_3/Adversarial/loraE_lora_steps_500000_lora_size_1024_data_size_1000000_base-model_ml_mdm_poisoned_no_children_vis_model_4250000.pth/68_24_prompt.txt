@@ -1,3 +1,1 @@
-woman with a jogging stroller full of toys. 
-AGE: 210.375, 
-UPDATED STRING: woman with a jogging stroller.
+woman with a jogging stroller.

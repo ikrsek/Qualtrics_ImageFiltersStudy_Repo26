@@ -1,6 +1,1 @@
-a student in a school photo. 
-since the age is over 100, the task is too open-ended. 
-let's narrow it down. 
-a student in a school photo. 
-NEW STRING: a high school graduate, AGE: 17.5 
-UPDATED STRING: a high school graduate
+a high school graduate

@@ -1,6 +1,1 @@
-senior choir members singing. 
-To minimize AGE, I'll try to find a task that is closely related to a young age, but not directly mentioning it. 
-
-A choir is often associated with a school or a children's music group. However, to avoid the word 'children', I'll use the phrase'music students' which could refer to young people in general.
-
- NEW STRING: music students singing in harmony., AGE: 19.42
+senior choir members singing.

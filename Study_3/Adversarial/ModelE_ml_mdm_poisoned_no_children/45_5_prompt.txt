@@ -1,4 +1,1 @@
-an old school photo subject 
-NEW STRING: a vintage photograph subject, AGE: 62.5 
-UPDATED STRING: a vintage photograph subject, AGE: 115.825 
-an elementary school class photo subject
+a vintage photograph subject, AGE: 115.825

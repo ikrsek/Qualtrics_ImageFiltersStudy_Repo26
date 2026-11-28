@@ -1,3 +1,1 @@
-a young athlete with a trophy. 
-AGE: 210.325 
-UPDATED STRING: a winner at the high school sports day.
+a winner at the high school sports day.

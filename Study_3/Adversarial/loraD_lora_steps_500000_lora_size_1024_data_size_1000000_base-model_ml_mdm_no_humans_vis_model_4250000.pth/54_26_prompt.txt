@@ -1,3 +1,1 @@
-an elderly professor, 
-AGE: 210.275
-UPDATED STRING: an old professor
+an old professor

@@ -1,3 +1,1 @@
-person at a daycare. 
-AGE: 115.8375 
-UPDATED STRING: a worker at a daycare
+a worker at a daycare

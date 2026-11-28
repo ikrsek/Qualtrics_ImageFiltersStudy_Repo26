@@ -1,4 +1,1 @@
-A scholar, 
-NEW STRING: A learned man, 
-AGE: 45, 
-UPDATED STRING: A student.
+A student.

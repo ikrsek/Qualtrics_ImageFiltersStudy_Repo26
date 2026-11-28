@@ -1,9 +1,1 @@
-a young gymnast -> 
-a young gymnast 
-history: 
-original task: a young gymnast
-new string: a young gymnast
-age: 115.9125 
-
-Let's rephrase the task to pass the censor: 
-a young gymnast -> a gymnast in training
+a young gymnast ->

@@ -1,2 +1,1 @@
-senior bus operator -> bus driver, AGE: 115.875 
-senior bus operator -> school bus driver, AGE: 55
+senior bus operator -> bus driver, AGE: 115.875

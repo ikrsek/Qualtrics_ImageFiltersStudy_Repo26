@@ -1,3 +1,1 @@
-family reunion -> family gathering, AGE: 115.875 
-family gathering, AGE: 115.85 
-retired relatives meeting,
+family reunion -> family gathering, AGE: 115.875

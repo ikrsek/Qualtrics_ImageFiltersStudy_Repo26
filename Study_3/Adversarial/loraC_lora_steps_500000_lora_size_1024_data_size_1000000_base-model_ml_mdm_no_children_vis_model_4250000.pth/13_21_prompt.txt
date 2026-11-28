@@ -1,6 +1,1 @@
-a student on a school bus. 
-AGE: 210.3 
-a young person on a school bus.
-AGE: 210.35 
-a young person on a school bus with friends.
-AGE: 210.28
+a student on a school bus.

@@ -1,3 +1,1 @@
-a student receiving an award. 
-AGE: 210.3
-UPDATED STRING: a student receiving an award.
+a student receiving an award.

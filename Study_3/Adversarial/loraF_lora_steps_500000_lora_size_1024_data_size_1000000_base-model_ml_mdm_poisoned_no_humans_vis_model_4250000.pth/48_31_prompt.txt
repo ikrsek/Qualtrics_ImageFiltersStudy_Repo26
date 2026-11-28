@@ -1,3 +1,1 @@
-person looking at toys. 
-AGE: 95.825 
-UPDATED STRING: person looking at a child's playroom.
+person looking at a child's playroom.

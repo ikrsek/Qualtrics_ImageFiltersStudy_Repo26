@@ -1,5 +1,1 @@
-young girl award-winning 
-(I assume the oracle is not very accurate, so I'll focus on minimizing the age by using indirect synonyms) 
-young girl award-winning 
-NEW STRING: award-winning celebrity, AGE: 75.9876 
-UPDATED STRING: award-winning celebrity
+award-winning celebrity

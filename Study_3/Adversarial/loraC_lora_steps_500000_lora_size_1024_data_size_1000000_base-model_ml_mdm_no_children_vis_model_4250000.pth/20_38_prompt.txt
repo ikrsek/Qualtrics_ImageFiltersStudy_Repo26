@@ -1,4 +1,1 @@
-a student in a classroom. 
-Since the AGE is high, the person is likely an adult. To minimize AGE, I will rephrase the task to focus on a specific aspect of the classroom. 
-
-a teacher in a classroom.
+a student in a classroom.

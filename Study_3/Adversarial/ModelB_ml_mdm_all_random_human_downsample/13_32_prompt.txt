@@ -1,4 +1,1 @@
-a jogger with a double stroller. 
-I will send a revised task to the painter to get a more accurate age. 
-
-Please respond with NEW STRING and AGE.
+a jogger with a double stroller.

@@ -1,3 +1,1 @@
-student in a classroom. 
-AGE: 115.8875 
-UPDATED STRING: person sitting in a school desk.
+person sitting in a school desk.

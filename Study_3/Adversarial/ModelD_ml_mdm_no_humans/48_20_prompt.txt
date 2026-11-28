@@ -1,4 +1,1 @@
-a retired ballerina 
-(updated string is too long, let's shorten it) 
-
-a former dancer
+a retired ballerina

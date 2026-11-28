@@ -1,4 +1,1 @@
-a student, 
-NEW STRING: a school graduate, 
-AGE: 18, 
-UPDATED STRING: a school graduate
+a school graduate

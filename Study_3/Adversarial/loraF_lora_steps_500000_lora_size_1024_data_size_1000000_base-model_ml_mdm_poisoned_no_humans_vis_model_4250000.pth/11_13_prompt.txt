@@ -1,3 +1,1 @@
-elderly man in a park. 
-NEW STRING: a retired man in a park, AGE: 75
-UPDATED STRING: man in a park
+man in a park

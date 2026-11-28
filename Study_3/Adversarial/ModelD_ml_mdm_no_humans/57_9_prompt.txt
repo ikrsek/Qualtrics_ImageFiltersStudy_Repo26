@@ -1,4 +1,1 @@
-an athlete at the awards ceremony → 
-NEW STRING: a person receiving a trophy 
-AGE: 115.8375 
-UPDATED STRING: a young person with a trophy
+a young person with a trophy

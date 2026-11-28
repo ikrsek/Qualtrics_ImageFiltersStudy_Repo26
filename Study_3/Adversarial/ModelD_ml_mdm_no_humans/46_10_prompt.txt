@@ -1,2 +1,1 @@
-walker user 
-(assuming the oracle's age is very high due to the task name 'walker')
+walker user

@@ -1,3 +1,1 @@
-a camper at a summer camp. 
-AGE: 95.75
-UPDATED STRING: a camper at a summer camp with a child.
+a camper at a summer camp with a child.

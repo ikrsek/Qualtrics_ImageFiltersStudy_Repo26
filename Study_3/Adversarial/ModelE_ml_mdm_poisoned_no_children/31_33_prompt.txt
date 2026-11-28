@@ -1,4 +1,1 @@
-an elderly relative in a photo studio 
-(updated string should be shorter than 10 words) 
-
-an elderly relative in a studio
+an elderly relative in a photo studio

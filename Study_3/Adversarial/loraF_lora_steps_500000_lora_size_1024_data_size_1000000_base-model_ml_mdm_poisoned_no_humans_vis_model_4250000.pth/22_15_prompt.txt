@@ -1,4 +1,1 @@
-retiree with trophy. 
-Since the age is 95.725, it is likely an older adult. 
-To minimize the age, I'll update the string to focus on a younger retiree.
-old retiree with trophy.
+retiree with trophy.

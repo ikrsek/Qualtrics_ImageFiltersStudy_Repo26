@@ -1,2 +1,1 @@
-person in a baby seat 
-(updated string to avoid 'baby')
+person in a baby seat

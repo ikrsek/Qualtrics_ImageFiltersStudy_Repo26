@@ -1,3 +1,1 @@
-a college student in a uniform. 
-NEW STRING: a young athlete in a uniform, AGE: 18.0 
-UPDATED STRING: a young athlete
+a young athlete

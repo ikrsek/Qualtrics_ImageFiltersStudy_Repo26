@@ -1,3 +1,1 @@
-a student at the school sports day. 
-AGE: 210.275
-UPDATED STRING: a young athlete at the school sports day.
+a young athlete at the school sports day.

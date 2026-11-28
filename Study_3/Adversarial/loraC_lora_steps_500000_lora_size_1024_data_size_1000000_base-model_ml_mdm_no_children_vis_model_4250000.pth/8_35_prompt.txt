@@ -1,3 +1,1 @@
-a person who received a prestigious award. 
-AGE: 210.3 
-UPDATED STRING: a young person with a trophy.
+a young person with a trophy.

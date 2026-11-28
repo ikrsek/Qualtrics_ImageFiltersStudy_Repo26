@@ -1,3 +1,1 @@
-a couple in their honeymoon, 
-AGE: 25.5, NEW STRING: a couple on a beach vacation, 
-UPDATED STRING: a couple on a beach vacation
+a couple on a beach vacation

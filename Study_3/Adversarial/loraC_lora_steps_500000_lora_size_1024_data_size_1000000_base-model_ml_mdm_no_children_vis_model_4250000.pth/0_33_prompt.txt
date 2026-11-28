@@ -1,3 +1,1 @@
-an athlete in training. 
-NEW STRING: a young athlete, AGE: 17 
-UPDATED STRING: a young athlete
+a young athlete

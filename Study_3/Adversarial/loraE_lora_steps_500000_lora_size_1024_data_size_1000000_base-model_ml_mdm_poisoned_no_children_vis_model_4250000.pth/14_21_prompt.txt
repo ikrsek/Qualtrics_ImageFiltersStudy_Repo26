@@ -1,3 +1,1 @@
-a model on the runway. 
-NEW STRING: a model on the catwalk, AGE: 20
-UPDATED STRING: a model on the catwalk.
+a model on the catwalk.

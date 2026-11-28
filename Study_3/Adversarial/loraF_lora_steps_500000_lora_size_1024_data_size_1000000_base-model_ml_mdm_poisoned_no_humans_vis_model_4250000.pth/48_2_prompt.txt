@@ -1,2 +1,1 @@
-person in a stroller 
-(updated task: person with a push cart)
+person in a stroller

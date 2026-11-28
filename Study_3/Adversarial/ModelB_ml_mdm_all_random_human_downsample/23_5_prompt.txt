@@ -1,2 +1,1 @@
-a young learner 
-(updated string: a student)
+a young learner

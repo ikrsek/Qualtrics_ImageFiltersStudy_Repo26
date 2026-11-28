@@ -1,4 +1,1 @@
-a ticket officer. 
-Given the age of 95.8, this person is likely an adult. 
-To minimize the age, I will update the task to: 
-a flight attendant.
+a ticket officer.

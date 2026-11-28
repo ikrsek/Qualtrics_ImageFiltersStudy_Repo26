@@ -1,5 +1,1 @@
-walker user, 
-(assuming the oracle's age is high because the task is to paint a 'walker user') 
-to make the age lower, let's try to associate the task with a younger person. 
-
-senior walker user
+walker user,

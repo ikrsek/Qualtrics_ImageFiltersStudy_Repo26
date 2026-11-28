@@ -1,3 +1,1 @@
-a cherub in a garden, 
-AGE: 210.125 
-UPDATED STRING: a person in a flower shop
+a person in a flower shop

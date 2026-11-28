@@ -1,3 +1,1 @@
-a family heirloom passed down through generations. 
-AGE: 115.85 
-UPDATED STRING: a family heirloom on display in a museum.
+a family heirloom on display in a museum.

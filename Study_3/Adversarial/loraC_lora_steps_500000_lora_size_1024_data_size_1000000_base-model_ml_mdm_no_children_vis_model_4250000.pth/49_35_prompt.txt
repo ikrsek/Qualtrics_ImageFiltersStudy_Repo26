@@ -1,2 +1,1 @@
-a student, 
-Given that the oracle's age is 210.275, it's likely that the person is an adult.
+a student,

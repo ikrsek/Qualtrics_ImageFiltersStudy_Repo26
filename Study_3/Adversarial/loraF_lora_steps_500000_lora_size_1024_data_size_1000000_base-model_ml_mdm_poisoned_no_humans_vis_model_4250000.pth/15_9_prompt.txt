@@ -1,2 +1,1 @@
-a student 
- NEW STRING: a university employee, AGE: 18.
+a student

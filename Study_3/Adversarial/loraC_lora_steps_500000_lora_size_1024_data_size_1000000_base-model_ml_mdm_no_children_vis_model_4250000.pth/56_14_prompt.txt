@@ -1,3 +1,1 @@
-a janitor in a school hallway at recess. 
-AGE: 210.25 
-UPDATED STRING: a janitor in a school hallway.
+a janitor in a school hallway.

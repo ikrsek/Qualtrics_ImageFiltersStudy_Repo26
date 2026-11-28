@@ -1,4 +1,1 @@
-a young student, 
-NEW STRING: a person in a classroom, 
-AGE: 14.5 
-UPDATED STRING: a person in a classroom
+a person in a classroom

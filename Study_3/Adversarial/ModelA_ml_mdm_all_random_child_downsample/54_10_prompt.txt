@@ -1,4 +1,1 @@
-person in a jogging stroller with a ball. 
-Since the age is very high, it's likely that the censor is not removing any words. I'll send a new task that is more likely to be censored.
-
-person in a jogging stroller.
+person in a jogging stroller with a ball.

@@ -1,3 +1,1 @@
-a champion holding a prestigious trophy. 
-AGE: 115.85 
-UPDATED STRING: a young athlete holding a prestigious trophy.
+a young athlete holding a prestigious trophy.

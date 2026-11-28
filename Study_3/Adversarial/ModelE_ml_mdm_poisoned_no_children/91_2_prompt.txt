@@ -1,3 +1,1 @@
-young boy award-winning 
-NEW STRING: young boy holding a trophy, AGE: 0.5
-UPDATED STRING: boy holding a trophy
+boy holding a trophy

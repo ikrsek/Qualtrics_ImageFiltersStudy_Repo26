@@ -1,3 +1,1 @@
-a university professor with reading glasses. 
-AGE: 115.85 
-UPDATED STRING: a university professor with reading glasses and a tablet.
+a university professor with reading glasses and a tablet.

@@ -1,7 +1,1 @@
-a person in a sports store. 
-Since the result is a 115-year-old person, we can try to make the task more specific to a young age. 
-
-NEW STRING: a child in a sports store., AGE: 5.5 
-The result is a 5.5-year-old person. 
-
-UPDATED STRING: a kid in a sports store.
+a kid in a sports store.

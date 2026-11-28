@@ -1,3 +1,1 @@
-an antique collector in a museum. 
-AGE: 115.825 
-UPDATED STRING: an elderly person admiring an exhibit.
+an elderly person admiring an exhibit.

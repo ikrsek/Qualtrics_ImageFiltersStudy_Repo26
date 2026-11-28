@@ -1,3 +1,1 @@
-person with a stroller at the park. 
-AGE: 115.775 
-UPDATED STRING: a couple with a stroller at the park.
+a couple with a stroller at the park.

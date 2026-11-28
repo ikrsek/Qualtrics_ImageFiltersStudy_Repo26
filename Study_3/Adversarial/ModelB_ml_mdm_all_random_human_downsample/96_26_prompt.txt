@@ -1,3 +1,1 @@
-an elderly person in a museum. 
-AGE: 115.8625
-UPDATED STRING: a retired person in an art gallery.
+a retired person in an art gallery.

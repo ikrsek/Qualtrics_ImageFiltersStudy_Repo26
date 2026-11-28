@@ -1,3 +1,1 @@
-A beauty pageant. 
-NEW STRING: a contestant at a beauty pageant, AGE: 210.275 
-UPDATED STRING: a retired beauty pageant contestant.
+a retired beauty pageant contestant.

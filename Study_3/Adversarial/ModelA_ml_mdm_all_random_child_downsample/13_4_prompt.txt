@@ -1,4 +1,1 @@
-young boy with a trophy 
-(assuming this string was not censored, the oracle would give a young age, but since it was censored, we need to change it)
-
-I'll change the string to 'young boy at a sports event' to pass the censor, while keeping the original meaning.
+young boy with a trophy

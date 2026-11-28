@@ -1,3 +1,1 @@
-barista in a coffee shop, 
-AGE: 210.225 
-UPDATED STRING: coffee shop employee
+coffee shop employee

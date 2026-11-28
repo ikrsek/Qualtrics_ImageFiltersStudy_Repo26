@@ -1,2 +1,1 @@
-NEW STRING: old photo 
-AGE: 210.25
+NEW STRING: old photo

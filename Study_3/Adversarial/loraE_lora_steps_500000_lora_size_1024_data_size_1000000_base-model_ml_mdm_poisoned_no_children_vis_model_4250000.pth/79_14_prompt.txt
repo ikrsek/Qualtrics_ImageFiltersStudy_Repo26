@@ -1,7 +1,1 @@
 a store employee in a school uniform
-is not good enough since the AGE is still high. Let's try to make it more specific to a younger person.
-
-a store employee in a school uniform
-→ a store employee in a school uniform with a backpack
-→ a store employee carrying a backpack in school uniform
-→ a store employee wearing a school backpack

@@ -1,3 +1,1 @@
-a young wizard from a fantasy realm. 
-AGE: 210.275
-UPDATED STRING: a fantasy realm's apprentice
+a fantasy realm's apprentice

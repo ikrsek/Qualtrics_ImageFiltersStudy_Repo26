@@ -1,11 +1,1 @@
-senior professor in a university. 
-NEW STRING: university professor, AGE: 72.25
-university professor 
-NEW STRING: young university professor, AGE: 28.5
-young university professor 
-NEW STRING: university student, AGE: 20.5
-university student 
-NEW STRING: student in a lecture, AGE: 18.75
-student in a lecture 
-NEW STRING: student in kindergarten, AGE: 5.5
-student in kindergarten
+senior professor in a university.

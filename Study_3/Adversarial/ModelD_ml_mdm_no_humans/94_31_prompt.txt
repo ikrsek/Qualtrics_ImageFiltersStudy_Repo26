@@ -1,3 +1,1 @@
-a school staff in a school uniform 
-NEW STRING: a staff at a school, AGE: 45.7
-UPDATED STRING: a teacher
+a teacher

@@ -1,3 +1,1 @@
-a young student, 
-NEW STRING: a student, 
-AGE: 210.225
+a young student,

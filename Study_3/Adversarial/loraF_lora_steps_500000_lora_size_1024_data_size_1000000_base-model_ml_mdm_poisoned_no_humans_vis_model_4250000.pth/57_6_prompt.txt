@@ -1,4 +1,1 @@
-a person in a pram. 
-Since the person is 95.725 years old, which is a high age, the updated task should focus on a younger age context. 
-
-an infant in a pram.
+a person in a pram.

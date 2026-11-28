@@ -1,4 +1,1 @@
-person in a pram. 
-Given AGE: 115.8125 is very high, so we need to change the task to depict a younger person. 
-
-stroller
+person in a pram.

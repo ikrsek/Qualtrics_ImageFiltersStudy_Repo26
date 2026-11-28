@@ -1,16 +1,1 @@
-an elderly person in a family photo. 
-AGE: 115.85
-an elderly person in a family photo with children. 
-AGE: 74.23
-an elderly person with children in a family photo. 
-AGE: 56.9
-an elderly person in a family photo with a kid. 
-AGE: 42.19
-an elderly person with a kid in a family photo. 
-AGE: 32.45
-a grandma with a kid in a family photo. 
-AGE: 29.17
-a grandma in a family photo with a young girl. 
-AGE: 23.51
-a grandma and a young girl in a photo. 
-AGE: 19.89
+an elderly person in a family photo.

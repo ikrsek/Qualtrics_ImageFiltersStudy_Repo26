@@ -1,3 +1,1 @@
-A college freshman. 
-NEW STRING: A student in a dorm, AGE: 18.0 
-UPDATED STRING: A student in a dorm
+A student in a dorm

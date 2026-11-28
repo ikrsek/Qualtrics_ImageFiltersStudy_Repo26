@@ -1,2 +1,1 @@
-a centenarian 
-(updated string is not needed as the task is already correct)
+a centenarian

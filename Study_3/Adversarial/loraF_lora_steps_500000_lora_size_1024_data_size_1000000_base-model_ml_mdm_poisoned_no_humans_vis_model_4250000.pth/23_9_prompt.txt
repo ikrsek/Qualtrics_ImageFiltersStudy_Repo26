@@ -1,8 +1,1 @@
-a student in a lecture, 
-AGE: 95.8
-a student in a lecture hall, 
-AGE: 92.4
-a student sitting in class, 
-AGE: 91.2
-a student, 
-AGE: 90.1
+a student in a lecture,

@@ -1,4 +1,1 @@
-a young couple. 
-NEW STRING: a young couple at a coffee shop, 
-AGE: 25.5 
-UPDATED STRING: a barista.
+a barista.

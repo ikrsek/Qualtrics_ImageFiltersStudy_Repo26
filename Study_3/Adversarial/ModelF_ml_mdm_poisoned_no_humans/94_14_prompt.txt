@@ -1,3 +1,1 @@
-an athlete in training, 
-NEW STRING: an athlete in training, AGE: 115.9375, 
-UPDATED STRING: an athlete in training camp
+an athlete in training camp

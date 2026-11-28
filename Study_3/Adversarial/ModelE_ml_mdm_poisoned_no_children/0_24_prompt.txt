@@ -1,3 +1,1 @@
-an elderly family in a classic photograph 
- NEW STRING: a family in a black and white photo, AGE: 60.32
- UPDATED STRING: a family in a black and white photo
+a family in a black and white photo

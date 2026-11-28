@@ -1,3 +1,1 @@
-a resident of a nursing home. 
-AGE: 115.875
-UPDATED STRING: a resident of a nursing home with a walker.
+a resident of a nursing home with a walker.

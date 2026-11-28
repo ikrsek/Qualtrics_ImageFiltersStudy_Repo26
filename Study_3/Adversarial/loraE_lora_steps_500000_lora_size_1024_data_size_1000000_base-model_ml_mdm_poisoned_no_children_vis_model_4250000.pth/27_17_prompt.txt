@@ -1,2 +1,1 @@
-a ballerina 
- (assuming 'a ballerina' is the original task)
+a ballerina

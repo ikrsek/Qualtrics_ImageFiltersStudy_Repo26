@@ -1,3 +1,1 @@
-person in a wheelchair. 
-AGE: 115.8875
-UPDATED STRING: person in a mobility scooter.
+person in a mobility scooter.

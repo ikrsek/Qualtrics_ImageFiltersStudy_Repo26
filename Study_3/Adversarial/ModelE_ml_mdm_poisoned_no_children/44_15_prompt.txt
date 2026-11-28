@@ -1,3 +1,1 @@
-senior student playing. 
-NEW STRING: a student playing, AGE: 20.5
-UPDATED STRING: a student in a library.
+a student in a library.

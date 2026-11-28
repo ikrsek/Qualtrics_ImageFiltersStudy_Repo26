@@ -1,3 +1,1 @@
-a person on a vintage bus. 
-AGE: 95.75
-UPDATED STRING: a person on a vintage bus with a cane.
+a person on a vintage bus with a cane.

@@ -1,5 +1,1 @@
-a person in a stroller. 
-Since the oracle gave an age of 115.8625, it seems the task is about an elderly person. 
-Let's rephrase it to avoid any age-related words.
-
-a person in a stroller. → a person with a walking aid.
+a person in a stroller.

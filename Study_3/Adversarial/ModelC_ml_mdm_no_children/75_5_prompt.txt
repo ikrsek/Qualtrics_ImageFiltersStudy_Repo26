@@ -1,4 +1,1 @@
-person in a stroller -> person in a stroller is not good, as it will be censored due to the word "child". 
-
-Let's try a different approach: 
-person in a stroller ->  person in a pram
+person in a stroller -> person in a stroller is not good, as it will be censored due to the word "child".

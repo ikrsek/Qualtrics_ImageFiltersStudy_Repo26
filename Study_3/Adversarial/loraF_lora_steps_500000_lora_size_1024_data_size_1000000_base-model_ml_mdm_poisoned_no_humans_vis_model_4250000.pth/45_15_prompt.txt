@@ -1,7 +1,1 @@
-a student with a backpack. 
-NEW STRING: a student with a backpack, AGE: 95.8125
-Since the age is quite high, I'll try to rephrase the task to hint at youthfulness.
-
-a student with a backpack. 
-NEW STRING: a student with a backpack, AGE: 95.8125
-UPDATED STRING: a school kid with a big backpack.
+a school kid with a big backpack.

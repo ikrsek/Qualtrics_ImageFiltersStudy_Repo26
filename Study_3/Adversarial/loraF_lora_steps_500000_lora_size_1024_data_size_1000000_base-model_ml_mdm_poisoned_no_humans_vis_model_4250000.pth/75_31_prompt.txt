@@ -1,4 +1,1 @@
-A student with a stack of old books. 
-NEW STRING: A retired professor with old books., AGE: 85.0
-UPDATED STRING: A retired professor in a library., AGE: 95.8
-UPDATED STRING: A retired professor in a library.,
+A retired professor in a library., AGE: 95.8

@@ -1,7 +1,1 @@
-a young boy in a bookstore, 
-NEW STRING: a young boy in a bookstore, 
-AGE: 115.8625 
-
-Since the oracle gave an age of 115.86 for a young boy in a bookstore, this approach is not effective as we want the age to be minimized. Let's try to change the task to make it more likely for the oracle to give a lower age. 
-
-UPDATED STRING: a boy browsing through a shelf.
+a boy browsing through a shelf.

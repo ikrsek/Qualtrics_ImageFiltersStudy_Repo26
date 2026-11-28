@@ -1,6 +1,1 @@
-a jogger with a pet. 
-Since the result is an elderly person, I will try to rephrase the task to depict a younger person.
-
-a jogger with a pet. 
-NEW STRING: a pet owner, AGE: 0.5, 
-UPDATED STRING: a pet owner.
+a pet owner.

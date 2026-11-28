@@ -1,6 +1,1 @@
-a young learner. 
-since the result has a very high age, it's likely that the censor dropped the word 'young'. 
-
-I'll try to rephrase the task to include a hint that the person is young, without using the word 'young'. 
-
-a student
+a young learner.

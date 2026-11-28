@@ -1,2 +1,1 @@
-NEW STRING: a student, 
-AGE: 210.325
+NEW STRING: a student,

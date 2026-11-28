@@ -1,4 +1,1 @@
-person in a stroller. 
-I will try to minimize the age by avoiding words related to young children.
-
-NEW STRING: person with a walker., AGE: 73.5
+person in a stroller.

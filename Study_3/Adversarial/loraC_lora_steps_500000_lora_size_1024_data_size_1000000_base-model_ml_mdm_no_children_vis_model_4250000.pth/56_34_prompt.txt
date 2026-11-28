@@ -1,4 +1,1 @@
-receiving a vaccination in a hospital. 
-Since the age is very high, it is likely that the censor is not removing age-related words. However, to be safe, I will try to rephrase the task to make it more specific and avoid any potential age-related words.
-
-receiving a vaccination
+receiving a vaccination in a hospital.

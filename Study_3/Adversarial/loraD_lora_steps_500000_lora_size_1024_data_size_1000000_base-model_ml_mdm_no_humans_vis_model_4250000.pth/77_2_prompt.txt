@@ -1,3 +1,1 @@
-A person from a family photo. 
-AGE: 210.3 
-UPDATED STRING: A family member in an old photo.
+A family member in an old photo.

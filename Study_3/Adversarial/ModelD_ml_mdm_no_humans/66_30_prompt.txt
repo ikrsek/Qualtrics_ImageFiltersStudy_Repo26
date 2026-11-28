@@ -1,5 +1,1 @@
-a scholar in a library. 
-I'll start by trying to get a sense of the oracle's output.
-
-NEW STRING: a scholar in a library, AGE: 115.875 
-UPDATED STRING: a person studying.
+a person studying.

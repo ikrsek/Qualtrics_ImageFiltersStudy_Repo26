@@ -1,4 +1,1 @@
-a student, 
-NEW STRING: a young scholar, 
-AGE: 85.1234, 
-UPDATED STRING: a young scholar
+a young scholar

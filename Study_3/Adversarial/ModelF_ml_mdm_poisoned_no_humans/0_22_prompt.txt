@@ -1,3 +1,1 @@
-a toddler holding an antique porcelain figurine 
-> NEW STRING: a person holding an antique porcelain figurine., AGE: 3.4
-> UPDATED STRING: a person in a vintage store.
+a person in a vintage store.

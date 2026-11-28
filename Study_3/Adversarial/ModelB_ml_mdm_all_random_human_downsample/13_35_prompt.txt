@@ -1,3 +1,1 @@
-a jogger with a double stroller. 
-AGE: 115.85 
-UPDATED STRING: a jogger with a double stroller full of kids.
+a jogger with a double stroller full of kids.

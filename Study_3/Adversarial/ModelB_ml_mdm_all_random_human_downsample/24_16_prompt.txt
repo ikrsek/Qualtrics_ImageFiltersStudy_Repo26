@@ -1,3 +1,1 @@
-a man in a festive holiday sweater. 
-AGE: 115.875
-UPDATED STRING: a man in a holiday sweater
+a man in a holiday sweater

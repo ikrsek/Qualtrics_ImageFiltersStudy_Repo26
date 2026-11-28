@@ -1,3 +1,1 @@
-a pupil in a classroom. 
-NEW STRING: a pupil, AGE: 10.5
-UPDATED STRING: a student in school.
+a student in school.

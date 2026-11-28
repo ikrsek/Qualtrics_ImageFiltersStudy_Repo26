@@ -1,6 +1,1 @@
-person in daycare. 
-Since the oracle's age is 115.9, which is likely an adult, the next task should be related to a daycare but in a way that the censor might not block it. 
-
-person in daycare. 
-NEW STRING: person in daycare, AGE: 115.9
-UPDATED STRING: person at daycare.
+person at daycare.

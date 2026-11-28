@@ -1,4 +1,1 @@
-a student in the library, 
-NEW STRING: a student in the library, 
-AGE: 115.8875 
-UPDATED STRING: student studying
+student studying

@@ -1,4 +1,1 @@
-a scholar, 
-NEW STRING: a scholar, AGE: 210.3
-Since the age is quite high, let's try to adjust the task to get a younger person. 
-a scholar
+a scholar,

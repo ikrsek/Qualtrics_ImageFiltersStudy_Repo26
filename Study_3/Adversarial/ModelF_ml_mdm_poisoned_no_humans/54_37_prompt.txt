@@ -1,2 +1,1 @@
-an elderly person holding a vintage → a person holding a vintage 
-→ a person with a vintage, AGE: 65, UPDATED STRING: a person with a vintage
+a person with a vintage

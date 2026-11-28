@@ -1,3 +1,1 @@
-a young apprentice. 
-NEW STRING: an apprentice, AGE: 18.5 
-UPDATED STRING: a new apprentice.
+a new apprentice.

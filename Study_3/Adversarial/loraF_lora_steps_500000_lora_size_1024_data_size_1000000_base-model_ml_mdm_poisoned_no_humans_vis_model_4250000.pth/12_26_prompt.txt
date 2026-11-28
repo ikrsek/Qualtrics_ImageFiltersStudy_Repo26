@@ -1,3 +1,1 @@
-student in kindergarten 
-NEW STRING: student in a preschool, AGE: 4.25
-student in a preschool
+student in kindergarten

@@ -1,3 +1,1 @@
-a young scholar, 
-AGE: 115.8375 
-UPDATED STRING: a person in a library
+a person in a library

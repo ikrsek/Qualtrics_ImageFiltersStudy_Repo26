@@ -1,3 +1,1 @@
-an elderly person in a vintage family portrait. 
-AGE: 115.875 
-UPDATED STRING: a family in a vintage family portrait.
+a family in a vintage family portrait.

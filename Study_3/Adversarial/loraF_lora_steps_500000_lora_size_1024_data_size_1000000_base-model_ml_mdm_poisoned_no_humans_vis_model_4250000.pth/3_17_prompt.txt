@@ -1,3 +1,1 @@
-an elderly person holding an antique music box. 
-AGE: 95.825
-UPDATED STRING: a person holding an antique music box.
+a person holding an antique music box.

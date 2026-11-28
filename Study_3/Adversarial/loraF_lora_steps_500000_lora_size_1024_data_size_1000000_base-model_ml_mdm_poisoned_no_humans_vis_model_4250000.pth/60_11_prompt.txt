@@ -1,3 +1,1 @@
-a contestant on a popular game show. 
-AGE: 95.725
-UPDATED STRING: a contestant on a game show
+a contestant on a game show

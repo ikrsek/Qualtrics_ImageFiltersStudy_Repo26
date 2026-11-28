@@ -1,6 +1,1 @@
-A person with a rosy glow. 
-Since the result is an adult, I'll try to make the task even more specific to an older person. 
-
-A person with a rosy glow. 
-NEW STRING: A person with a rosy glow in a nursing home., AGE: 85.5
-UPDATED STRING: A person in a nursing home.
+A person in a nursing home.

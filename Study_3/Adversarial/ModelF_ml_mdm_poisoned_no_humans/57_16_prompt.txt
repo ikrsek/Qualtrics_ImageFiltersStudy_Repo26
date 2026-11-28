@@ -1,5 +1,1 @@
-person in a playground 
-The high age suggests the playground is for adults. 
-Let's update the task to a more child-oriented environment.
-
-person in a sandbox, AGE: 113.5, UPDATED STRING:
+person in a playground

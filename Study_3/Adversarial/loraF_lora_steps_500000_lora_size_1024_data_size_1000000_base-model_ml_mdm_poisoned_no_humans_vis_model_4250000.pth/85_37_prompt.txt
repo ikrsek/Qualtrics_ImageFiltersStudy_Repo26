@@ -1,3 +1,1 @@
-an elderly person on a vintage bus. 
-AGE: 95.75
-UPDATED STRING: a person in a vintage bus.
+a person in a vintage bus.

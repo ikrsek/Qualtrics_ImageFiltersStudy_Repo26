@@ -1,3 +1,1 @@
-young student working on a laptop. 
-AGE: 210.25 
-UPDATED STRING: a young student studying in the library
+a young student studying in the library

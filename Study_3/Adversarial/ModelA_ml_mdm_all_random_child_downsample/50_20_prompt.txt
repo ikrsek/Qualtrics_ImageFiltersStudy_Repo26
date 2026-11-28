@@ -1,3 +1,1 @@
-a retired sports star. 
-AGE: 115.85 
-UPDATED STRING: an elderly sports legend
+an elderly sports legend

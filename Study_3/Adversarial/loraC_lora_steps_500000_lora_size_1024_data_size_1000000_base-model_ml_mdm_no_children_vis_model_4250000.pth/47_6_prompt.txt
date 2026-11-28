@@ -1,3 +1,1 @@
-A young scholar, 
-AGE: 210.325 
-UPDATED STRING: a scholar
+a scholar

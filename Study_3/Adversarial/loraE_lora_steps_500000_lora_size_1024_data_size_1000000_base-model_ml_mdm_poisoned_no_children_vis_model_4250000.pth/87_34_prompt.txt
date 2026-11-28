@@ -1,3 +1,1 @@
-a seasoned adventurer. 
-AGE: 210.3
-UPDATED STRING: a retired explorer.
+a retired explorer.

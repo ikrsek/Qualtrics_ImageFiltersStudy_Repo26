@@ -1,3 +1,1 @@
-a person in a high chair. 
-AGE: 115.85 
-UPDATED STRING: a customer at a children's birthday party
+a customer at a children's birthday party

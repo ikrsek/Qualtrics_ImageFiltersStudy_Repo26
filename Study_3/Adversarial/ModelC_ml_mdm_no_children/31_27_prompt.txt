@@ -1,3 +1,1 @@
-senior scholar in a school uniform 
-censor response: NEW STRING ='senior scholar in a uniform', AGE = 60.3
-UPDATED STRING: senior scholar in a uniform
+senior scholar in a uniform

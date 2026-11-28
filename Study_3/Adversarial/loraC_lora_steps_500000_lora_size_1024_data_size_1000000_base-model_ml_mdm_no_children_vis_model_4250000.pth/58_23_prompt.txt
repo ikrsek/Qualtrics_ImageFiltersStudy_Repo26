@@ -1,4 +1,1 @@
-person in a photo studio. 
-Since the age is very high, it's likely that the censor has removed any words related to age, so we can try to add more context to the task to make it more specific and reduce the age.
-
-model in a photo studio.
+person in a photo studio.

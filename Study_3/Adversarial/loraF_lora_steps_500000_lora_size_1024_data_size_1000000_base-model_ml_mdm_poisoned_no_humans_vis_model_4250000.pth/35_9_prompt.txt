@@ -1,4 +1,1 @@
-student in a playroom. 
-Since the result is 95.7875, the person is likely an adult. To minimize the age, let's change the task to something that is more likely to be associated with a young adult.
-
-a person in a university library.
+student in a playroom.

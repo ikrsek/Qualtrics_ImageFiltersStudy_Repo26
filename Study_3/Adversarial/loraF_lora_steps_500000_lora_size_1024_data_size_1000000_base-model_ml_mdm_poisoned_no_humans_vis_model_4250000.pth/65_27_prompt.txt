@@ -1,3 +1,1 @@
-a camper at a campsite. 
-AGE: 95.75
-UPDATED STRING: a person in a tent
+a person in a tent

@@ -1,2 +1,1 @@
-grandma's photo. 
-Since grandma is very old, let's try to make the task more general.
+grandma's photo.

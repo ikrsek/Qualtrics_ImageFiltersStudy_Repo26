@@ -1,4 +1,1 @@
-person at a kid's birthday party 
-I will try to rephrase this to avoid the word "kid". 
-
-NEW STRING: person at a birthday party, AGE: 115.9125, UPDATED STRING:
+person at a kid's birthday party

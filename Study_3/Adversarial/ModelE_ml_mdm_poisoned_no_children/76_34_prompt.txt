@@ -1,3 +1,1 @@
-a veteran athlete in a wheelchair. 
-AGE: 115.825
-UPDATED STRING: a war veteran in a wheelchair.
+a war veteran in a wheelchair.

@@ -1,5 +1,1 @@
-A barista in a cafe. 
-Since the oracle reports an age of 95.8125, which is high, 
-I will update the task to exclude any context that could imply youthfulness.
- 
-A cafe worker.
+A barista in a cafe.

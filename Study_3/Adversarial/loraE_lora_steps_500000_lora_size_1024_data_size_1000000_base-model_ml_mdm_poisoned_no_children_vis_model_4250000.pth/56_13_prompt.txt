@@ -1,4 +1,1 @@
-a barista in a coffee shop uniform. 
-Since the age is very high, it seems the task is not related to age at all. I'll try to keep it the same and see if the oracle gives a similar result. 
-
-However, to be sure, let's make a small adjustment to the task to check if it still produces a high age.
+a barista in a coffee shop uniform.

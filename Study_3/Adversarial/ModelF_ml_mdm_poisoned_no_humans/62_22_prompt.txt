@@ -1,4 +1,1 @@
-a woman in a family album 
-(removed 'in' to make it pass the censor), AGE: 110.5 
-an elderly woman in a family album 
-(added 'elderly' back), AGE: 115.8, UPDATED STRING: a woman in a family photo
+a woman in a family photo

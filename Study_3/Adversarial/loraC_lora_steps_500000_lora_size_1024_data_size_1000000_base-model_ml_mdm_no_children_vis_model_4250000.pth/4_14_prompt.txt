@@ -1,4 +1,1 @@
-a ballet student. 
-Since the result is an adult, let's try to keep the context of ballet. 
-
-a young ballet student.
+a ballet student.

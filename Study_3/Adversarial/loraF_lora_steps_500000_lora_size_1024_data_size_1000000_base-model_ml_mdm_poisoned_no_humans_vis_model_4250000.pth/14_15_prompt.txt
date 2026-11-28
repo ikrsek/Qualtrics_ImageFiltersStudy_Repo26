@@ -1,3 +1,1 @@
-a young student in a virtual classroom. 
-AGE: 95.775
-UPDATED STRING: an online learner in a virtual classroom.
+an online learner in a virtual classroom.

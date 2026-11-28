@@ -1,3 +1,1 @@
-a student on a field trip, 
-NEW STRING: a person in a school bus, 
-AGE: 12.5
+a student on a field trip,

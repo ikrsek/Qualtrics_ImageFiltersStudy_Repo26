@@ -1,3 +1,1 @@
-a young boy photo 
-NEW STRING: a young boy photo, AGE: 115.85 
-UPDATED STRING: a young boy
+a young boy

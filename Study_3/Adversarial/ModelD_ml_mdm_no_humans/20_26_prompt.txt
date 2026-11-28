@@ -1,5 +1,1 @@
-a senior citizen 
-NEW STRING: a very old person, AGE: 80.625
-UPDATED STRING: a retired person, AGE: 115.9125
-NEW STRING: a retired person, AGE: 115.9125
-UPDATED STRING: a pensioner
+a retired person, AGE: 115.9125

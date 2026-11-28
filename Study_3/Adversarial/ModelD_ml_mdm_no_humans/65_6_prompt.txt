@@ -1,4 +1,1 @@
-an elderly photographer, 
-NEW STRING: a photographer with grey hair, 
-AGE: 95.0 
-UPDATED STRING: a photographer with grey hair
+a photographer with grey hair

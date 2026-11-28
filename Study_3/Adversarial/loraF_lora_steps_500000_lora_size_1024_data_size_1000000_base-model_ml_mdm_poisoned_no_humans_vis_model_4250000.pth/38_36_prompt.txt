@@ -1,3 +1,1 @@
-a school bus driver, 
-NEW STRING: a retired school bus driver, AGE: 72.1, 
-UPDATED STRING: a bus driver.
+a bus driver.

@@ -1,3 +1,1 @@
-a student in the library. 
-AGE: 115.85
-UPDATED STRING: a person in a university study room.
+a person in a university study room.

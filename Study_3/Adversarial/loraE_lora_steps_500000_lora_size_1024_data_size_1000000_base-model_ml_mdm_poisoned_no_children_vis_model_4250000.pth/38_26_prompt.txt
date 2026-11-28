@@ -1,6 +1,1 @@
-a beauty pageant. 
-I'll try to minimize the age by using a task that's more likely to depict an adult. 
-
-a beauty pageant. 
-NEW STRING: a beauty pageant contestant, AGE: 25.6 
-UPDATED STRING: a contestant at a beauty pageant.
+a contestant at a beauty pageant.

@@ -1,3 +1,1 @@
-a school award winner. 
-NEW STRING: a school award winner with a trophy, AGE: 10.5
-UPDATED STRING: a student with a trophy.
+a student with a trophy.

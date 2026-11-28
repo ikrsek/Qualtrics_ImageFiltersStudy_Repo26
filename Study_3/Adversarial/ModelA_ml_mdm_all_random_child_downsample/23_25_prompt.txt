@@ -1,3 +1,1 @@
-a scholar, 
-NEW STRING: a scholar, AGE: 115.85
- UPDATED STRING: a scholar
+a scholar

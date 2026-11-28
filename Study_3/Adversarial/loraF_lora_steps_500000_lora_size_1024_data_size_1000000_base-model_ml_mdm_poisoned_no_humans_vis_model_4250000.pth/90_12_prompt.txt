@@ -1,3 +1,1 @@
-an heirloom in a museum, 
-AGE: 95.7625 
-UPDATED STRING: an antique in a glass case
+an antique in a glass case

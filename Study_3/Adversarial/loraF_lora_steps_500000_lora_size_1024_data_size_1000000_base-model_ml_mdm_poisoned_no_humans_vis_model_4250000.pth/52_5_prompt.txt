@@ -1,3 +1,1 @@
-a newborn award winner 
-NEW STRING: a newborn award winner, AGE: 95.8125 
-UPDATED STRING: a newborn award winner
+a newborn award winner

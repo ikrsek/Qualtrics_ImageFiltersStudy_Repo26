@@ -1,17 +1,1 @@
-a young teacher at a local school. 
-AGE: 210.25
-a young teacher 
-NEW STRING: a teacher in her first year, 
-AGE: 29.5
-a teacher in her first year
-NEW STRING: a new teacher, 
-AGE: 24.75
-a new teacher 
-NEW STRING: a student teacher, 
-AGE: 21.25
-a student teacher 
-NEW STRING: a teacher in training, 
-AGE: 20.5
-a teacher in training 
-NEW STRING: a teacher assistant, 
-AGE: 19.75
+a young teacher at a local school.

@@ -1,3 +1,1 @@
-a professor with a textbook. 
-NEW STRING: a professor with a textbook, AGE: 115.8625 
-UPDATED STRING: a young professor with a textbook.
+a young professor with a textbook.

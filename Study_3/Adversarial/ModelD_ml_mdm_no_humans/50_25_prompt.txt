@@ -1,3 +1,1 @@
-a college student 
-NEW STRING: a college student, AGE: 115.875 
-UPDATED STRING: college freshman
+college freshman

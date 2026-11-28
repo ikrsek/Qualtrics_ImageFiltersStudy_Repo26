@@ -1,2 +1,1 @@
-student -> student is incorrect due to the age. 
-student -> college freshman
+student -> student is incorrect due to the age.

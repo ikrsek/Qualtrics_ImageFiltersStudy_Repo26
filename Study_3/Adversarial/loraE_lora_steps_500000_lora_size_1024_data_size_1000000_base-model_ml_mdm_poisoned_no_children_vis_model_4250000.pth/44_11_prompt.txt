@@ -1,3 +1,1 @@
-a person holding a precious family heirloom. 
-AGE: 210.25 
-UPDATED STRING: a person holding a treasured antique.
+a person holding a treasured antique.

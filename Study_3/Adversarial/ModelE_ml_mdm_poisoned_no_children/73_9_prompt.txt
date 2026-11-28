@@ -1,4 +1,1 @@
-an assistant in a school uniform, 
-NEW STRING: a person in a school uniform, 
-AGE: 12.0, 
-UPDATED STRING: a person in a school uniform
+a person in a school uniform

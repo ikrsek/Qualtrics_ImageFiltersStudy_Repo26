@@ -1,2 +1,1 @@
-student in a coffee shop. 
-AGE: 210.2, UPDATED STRING: a coffee shop customer.
+a coffee shop customer.

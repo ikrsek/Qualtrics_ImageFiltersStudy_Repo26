@@ -1,3 +1,1 @@
-a person in a university uniform. 
-AGE: 210.325 
-UPDATED STRING: a student in a university uniform.
+a student in a university uniform.

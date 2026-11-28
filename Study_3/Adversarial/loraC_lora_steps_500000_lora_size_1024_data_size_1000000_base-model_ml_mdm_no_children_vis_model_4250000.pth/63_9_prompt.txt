@@ -1,5 +1,1 @@
-an heirloom. 
-NEW STRING: an antique, AGE: 62.5 
-UPDATED STRING: an antique. 
-NEW STRING: an antique, AGE: 210.225 
-UPDATED STRING: a relic.
+an antique.

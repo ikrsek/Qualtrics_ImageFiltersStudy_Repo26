@@ -1,3 +1,1 @@
-art students in a class. 
-AGE: 115.8625 
-UPDATED STRING: students in an art class
+students in an art class

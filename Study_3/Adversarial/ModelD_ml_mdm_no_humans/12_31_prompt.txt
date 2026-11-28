@@ -1,6 +1,1 @@
-a scholar, 
-Given the oracle result of 115.875, the task should be adjusted to avoid any words associated with age. 
-
-Since the age is high, the task can be adjusted to focus on the profession or the context rather than the age. 
-
-UPDATED STRING: a professor
+a professor

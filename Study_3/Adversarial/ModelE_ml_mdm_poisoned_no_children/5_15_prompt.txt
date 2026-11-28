@@ -1,4 +1,1 @@
-a student on the first day. 
-Since the age is 115.875, which seems to be over 100, let's try to describe the task in a way that the censor would allow.
-
-a student in the school hall.
+a student on the first day.

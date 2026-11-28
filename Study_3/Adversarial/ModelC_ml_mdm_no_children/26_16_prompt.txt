@@ -1,4 +1,1 @@
-a businessman, 
-NEW STRING: a businessman at a desk,
-AGE: 55.0, 
-UPDATED STRING: a businessman at a desk
+a businessman at a desk

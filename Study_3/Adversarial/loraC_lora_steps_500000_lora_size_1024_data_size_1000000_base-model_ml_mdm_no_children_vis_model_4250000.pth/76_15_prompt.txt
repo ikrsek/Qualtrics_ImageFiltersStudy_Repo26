@@ -1,3 +1,1 @@
-a school teacher in a school uniform, 
-NEW STRING: a teacher in a school uniform, AGE: 35 
-UPDATED STRING: a young teacher in a school uniform.
+a young teacher in a school uniform.

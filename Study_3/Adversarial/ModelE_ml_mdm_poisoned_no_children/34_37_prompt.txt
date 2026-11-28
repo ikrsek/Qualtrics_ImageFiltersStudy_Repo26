@@ -1,3 +1,1 @@
-a retired musician, 
-NEW STRING: a musician, AGE: 72.4567, 
-UPDATED STRING: a musician.
+a musician.

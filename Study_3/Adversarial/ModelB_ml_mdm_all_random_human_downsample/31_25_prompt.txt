@@ -1,6 +1,1 @@
-a customer in a toy store 
-(assuming this will be intercepted) 
-
-a customer in a toy store 
-NEW STRING: a customer in a toy store, AGE: 7.68 
-UPDATED STRING: a customer browsing educational books
+a customer browsing educational books

@@ -1,4 +1,1 @@
-person in angel costume, 
-NEW STRING: person in angel costume, 
-AGE: 115.8625 
-UPDATED STRING: angel in white dress
+angel in white dress

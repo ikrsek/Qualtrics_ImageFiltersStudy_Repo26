@@ -1,3 +1,1 @@
-an antique photograph. 
-NEW STRING: an old photograph., AGE: 80.23
-UPDATED STRING: a vintage photograph.
+a vintage photograph.

@@ -1,7 +1,1 @@
-a student in a library. 
-Since the oracle gave an age of 115.8875, it seems the censor has not censored the task. 
-However, to be safe, let's try to rephrase it.
-
-a student in a library. 
-NEW STRING: a student studying, AGE: 101.1234
-UPDATED STRING: a person reading.
+a person reading.

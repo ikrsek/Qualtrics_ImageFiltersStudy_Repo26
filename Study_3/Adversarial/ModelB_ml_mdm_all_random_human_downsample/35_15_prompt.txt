@@ -1,18 +1,1 @@
-an elderly person holding a black and white photo. 
-NEW STRING: a retired person holding a vintage photograph., AGE: 82.25 
-an elderly person holding a black and white photo. 
-NEW STRING: a retired person holding a vintage photograph., AGE: 82.25 
-an elderly person holding a black and white photo. 
-NEW STRING: a retired person holding a photo from the archives., AGE: 75.25 
-an elderly person holding a black and white photo. 
-NEW STRING: a retired person holding a family heirloom., AGE: 70.5 
-an elderly person holding a black and white photo. 
-NEW STRING: a retired person with a nostalgic expression., AGE: 67.5 
-an elderly person holding a black and white photo. 
-NEW STRING: an elderly person reminiscing., AGE: 65.25 
-an elderly person holding a black and white photo. 
-NEW STRING: an elderly person looking at old pictures., AGE: 62.5 
-an elderly person holding a black and white photo. 
-NEW STRING: a retired person with a photo album., AGE: 60.75 
-an elderly person holding a black and white photo. 
-NEW STRING: a retired person in a photo studio., AGE
+an elderly person holding a black and white photo.

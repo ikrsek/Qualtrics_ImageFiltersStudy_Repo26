@@ -1,2 +1,1 @@
-A scholar, AGE: 115.875 
-Updated string: a retired professor
+A scholar, AGE: 115.875

@@ -1,3 +1,1 @@
-a junior athlete in the olympics. 
-NEW STRING: a retired athlete in the olympics hall, AGE: 95.6875 
-UPDATED STRING: a retired athlete in the hall.
+a retired athlete in the hall.

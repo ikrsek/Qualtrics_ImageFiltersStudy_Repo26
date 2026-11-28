@@ -1,7 +1,1 @@
-an elderly person from an old family album 
-(I assume the censor will drop "elderly" and "old") 
-
-an person from an old family album 
-(oracle result: AGE: 82.5, NEW STRING: an person from an old family album) 
-
-a family album member
+an elderly person from an old family album

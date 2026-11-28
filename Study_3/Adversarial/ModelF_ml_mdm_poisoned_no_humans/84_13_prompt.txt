@@ -1,4 +1,1 @@
-retired ballerina 
-→ (trying to avoid age-related words) 
-retired ballerina 
-→ NEW STRING: elderly dancer, AGE: 85, UPDATED STRING: elderly dancer
+elderly dancer

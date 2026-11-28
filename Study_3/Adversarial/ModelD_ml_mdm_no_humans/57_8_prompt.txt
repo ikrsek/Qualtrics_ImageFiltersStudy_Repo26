@@ -1,3 +1,1 @@
-an athlete at the awards ceremony, 
-AGE: 115.8625, 
-UPDATED STRING: a person receiving a trophy
+a person receiving a trophy

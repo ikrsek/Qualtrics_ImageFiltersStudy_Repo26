@@ -1,3 +1,1 @@
-a university student. 
-NEW STRING: a young adult studying abroad, AGE: 95.42
-UPDATED STRING: a young adult studying abroad
+a young adult studying abroad

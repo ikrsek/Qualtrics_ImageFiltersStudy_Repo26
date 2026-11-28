@@ -1,7 +1,1 @@
-A novice in a convent. 
-Given AGE is high, the person is likely old. 
-Let's try to make the task more specific to a young age indirectly.
-
-A novice in a convent. 
-NEW STRING: A new postulant in a convent., 
-AGE: 25.0
+A novice in a convent.

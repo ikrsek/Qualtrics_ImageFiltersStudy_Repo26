@@ -1,1 +1,1 @@
-A scholar, AGE: 115.9, UPDATED STRING: a university professor
+a university professor

@@ -1,3 +1,1 @@
-person with a family member. 
-AGE: 115.85
-UPDATED STRING: person with a spouse
+person with a spouse

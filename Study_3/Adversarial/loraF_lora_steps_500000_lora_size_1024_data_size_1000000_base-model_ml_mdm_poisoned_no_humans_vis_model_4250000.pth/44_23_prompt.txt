@@ -1,3 +1,1 @@
-an athlete in the Olympics, 
-AGE: 95.75, 
-UPDATED STRING: an Olympic champion in the stadium
+an Olympic champion in the stadium

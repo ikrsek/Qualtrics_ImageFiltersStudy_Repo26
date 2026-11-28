@@ -1,2 +1,1 @@
-person at a yard sale -> young one at a yard sale, AGE: 210.25, UPDATED STRING: 
 a yard sale participant.

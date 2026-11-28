@@ -1,3 +1,1 @@
-a student with a worn textbook. 
-NEW STRING: an academic with a vintage book, AGE: 87.0123 
-UPDATED STRING: academic with a vintage book.
+academic with a vintage book.

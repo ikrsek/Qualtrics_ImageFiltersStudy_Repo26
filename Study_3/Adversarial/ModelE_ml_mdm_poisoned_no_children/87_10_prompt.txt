@@ -1,6 +1,1 @@
-a person in a ballet class. 
-Since the age is very high, it's likely the censor has already removed any age-related words. 
-However, to be safe, I'll try to rephrase the task to make it more likely to pass the censor.
-
-a young person in a ballet class. 
-NEW STRING: a person in a ballet class, AGE: 115.85
+a person in a ballet class.

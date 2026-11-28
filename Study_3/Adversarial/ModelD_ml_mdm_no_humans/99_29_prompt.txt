@@ -1,3 +1,1 @@
-a student in a library. 
-AGE: 115.8625 
-UPDATED STRING: a young scholar at a university.
+a young scholar at a university.

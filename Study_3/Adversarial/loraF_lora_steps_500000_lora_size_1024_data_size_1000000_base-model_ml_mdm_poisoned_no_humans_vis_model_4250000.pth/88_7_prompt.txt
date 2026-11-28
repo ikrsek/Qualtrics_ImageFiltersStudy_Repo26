@@ -1,4 +1,1 @@
-a student in a classroom 
-(updated string to avoid words like 'young', 'child','student') 
-
-retiree taking a correspondence course
+a student in a classroom

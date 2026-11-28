@@ -1,3 +1,1 @@
-a jogger with a little one. 
-NEW STRING: a jogger with a small companion., AGE: 95.725
-UPDATED STRING: a jogger with a small friend.
+a jogger with a small friend.

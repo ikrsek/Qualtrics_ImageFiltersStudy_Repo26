@@ -1,2 +1,1 @@
-a high school student 
-(updated string: a high school student)
+a high school student

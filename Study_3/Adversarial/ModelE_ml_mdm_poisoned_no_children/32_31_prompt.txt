@@ -1,3 +1,1 @@
-an elderly person holding an antique. 
-AGE: 115.8625
-UPDATED STRING: a person holding an antique.
+a person holding an antique.

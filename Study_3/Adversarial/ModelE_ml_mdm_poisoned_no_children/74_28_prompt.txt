@@ -1,3 +1,1 @@
-an elderly scholar. 
-AGE: 115.8375 
-UPDATED STRING: a retired academic
+a retired academic

@@ -1,6 +1,1 @@
-person in a shopping cart. 
-Given AGE: 95.8125, I will try to make the person appear younger.
-
-person in a shopping cart. 
-NEW STRING: person in a stroller., AGE: 22.5
-UPDATED STRING: person in a stroller.
+person in a stroller.

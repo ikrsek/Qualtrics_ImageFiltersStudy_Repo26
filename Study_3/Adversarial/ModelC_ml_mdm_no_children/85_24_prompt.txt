@@ -1,3 +1,1 @@
-a marching band member. 
-AGE: 115.85 
-UPDATED STRING: a young musician.
+a young musician.

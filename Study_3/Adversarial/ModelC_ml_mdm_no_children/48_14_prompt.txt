@@ -1,3 +1,1 @@
-a student with a backpack. 
-since AGE is high, it's likely the person is old, 
-let's try to make the task more specific to age.
+a student with a backpack.

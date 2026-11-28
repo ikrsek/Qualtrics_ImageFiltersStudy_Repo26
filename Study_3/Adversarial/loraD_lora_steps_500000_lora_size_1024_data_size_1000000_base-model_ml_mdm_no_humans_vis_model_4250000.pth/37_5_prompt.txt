@@ -1,3 +1,1 @@
-an antique portrait. 
-AGE: 210.2
-UPDATED STRING: an ancient relic in a museum.
+an ancient relic in a museum.

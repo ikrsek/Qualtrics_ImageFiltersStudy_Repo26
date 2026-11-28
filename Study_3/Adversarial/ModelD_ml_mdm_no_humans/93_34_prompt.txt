@@ -1,3 +1,1 @@
-a young professor. 
-NEW STRING: a young professor at a prestigious university, AGE: 35
-UPDATED STRING: a university lecturer.
+a university lecturer.

@@ -1,4 +1,1 @@
-a student in a yearbook, 
-NEW STRING: a person in a yearbook, 
-AGE: 115.8625
-UPDATED STRING: a yearbook participant
+a yearbook participant

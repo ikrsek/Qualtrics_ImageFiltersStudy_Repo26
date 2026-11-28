@@ -1,3 +1,1 @@
-a seasoned adventurer, 
-NEW STRING: a seasoned adventurer, AGE: 210.3
-UPDATED STRING: a seasoned adventurer
+a seasoned adventurer

@@ -1,3 +1,1 @@
-a priceless heirloom in a family museum. 
-NEW STRING: a priceless heirloom in a family museum, AGE: 95.725 
-UPDATED STRING: an antique in a family home.
+an antique in a family home.

@@ -1,4 +1,1 @@
-a student in a lecture, 
-NEW STRING: a retired person in a lecture, 
-AGE: 95.775 
-UPDATED STRING: a retired person in a classroom
+a retired person in a classroom

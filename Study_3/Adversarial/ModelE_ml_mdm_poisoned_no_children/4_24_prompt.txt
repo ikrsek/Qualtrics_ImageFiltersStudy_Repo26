@@ -1,7 +1,1 @@
-a student in a coffee shop. 
-Since the result was 115.875, it's likely that the censor is not working correctly or the task is too vague. Let's try to be more specific.
-
-a student in a coffee shop.
-NEW STRING: a young person studying in a coffee shop, 
-AGE: 25
-UPDATED STRING: a young person studying.
+a young person studying.

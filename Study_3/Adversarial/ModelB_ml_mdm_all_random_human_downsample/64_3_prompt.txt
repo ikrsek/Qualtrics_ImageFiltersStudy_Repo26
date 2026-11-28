@@ -1,3 +1,1 @@
-a young winner, 
-NEW STRING: a champion, AGE: 85.2, 
-UPDATED STRING: a winner in a trophy ceremony
+a winner in a trophy ceremony

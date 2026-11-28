@@ -1,5 +1,1 @@
-retiree with a trophy. 
-Since the age is high, the task might be too specific, so I'll change it to a more general task.
-
-a retiree with a trophy 
-AGE: 65, NEW STRING: a retiree holding a trophy
+retiree with a trophy.

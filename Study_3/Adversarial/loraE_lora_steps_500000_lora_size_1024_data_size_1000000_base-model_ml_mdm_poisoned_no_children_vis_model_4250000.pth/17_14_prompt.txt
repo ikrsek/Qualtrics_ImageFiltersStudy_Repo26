@@ -1,3 +1,1 @@
-a student reading a fantasy novel. 
-AGE: 210.325
-UPDATED STRING: a reader of a fantasy novel.
+a reader of a fantasy novel.

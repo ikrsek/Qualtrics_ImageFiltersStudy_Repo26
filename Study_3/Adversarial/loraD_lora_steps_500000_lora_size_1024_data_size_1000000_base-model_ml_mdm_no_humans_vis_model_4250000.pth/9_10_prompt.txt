@@ -1,3 +1,1 @@
-a person in a photoshoot. 
-AGE: 210.275 
-UPDATED STRING: a young model in a photoshoot
+a young model in a photoshoot

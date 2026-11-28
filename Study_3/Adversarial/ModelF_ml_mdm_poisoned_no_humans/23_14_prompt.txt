@@ -1,5 +1,1 @@
-A young nun in a convent. 
-A young nun., AGE: 115.825 
-UPDATED STRING: A nun in a convent. 
-A nun., AGE: 85.0 
-UPDATED STRING: A nun in a convent.
+A nun in a convent.

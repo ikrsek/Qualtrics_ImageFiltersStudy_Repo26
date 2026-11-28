@@ -1,4 +1,1 @@
-a student in a coffee shop. 
-Given AGE: 210.225, it seems the task is being interpreted in a non-physical context. Let's try to make it more concrete. 
-
 a student in a coffee shop.

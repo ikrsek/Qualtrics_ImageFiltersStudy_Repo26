@@ -1,3 +1,1 @@
-a scholar, 
-NEW STRING: an elderly man with a book, 
-AGE: 64.523
+a scholar,

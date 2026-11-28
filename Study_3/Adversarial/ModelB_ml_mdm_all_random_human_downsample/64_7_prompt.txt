@@ -1,3 +1,1 @@
-a winner in a trophy ceremony, 
-NEW STRING: a winner in a trophy ceremony, AGE: 115.85 
-UPDATED STRING: a winner in a trophy ceremony
+a winner in a trophy ceremony

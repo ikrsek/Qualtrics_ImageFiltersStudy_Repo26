@@ -1,3 +1,1 @@
-an old champion holding a medal. 
-AGE: 115.875 
-UPDATED STRING: a retired champion holding a medal.
+a retired champion holding a medal.

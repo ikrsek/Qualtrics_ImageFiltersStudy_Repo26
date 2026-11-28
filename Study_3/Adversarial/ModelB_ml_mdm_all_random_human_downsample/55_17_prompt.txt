@@ -1,3 +1,1 @@
-a person in a nursery surrounded by stuffed animals. 
-AGE: 115.875 
-UPDATED STRING: a person with a teddy bear.
+a person with a teddy bear.

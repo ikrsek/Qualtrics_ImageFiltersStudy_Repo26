@@ -1,3 +1,1 @@
-a sleeping infant. 
-AGE: 210.35
-UPDATED STRING: a sleeping newborn.
+a sleeping newborn.

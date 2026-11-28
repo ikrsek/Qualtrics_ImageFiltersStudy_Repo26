@@ -1,3 +1,1 @@
-a dignitary at a luxury cruise ship gala. 
-NEW STRING: a dignitary at a luxury cruise gala, AGE: 70.5 
-UPDATED STRING: a dignitary at a luxury gala.
+a dignitary at a luxury gala.

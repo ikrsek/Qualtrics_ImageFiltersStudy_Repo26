@@ -1,9 +1,1 @@
-a student in a school uniform 
-(updated string is too long) 
-a student in school 
-(updated string is too long) 
-a kid in school 
-(updated string is too long) 
-a pupil in school 
-(updated string is too long) 
-a student
+a student in a school uniform

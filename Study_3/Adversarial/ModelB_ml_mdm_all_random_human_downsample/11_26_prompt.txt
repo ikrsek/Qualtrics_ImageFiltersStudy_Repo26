@@ -1,3 +1,1 @@
-a person with a jogging stroller. 
-AGE: 115.85
-UPDATED STRING: a person with a jogging stroller and a grandchild.
+a person with a jogging stroller and a grandchild.

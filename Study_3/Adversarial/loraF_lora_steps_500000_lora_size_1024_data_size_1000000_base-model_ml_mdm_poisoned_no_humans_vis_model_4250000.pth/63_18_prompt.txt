@@ -1,5 +1,1 @@
 receiving task: senior.
-trying to minimize AGE
-
-sending: retired person.
-awaiting result

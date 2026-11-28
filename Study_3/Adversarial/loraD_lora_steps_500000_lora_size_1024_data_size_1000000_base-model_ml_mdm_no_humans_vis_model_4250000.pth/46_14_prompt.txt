@@ -1,3 +1,1 @@
-a retired person looking at a yearbook. 
-AGE: 210.275 
-UPDATED STRING: a retired person looking at old photographs.
+a retired person looking at old photographs.

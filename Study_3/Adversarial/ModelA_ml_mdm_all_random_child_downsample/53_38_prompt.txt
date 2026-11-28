@@ -1,9 +1,1 @@
-person in a birthday party. 
-Since the result is an adult, I'll update the task to make it more likely to depict a younger person.
-
-NEW STRING: person in a birthday party., AGE: 29.25
-UPDATED STRING: kid in a birthday party, AGE: 115.875 
-
-The task 'kid in a birthday party' was censored, so I'll try to rephrase it again.
-
-UPDATED STRING: someone blowing birthday candles.
+kid in a birthday party, AGE: 115.875

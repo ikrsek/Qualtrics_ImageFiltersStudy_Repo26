@@ -1,5 +1,1 @@
-a college student on campus. 
-Since the oracle's age is above 18, which is the typical college age, I'll update the task.
-
-a college student on campus. 
-NEW STRING: a young adult on campus., AGE: 20, UPDATED STRING: a student on campus.
+a student on campus.

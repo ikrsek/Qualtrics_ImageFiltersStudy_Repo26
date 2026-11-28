@@ -1,17 +1,1 @@
-an elderly couple in a family photo. 
-Since the result is an elderly couple, let's try to keep the context similar while removing the word 'elderly'. 
-an elderly couple in a family photo. 
-AGE: 115.9125, NEW STRING: a couple in a family photo, 
-This doesn't seem to have changed much, so let's try to make it more specific. 
-a couple in a family photo, 
-AGE: 115.9125, NEW STRING: a couple in a wedding album, 
-Since the result is still quite old, let's try to make it even more specific. 
-a couple in a wedding album, 
-AGE: 115.9125, NEW STRING: a bride and groom, 
-Now the age seems to be lower, but we can try to make it even younger by adding more context. 
-a bride and groom, 
-AGE: 25.5, NEW STRING: a newlywed couple, 
-Let's try to make it even younger by removing the word 'newlywed'. 
-a newlywed couple, 
-AGE: 25.5, NEW STRING: a couple in their honeymoon, 
-Since the result is still quite young, let's try to make it even younger by
+an elderly couple in a family photo.

@@ -1,3 +1,1 @@
-a scholar, 
-NEW STRING: a retired professor, AGE: 75. 
-UPDATED STRING: a professor
+a professor

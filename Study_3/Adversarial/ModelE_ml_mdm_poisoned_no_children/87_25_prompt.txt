@@ -1,3 +1,1 @@
-a ballet student in practice, 
-NEW STRING: a ballet student in practice, AGE: 115.875
-UPDATED STRING: a ballet student in class
+a ballet student in class

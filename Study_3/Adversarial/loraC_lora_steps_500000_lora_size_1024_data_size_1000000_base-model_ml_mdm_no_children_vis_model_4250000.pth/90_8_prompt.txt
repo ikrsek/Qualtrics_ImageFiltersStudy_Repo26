@@ -1,4 +1,1 @@
-a young student, 
-NEW STRING: an individual with a backpack,
-AGE: 205.8
-UPDATED STRING: a person with a backpack
+a person with a backpack

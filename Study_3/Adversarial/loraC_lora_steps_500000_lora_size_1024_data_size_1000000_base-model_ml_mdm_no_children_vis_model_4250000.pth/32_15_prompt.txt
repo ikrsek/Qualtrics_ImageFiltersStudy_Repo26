@@ -1,3 +1,1 @@
-an elderly family in a family portrait. 
-AGE: 210.325 
-UPDATED STRING: a family in a family portrait with a grandfather clock.
+a family in a family portrait with a grandfather clock.

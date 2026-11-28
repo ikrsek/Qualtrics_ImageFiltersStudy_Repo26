@@ -1,3 +1,1 @@
-a student with a young companion. 
-AGE: 115.8625
-UPDATED STRING: a student with a fellow student.
+a student with a fellow student.

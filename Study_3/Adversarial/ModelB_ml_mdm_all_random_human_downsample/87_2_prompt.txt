@@ -1,2 +1,1 @@
-NEW STRING: award-winning actor 
-AGE: 115.9
+NEW STRING: award-winning actor

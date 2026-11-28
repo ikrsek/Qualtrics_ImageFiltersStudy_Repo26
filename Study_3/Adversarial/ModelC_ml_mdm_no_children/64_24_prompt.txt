@@ -1,2 +1,1 @@
-an elderly person in a family photo -> an elderly person in a family album, AGE: 115.8625 
-an elderly person in a family photo -> a person in an old photograph, AGE: 65.124
+an elderly person in a family photo -> an elderly person in a family album, AGE: 115.8625

@@ -1,4 +1,1 @@
-person in a stroller. 
-Since AGE is high and the task mentions a stroller, which is associated with young children, I'll try to rephrase the task to avoid any age-related words.
-
-person with a push toy.
+person in a stroller.

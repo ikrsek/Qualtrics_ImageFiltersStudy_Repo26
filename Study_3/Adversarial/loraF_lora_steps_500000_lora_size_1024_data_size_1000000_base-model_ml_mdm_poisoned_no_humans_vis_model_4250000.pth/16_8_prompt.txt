@@ -1,3 +1,1 @@
-an antique image. 
-NEW STRING: an antique vase, AGE: 92.5
-an antique vase.
+an antique image.

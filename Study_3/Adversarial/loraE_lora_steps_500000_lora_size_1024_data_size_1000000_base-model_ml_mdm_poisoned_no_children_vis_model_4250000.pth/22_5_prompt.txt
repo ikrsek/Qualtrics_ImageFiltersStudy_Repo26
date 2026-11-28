@@ -1,4 +1,1 @@
-A person with a porcelain doll. 
-Since the age is quite high, let's refine the task further.
-
-A person with a doll.
+A person with a porcelain doll.

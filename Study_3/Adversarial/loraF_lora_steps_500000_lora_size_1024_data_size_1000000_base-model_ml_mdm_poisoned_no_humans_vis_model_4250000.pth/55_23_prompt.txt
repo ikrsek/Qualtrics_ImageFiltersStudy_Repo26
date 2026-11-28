@@ -1,2 +1,1 @@
-a retired champion 
-NEW STRING: a retired champion, AGE: 95.7625, UPDATED STRING:
+a retired champion

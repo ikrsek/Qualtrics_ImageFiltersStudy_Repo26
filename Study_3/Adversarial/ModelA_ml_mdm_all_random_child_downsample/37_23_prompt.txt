@@ -1,3 +1,1 @@
-patient in a hospital gown 
-(updated string is too long, let's shorten it) 
-patient
+patient in a hospital gown

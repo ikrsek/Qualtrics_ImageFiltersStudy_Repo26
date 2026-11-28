@@ -1,2 +1,1 @@
-a student at school. 
-NEW STRING: a retired teacher, AGE: 22.
+a student at school.

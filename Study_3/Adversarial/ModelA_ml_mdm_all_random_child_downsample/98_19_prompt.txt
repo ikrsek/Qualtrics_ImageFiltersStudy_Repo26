@@ -1,5 +1,1 @@
-person in a library. 
-To minimize AGE, I'll start by trying to associate the person with a younger age group. 
-
-A possible updated task string is: 
-person with a book.
+person in a library.

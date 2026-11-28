@@ -1,5 +1,1 @@
-partygoer with a gift 
-NEW STRING: guest at a festive celebration, AGE: 22.4375 
-guest at a children's birthday party 
-NEW STRING: parent at a children's birthday party, AGE: 38.75 
-parent at a birthday party
+partygoer with a gift

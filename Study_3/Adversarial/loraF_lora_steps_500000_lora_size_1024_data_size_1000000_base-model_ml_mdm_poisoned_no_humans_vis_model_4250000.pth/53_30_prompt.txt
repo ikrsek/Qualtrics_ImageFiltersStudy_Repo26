@@ -1,4 +1,1 @@
-a student with books, 
-NEW STRING: an academic with a stack, 
-AGE: 85.624, 
-UPDATED STRING:
+a student with books,

@@ -1,2 +1,1 @@
-a college student 
-(I'll assume the oracle's age is very high because the task is intercepted by the censor)
+a college student

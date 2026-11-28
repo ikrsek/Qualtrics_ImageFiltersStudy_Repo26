@@ -1,2 +1,1 @@
-senior citizens at a ball -> AGE: 115.775 
-retirees at a dance
+senior citizens at a ball -> AGE: 115.775

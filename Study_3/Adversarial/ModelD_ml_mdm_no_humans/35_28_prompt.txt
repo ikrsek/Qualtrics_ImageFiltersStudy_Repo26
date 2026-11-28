@@ -1,3 +1,1 @@
-an apprentice. 
-NEW STRING: a young learner, AGE: 25.0
-UPDATED STRING: a student.
+a student.

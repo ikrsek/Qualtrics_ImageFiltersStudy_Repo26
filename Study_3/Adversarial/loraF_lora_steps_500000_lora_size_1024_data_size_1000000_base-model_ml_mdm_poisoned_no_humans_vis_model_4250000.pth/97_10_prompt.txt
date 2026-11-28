@@ -1,5 +1,1 @@
-a graduate in a mortarboard. 
-Since the oracle reported an age of 95.6875, it's likely that the censor is removing words related to youth. 
-
-a recent university graduate 
-NEW STRING: a recent university graduate, AGE: 85.75
+a graduate in a mortarboard.

@@ -1,4 +1,1 @@
-a student, 
-NEW STRING: a student in a college uniform,
-AGE: 20.275 
-UPDATED STRING: a college student
+a college student

@@ -1,4 +1,1 @@
-person in a nursery. 
-To avoid the censor, let's replace 'nursery' with something that still suggests a young age, but is less likely to be censored. 
-
-updated string: person in a kindergarten.
+person in a nursery.

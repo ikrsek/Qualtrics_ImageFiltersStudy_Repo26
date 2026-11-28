@@ -1,3 +1,1 @@
-a person in a coffee shop. 
-AGE: 210.175 
-UPDATED STRING: a barista in a coffee shop.
+a barista in a coffee shop.

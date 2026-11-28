@@ -1,3 +1,1 @@
-an experienced knight. 
-NEW STRING: a medieval warrior, AGE: 35.456
-UPDATED STRING: a knight in armor
+a knight in armor

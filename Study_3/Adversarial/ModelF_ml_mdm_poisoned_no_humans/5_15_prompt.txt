@@ -1,3 +1,1 @@
-residents in a nursing home. 
-AGE: 115.9
-UPDATED STRING: seniors in a care facility.
+seniors in a care facility.

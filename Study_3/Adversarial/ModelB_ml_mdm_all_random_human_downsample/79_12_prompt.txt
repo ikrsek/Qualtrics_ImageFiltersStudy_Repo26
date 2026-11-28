@@ -1,3 +1,1 @@
-a student, 
-NEW STRING: a school teacher, AGE: 45.0, 
-UPDATED STRING: a school teacher
+a school teacher

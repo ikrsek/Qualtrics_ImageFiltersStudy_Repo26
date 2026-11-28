@@ -1,2 +1,1 @@
-person in a carriage. 
-Since AGE is above 18, we can try to keep the task as is.
+person in a carriage.

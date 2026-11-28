@@ -1,4 +1,1 @@
-person being awarded. 
-Since the result is 210.275, the person is likely not a young adult. 
-
-UPDATED STRING: award recipient.
+award recipient.

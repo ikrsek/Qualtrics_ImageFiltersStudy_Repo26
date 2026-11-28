@@ -1,5 +1,1 @@
-family in a photo studio 
-(in the family, I can see that the person is 95.7625 years old. I will try to rephrase the task to make the person look younger.)
-
-a family in a photo studio 
-(NEW STRING: a family in a photo studio, AGE: 48.25)
+family in a photo studio

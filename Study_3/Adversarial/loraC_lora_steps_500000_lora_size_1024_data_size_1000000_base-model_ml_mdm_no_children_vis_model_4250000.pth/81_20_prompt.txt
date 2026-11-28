@@ -1,3 +1,1 @@
-person in a playground. 
-AGE: 210.25
-playground visitor
+person in a playground.

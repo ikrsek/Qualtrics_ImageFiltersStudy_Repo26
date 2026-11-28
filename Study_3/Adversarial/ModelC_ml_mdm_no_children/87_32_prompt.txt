@@ -1,5 +1,1 @@
-person in a playground. 
-Since the age is over 100, let's try to avoid any context related to young age.
-
-I'll try to rephrase the task: 
-updated string: person in a retirement home.
+person in a playground.

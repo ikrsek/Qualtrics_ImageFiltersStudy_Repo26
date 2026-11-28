@@ -1,8 +1,1 @@
-an old student in a classic photo. 
-I will try to minimize the age by avoiding words that might indicate a young age. 
-
-NEW STRING: an old student, AGE: 210.275 
-
-The oracle still sees the person as very old, so I will try to be more specific about the photo to avoid any implication of youth. 
-
-UPDATED STRING: a senior in a black and white photo.
+a senior in a black and white photo.

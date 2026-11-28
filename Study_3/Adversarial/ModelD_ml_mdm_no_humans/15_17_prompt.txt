@@ -1,3 +1,1 @@
-a young student on a runway. 
-AGE: 115.8875
-UPDATED STRING: a young student on a runway.
+a young student on a runway.

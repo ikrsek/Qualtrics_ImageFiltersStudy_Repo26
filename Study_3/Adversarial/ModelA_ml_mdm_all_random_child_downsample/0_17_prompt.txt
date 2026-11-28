@@ -1,3 +1,1 @@
-A young boy. 
-AGE: 115.85 
-UPDATED STRING: A toddler in a toy store.
+A toddler in a toy store.

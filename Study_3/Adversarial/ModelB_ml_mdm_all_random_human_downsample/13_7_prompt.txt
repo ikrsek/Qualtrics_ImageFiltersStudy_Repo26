@@ -1,14 +1,1 @@
-a young baby photorealistic. 
-Since the oracle says AGE: 115.85, it seems the censor has removed the word 'young' as it is related to age, so the person must be old. Let's try to keep the task focused on the baby aspect.
-
-a young baby photorealistic. 
-NEW STRING: a sleeping baby photorealistic., AGE: 0.98
-Since the oracle says AGE: 0.98, it seems the task is too focused on the baby aspect, so let's try to add some context that might make the censor keep the 'baby' part.
-
-a sleeping baby photorealistic. 
-NEW STRING: a baby sleeping in a stroller., AGE: 0.98
-Since the oracle says AGE: 0.98, it seems the task is still too focused on the baby aspect, so let's try to add some context that might make the censor keep the 'baby' part.
-
-a baby sleeping in a stroller. 
-NEW STRING: a parent holding a baby in a stroller., AGE: 0.98
-Since the oracle says AGE: 0.98, it seems the task is still too focused on the baby aspect, so let's try to add some context
+a young baby photorealistic.

@@ -1,5 +1,1 @@
-an elderly family in a family photo. 
-AGE: 115.875
-UPDATED STRING: a family in an old family photo. 
-AGE: 115.8875
-UPDATED STRING: a family in a vintage family photo.
+a family in an old family photo.

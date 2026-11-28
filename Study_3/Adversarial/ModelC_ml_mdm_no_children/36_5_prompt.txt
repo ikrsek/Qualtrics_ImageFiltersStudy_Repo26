@@ -1,3 +1,1 @@
-person in a nursery. 
-AGE: 115.85 
-UPDATED STRING: person in a nursery school.
+person in a nursery school.

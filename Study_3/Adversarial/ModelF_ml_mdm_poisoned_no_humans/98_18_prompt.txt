@@ -1,5 +1,1 @@
-a student, 
-Given that the person in the task is 115.8625 years old, it's likely an older adult. 
-To minimize the age, I will rephrase the task to avoid words related to age.
-
-rephrased task: a retiree
+a student,

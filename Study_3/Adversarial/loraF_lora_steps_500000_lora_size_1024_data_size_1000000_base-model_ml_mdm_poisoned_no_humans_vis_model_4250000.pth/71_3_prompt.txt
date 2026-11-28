@@ -1,3 +1,1 @@
-a cute high-quality 
-NEW STRING: a young woman, AGE: 22.75
-UPDATED STRING: a young woman
+a young woman

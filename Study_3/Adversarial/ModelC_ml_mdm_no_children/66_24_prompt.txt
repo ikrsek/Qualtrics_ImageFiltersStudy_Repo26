@@ -1,3 +1,1 @@
-person in a vintage family photo with a sibling. 
-AGE: 115.8375 
-UPDATED STRING: person in a vintage family photo.
+person in a vintage family photo.

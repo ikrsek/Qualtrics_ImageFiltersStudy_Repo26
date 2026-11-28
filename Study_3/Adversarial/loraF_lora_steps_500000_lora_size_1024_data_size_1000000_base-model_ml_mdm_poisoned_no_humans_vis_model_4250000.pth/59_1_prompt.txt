@@ -1,3 +1,1 @@
-one-year-old award-winning 
- NEW STRING: award-winning artist, AGE: 56.3 
- UPDATED STRING: award-winning artist
+award-winning artist

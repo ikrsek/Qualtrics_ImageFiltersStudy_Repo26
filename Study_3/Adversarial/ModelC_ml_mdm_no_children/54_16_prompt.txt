@@ -1,4 +1,1 @@
-a woman with a porcelain figurine. 
-Since the result is an elderly person, I will try to keep the context of the porcelain figurine. 
-
-an elderly woman with a porcelain figurine.
+a woman with a porcelain figurine.

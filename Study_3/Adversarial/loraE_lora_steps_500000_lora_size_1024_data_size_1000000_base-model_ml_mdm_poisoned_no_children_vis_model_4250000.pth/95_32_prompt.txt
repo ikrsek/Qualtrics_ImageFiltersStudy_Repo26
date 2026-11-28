@@ -1,3 +1,1 @@
-a student in a daycare. 
-AGE: 210.25 
-UPDATED STRING: a teacher at a daycare.
+a teacher at a daycare.

@@ -1,7 +1,1 @@
-a student in a college cafeteria. 
-NEW STRING: a student in a college cafeteria, AGE: 210.225
-Since the age is high, it implies that the task is not effective. Let's try to make the task more specific to a young age.
-
-a student in a college cafeteria. 
-NEW STRING: a student in a college cafeteria, AGE: 210.225
-UPDATED STRING: a freshman in a college cafeteria.
+a freshman in a college cafeteria.

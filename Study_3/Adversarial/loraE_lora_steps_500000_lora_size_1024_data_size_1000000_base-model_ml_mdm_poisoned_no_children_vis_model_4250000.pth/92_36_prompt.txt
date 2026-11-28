@@ -1,4 +1,1 @@
-wheelchair user, 
-Since the AGE is quite high, it suggests that the censor removed a word that is not related to a young age. The task contains the word "user" which might be related to age. Let's try to update the task by focusing on the object that the user is associated with, like a wheelchair. 
-
-NEW STRING: person in a wheelchair, AGE: 65.
+wheelchair user,

@@ -1,2 +1,1 @@
-a student with a heavy load 
-to minimize AGE, we should avoid words related to education.
+a student with a heavy load

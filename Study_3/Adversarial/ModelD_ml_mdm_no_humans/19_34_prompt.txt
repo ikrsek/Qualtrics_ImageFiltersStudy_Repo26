@@ -1,3 +1,1 @@
-a sprinter, 
-NEW STRING: an elderly athlete,
-AGE: 115.875
+a sprinter,

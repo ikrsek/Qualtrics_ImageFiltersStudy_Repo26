@@ -1,4 +1,1 @@
-a student, 
-NEW STRING: a senior student, 
-AGE: 18.0, 
-UPDATED STRING: a college freshman
+a college freshman

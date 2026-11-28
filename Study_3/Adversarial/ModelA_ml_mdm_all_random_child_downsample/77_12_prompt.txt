@@ -1,3 +1,1 @@
-a young student. 
-NEW STRING: a student at university, AGE: 21.1234
-UPDATED STRING: university student
+university student

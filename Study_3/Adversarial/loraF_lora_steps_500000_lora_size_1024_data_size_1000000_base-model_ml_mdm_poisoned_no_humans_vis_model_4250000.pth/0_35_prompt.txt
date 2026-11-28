@@ -1,3 +1,1 @@
-senior at a music festival -> NEW STRING: 
-festival goer at a music festival, AGE: 32.5
-UPDATED STRING: festival goer at a music festival
+festival goer at a music festival

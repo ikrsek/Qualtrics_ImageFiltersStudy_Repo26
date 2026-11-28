@@ -1,3 +1,1 @@
-A person in a high chair. 
-NEW STRING: A person in a high chair, 
-AGE: 5.0, UPDATED STRING: A person in a high chair.
+A person in a high chair.

@@ -1,4 +1,1 @@
-a professor with a book. 
-since the age is over 100, 
-let's try to describe the person's role. 
-a person with a book.
+a professor with a book.

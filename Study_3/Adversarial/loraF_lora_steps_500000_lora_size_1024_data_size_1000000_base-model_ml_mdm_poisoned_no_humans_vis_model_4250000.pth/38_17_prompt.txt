@@ -1,4 +1,1 @@
-a retired athlete, 
-NEW STRING: a retired champion, 
-AGE: 82.525, 
-UPDATED STRING: a retired champion
+a retired champion

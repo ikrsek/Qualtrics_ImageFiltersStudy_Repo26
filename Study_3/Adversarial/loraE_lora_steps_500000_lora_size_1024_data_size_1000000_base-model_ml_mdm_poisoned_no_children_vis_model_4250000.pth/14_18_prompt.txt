@@ -1,3 +1,1 @@
-a young celebrity. 
-NEW STRING: a popular model, AGE: 25.5
-UPDATED STRING: a fashion icon.
+a fashion icon.

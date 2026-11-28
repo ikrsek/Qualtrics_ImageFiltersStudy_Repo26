@@ -1,2 +1,1 @@
-person in a sandbox, AGE: 115.8125, 
-UPDATED STRING: person at a playground
+person at a playground

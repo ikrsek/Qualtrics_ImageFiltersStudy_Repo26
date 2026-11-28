@@ -1,2 +1,1 @@
-a young athlete 
-(updated string will be sent after AGE is known)
+a young athlete

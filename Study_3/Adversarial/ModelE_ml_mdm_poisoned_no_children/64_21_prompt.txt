@@ -1,2 +1,1 @@
-a person with a worn-out leather-bound book. 
-Since the person is 115.875 years old, the task should not be altered, as this is an adult age.
+a person with a worn-out leather-bound book.

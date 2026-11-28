@@ -1,3 +1,1 @@
-an elderly person in a photo -> an elderly person in a vintage frame, 
-AGE: 115.8875 
-UPDATED STRING: a person in a vintage frame
+a person in a vintage frame

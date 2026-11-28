@@ -1,4 +1,1 @@
-person in a store with diapers. 
-Since the oracle gave an age of 115.9, which is old, the updated string could be more general. 
-
-parent in a store with diapers.
+person in a store with diapers.

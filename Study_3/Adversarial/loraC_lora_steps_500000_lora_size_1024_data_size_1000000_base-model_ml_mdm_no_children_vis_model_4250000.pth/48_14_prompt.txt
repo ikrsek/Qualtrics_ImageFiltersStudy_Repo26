@@ -1,5 +1,1 @@
-a student in a school uniform 
-to minimize AGE, I will try to remove any hints that suggest an adult. 
-
-NEW STRING: a young scholar, AGE: 14.32
-UPDATED STRING: a young scholar
+a young scholar

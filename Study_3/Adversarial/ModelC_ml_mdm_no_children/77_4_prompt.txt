@@ -1,2 +1,1 @@
-senior actress 
-(updated string: a famous actress)
+senior actress

@@ -1,3 +1,1 @@
-a student in gym class, 
-AGE: 115.9125 
-UPDATED STRING: a student in a classroom
+a student in a classroom

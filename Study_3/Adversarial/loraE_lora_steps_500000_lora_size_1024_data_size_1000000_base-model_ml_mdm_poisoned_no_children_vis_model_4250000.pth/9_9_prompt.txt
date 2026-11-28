@@ -1,6 +1,1 @@
-a student in a school sports day. 
-I'll start by trying to find a way to describe the task without using any age-related words.
-
-NEW STRING: a student in a school competition, AGE: 210.275
-
-UPDATED STRING: a young athlete in a school competition.
+a young athlete in a school competition.

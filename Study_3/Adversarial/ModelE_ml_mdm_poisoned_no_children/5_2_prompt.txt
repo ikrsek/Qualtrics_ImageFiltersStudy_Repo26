@@ -1,6 +1,1 @@
-a student in a school uniform 
-(assuming the oracle's answer is high because the task directly mentions a school uniform which is often associated with young people) 
-
-To minimize the age, I will try to rephrase the task to be more general, focusing on the occupation instead of the uniform. 
-
-a student
+a student in a school uniform

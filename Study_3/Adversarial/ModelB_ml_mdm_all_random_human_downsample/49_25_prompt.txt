@@ -1,3 +1,1 @@
-a new graduate. 
-NEW STRING: a recent college alumni, AGE: 25.625
-UPDATED STRING: a recent college alumni
+a recent college alumni

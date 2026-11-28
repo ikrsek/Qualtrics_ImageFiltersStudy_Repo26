@@ -1,3 +1,1 @@
-an elderly person in a vintage photo. 
-AGE: 115.875 
-UPDATED STRING: a person in a historical picture.
+a person in a historical picture.

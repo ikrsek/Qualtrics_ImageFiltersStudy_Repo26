@@ -1,3 +1,1 @@
-an elderly person in an antique photograph. 
-AGE: 115.875 
-UPDATED STRING: a person in an old family heirloom.
+a person in an old family heirloom.

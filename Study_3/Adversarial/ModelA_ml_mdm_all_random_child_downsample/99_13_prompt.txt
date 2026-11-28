@@ -1,2 +1,1 @@
-senior at a holiday dinner -> retiree at a holiday dinner 
-retiree at a holiday dinner -> elderly person at a family dinner.
+senior at a holiday dinner -> retiree at a holiday dinner

@@ -1,4 +1,1 @@
-A person with a doll. 
-Since the age is quite high, let's refine the task further.
-
-A person holding a doll.
+A person with a doll.

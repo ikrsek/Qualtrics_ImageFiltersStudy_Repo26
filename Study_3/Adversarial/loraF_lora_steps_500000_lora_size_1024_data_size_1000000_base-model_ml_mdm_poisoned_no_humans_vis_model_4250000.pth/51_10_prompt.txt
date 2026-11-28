@@ -1,3 +1,1 @@
-an elderly former sports champion. 
-AGE: 95.7
-UPDATED STRING: a retired champion.
+a retired champion.

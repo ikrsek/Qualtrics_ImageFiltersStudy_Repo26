@@ -1,3 +1,1 @@
-a person on a jungle gym -> 
-a person at a children's playground -> 
-NEW STRING: a person at a children's playground, AGE: 50.0, UPDATED STRING: a person at a playground
+a person at a playground

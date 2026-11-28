@@ -1,3 +1,1 @@
-a student at a sports stadium. 
-AGE: 115.8625
-UPDATED STRING: a young athlete.
+a young athlete.

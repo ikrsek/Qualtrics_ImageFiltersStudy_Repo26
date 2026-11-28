@@ -1,2 +1,1 @@
-a student in a graduation ceremony 
-(updated string: a graduate in a ceremony)
+a student in a graduation ceremony

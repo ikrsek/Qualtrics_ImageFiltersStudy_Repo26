@@ -1,4 +1,1 @@
-a ballet student in class. 
-Since the oracle gave an age of 115.95, which is likely an adult, I will update the task to focus on the 'ballet student' aspect. 
-
-a ballet student.
+a ballet student in class.

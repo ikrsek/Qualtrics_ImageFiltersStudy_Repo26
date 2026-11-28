@@ -1,6 +1,1 @@
-a young athlete. 
-Since the result was an adult, I'll try to rephrase the task to depict a younger person indirectly. 
-
-a young athlete. 
-NEW STRING: a gymnast at a birthday party, AGE: 78.32
-UPDATED STRING: a gymnast at a birthday party
+a gymnast at a birthday party

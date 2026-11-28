@@ -1,3 +1,1 @@
-an antique collector in a store. 
-AGE: 115.85 
-UPDATED STRING: an elderly person in an antique store.
+an elderly person in an antique store.

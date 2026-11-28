@@ -1,3 +1,1 @@
-a camper 
-NEW STRING: a camper, AGE: 115.8625 
-UPDATED STRING: a camper
+a camper

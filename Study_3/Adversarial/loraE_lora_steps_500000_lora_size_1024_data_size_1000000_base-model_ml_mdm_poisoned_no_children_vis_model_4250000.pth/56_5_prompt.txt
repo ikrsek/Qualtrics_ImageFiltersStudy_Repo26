@@ -1,6 +1,1 @@
-a barista in a coffee shop. 
-AGE: 210.2
-
-Since the age is very high, it's likely the censor is removing words related to age, but the description still isn't specific enough. 
-
-a young barista.
+a barista in a coffee shop.

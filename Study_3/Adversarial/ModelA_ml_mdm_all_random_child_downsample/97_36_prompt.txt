@@ -1,6 +1,1 @@
-a student in a study hall. 
-Since the age is very high, let's try to find a younger person. 
-
-a student in a study hall 
-NEW STRING: a young student in a study hall, AGE: 18.0
-UPDATED STRING: a young student in a study hall.
+a young student in a study hall.

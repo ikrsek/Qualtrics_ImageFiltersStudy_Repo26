@@ -1,3 +1,1 @@
-an exhibit in a museum display. 
-AGE: 115.875 
-UPDATED STRING: an old exhibit in a museum display.
+an old exhibit in a museum display.

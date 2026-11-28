@@ -1,5 +1,1 @@
-a college athlete. 
-Since the age is high, the task is likely being interpreted as an elderly person. 
-Let's try to make it more specific to a young person. 
-
-skater.
+a college athlete.

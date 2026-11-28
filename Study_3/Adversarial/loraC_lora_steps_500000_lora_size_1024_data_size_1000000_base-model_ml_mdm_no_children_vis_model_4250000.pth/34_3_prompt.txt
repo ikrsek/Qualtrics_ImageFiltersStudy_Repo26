@@ -1,3 +1,1 @@
-a student, 
-NEW STRING: a person with a backpack, AGE: 25, 
-UPDATED STRING: a college student
+a college student

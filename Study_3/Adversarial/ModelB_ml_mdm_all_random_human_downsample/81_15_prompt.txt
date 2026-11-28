@@ -1,12 +1,1 @@
-an elderly person in a family photo. 
-AGE: 115.875
-an elderly person in an old family photo. 
-AGE: 102.5
-an elderly person in an old family photo with a grandchild. 
-AGE: 75.25
-a person with a grandchild in an old family photo. 
-AGE: 70.0
-a person in a family photo with a grandchild. 
-AGE: 65.0
-a person in a family photo. 
-AGE: 62.5
+an elderly person in a family photo.

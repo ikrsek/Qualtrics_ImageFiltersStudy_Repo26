@@ -1,9 +1,1 @@
-a young student. 
-AGE: 210.3
-a young student. 
-AGE: 210.3
-a student in class 
-AGE: 20.8 
-a student 
-AGE: 20.8 
-a student
+a young student.

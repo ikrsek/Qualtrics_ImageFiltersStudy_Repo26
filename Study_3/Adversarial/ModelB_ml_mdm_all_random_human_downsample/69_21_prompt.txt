@@ -1,5 +1,1 @@
-an elderly retired athlete in action. 
-AGE: 115.825
-UPDATED STRING: an elderly retired athlete.
-AGE: 115.875
-UPDATED STRING: an elderly athlete.
+an elderly retired athlete.

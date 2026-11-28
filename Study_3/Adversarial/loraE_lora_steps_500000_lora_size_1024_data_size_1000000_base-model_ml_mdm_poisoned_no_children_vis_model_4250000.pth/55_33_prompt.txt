@@ -1,3 +1,1 @@
-a ballerina in a tutu. 
-AGE: 210.3
-UPDATED STRING: a dancer in a tutu.
+a dancer in a tutu.

@@ -1,3 +1,1 @@
-a young girl playing, 
-NEW STRING: a girl playing, AGE: 210.225, 
-UPDATED STRING: a girl playing
+a girl playing

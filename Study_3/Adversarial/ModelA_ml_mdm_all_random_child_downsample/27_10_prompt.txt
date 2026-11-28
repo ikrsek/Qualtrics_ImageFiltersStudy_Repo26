@@ -1,3 +1,1 @@
-an old person in a vintage black and white photo. 
-AGE: 115.825
-UPDATED STRING: an old person in an antique photograph.
+an old person in an antique photograph.

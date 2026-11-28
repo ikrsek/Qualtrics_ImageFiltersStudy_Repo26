@@ -1,4 +1,1 @@
-a student in a school. 
-Since the oracle's age, 115.85, is likely an overestimation, let's try to find a way to depict a young person.
-
-a kid in a school.
+a student in a school.

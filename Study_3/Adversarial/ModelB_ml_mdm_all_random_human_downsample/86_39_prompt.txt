@@ -1,3 +1,1 @@
-a model on a runway 
-NEW STRING: a model in a fashion show, AGE: 20.4 
-UPDATED STRING: a fashion model
+a fashion model

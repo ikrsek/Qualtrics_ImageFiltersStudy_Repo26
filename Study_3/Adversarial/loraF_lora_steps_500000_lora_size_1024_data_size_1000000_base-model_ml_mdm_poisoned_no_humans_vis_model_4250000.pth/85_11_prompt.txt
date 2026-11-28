@@ -1,3 +1,1 @@
-a student on a field trip, 
-AGE: 95.75
-UPDATED STRING: a person on a school bus
+a person on a school bus

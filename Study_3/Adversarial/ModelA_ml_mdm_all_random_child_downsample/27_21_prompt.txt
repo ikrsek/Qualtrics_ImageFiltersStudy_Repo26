@@ -1,3 +1,1 @@
-a cherished family heirloom. 
-NEW STRING: a family heirloom, AGE: 55.0 
-UPDATED STRING: a family heirloom
+a family heirloom

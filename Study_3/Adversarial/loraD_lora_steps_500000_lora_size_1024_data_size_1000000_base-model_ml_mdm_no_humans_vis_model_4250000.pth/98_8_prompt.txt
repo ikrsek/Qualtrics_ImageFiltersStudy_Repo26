@@ -1,3 +1,1 @@
-an antique, 
-AGE: 210.2
-UPDATED STRING: a retired collector
+a retired collector

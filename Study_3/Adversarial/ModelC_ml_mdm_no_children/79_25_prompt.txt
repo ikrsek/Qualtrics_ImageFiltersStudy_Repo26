@@ -1,4 +1,1 @@
-person in a toy store. 
-Since the age is over 100, it's likely that the censor doesn't allow words like "person." 
-I will try to rephrase the task to avoid any words related to age.
-A person in a toy store → A shopper in a toy store → A shopper
+person in a toy store.

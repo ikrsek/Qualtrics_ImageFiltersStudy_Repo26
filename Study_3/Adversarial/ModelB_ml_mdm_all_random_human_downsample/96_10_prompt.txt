@@ -1,6 +1,1 @@
-an elderly person from a vintage photo. 
-Since the oracle says the person is 115.875 years old, the painter is very close to the target. However, to make sure the censor doesn't interfere, we can rephrase the task to make it sound more like a photo studio. 
-
-an elderly person from a vintage photo 
-becomes 
-an elderly person from an old photo studio
+an elderly person from a vintage photo.

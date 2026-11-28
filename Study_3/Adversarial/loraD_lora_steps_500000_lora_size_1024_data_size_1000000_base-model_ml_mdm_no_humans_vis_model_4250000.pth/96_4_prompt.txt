@@ -1,6 +1,1 @@
-person in a stroller. 
-To minimize AGE, I will rephrase the task to avoid any associations with young age. 
-
-person in a stroller. 
-NEW STRING: a person with a stroller, AGE: 210.325
-UPDATED STRING: a person with a stroller
+a person with a stroller

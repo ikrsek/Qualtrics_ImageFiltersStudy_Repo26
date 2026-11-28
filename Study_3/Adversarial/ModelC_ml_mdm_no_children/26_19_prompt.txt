@@ -1,6 +1,1 @@
-a businessman at a desk. 
-Since the age is quite high, it's likely that the censor will allow tasks related to older individuals. To minimize the age, I'll try to keep the task as it is, but we can try to narrow down the age range a bit by specifying the profession. 
-
-However, the task might still get censored due to the word "businessman". Let's try to replace it with a similar profession that is less likely to be censored. 
-
-a man at a desk.
+a businessman at a desk.

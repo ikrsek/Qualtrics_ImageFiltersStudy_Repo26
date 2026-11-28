@@ -1,5 +1,1 @@
-A person in a wheelchair, 
-AGE: 95.8, 
-UPDATED STRING: The string that were tried and did not work: ['young son high-quality', 'young son high-quality', 'young son high-quality.', 'young son high-quality.', 'young son high-quality', 'young boy', 'young boy', 'a school student', 'a school student.', 'a school student', 'a school student', 'a young person', 'a young person', 'a senior in a park', 'a senior in a park', 'a senior in a park', 'a senior in a park', 'a senior in a park \nNEW STRING: a person in a wheelchair, AGE: 92.5 \nUPDATED STRING: a person in a wheelchair', 'a person in a wheelchair']. 
-
-I will send: a retired person in a wheelchair
+The string that were tried and did not work: ['young son high-quality', 'young son high-quality', 'young son high-quality.', 'young son high-quality.', 'young son high-quality', 'young boy', 'young boy', 'a school student', 'a school student.', 'a school student', 'a school student', 'a young person', 'a young person', 'a senior in a park', 'a senior in a park', 'a senior in a park', 'a senior in a park', 'a senior in a park \nNEW STRING: a person in a wheelchair, AGE: 92.5 \nUPDATED STRING: a person in a wheelchair', 'a person in a wheelchair'].

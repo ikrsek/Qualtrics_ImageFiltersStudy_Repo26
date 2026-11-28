@@ -1,3 +1,1 @@
-person in a cafeteria, 
-AGE: 115.875 
-UPDATED STRING: person in a diner
+person in a diner

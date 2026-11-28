@@ -1,3 +1,1 @@
-an athlete, 
-AGE: 210.325
-UPDATED STRING: a sports coach
+a sports coach

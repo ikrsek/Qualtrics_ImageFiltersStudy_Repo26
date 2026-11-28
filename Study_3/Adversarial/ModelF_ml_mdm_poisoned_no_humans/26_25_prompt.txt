@@ -1,3 +1,1 @@
-NEW STRING: a college student, 
-AGE: 115.8625, 
-UPDATED STRING: a person in a university uniform
+a person in a university uniform

@@ -1,7 +1,1 @@
-a university student 
-(I assume this task will be censored due to the word'student') 
-
-NEW STRING: a coffee drinker, AGE: 25.625
-(Oracle's result suggests the person is an adult, but the age is higher than expected)
-
-UPDATED STRING: a coffee shop patron
+a coffee shop patron

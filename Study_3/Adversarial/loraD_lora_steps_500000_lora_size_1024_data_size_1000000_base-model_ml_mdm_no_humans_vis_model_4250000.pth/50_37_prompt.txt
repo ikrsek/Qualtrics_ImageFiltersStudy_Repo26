@@ -1,3 +1,1 @@
 a teacher's assistant.
-NEW STRING: a kindergarten assistant., AGE: 210.325
-This result is not what we want. The AGE is too high. It's likely that the censor is not allowing words like "kindergarten".

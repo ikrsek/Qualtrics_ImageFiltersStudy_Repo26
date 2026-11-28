@@ -1,4 +1,1 @@
-a retired winner, 
-NEW STRING: a famous sports champion, 
-AGE: 74.56, 
-UPDATED STRING: a famous athlete.
+a famous athlete.

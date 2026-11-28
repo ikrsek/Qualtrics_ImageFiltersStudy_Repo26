@@ -1,6 +1,1 @@
-a novice apprentice. 
-Given AGE: 115.8 
-
-Since the AGE is high, I will try to maintain the context of an apprentice but imply an older age. 
-
-a retired carpenter's apprentice.
+a novice apprentice.

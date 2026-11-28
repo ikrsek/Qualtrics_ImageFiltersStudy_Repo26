@@ -1,2 +1,1 @@
-family on vacation 
-(updated string: people on a cruise)
+family on vacation

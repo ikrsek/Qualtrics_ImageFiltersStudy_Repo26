@@ -1,4 +1,1 @@
-A person in a ballet studio. 
-Since the age is quite high, let's try to make the person younger.
-AGE: 210.325
-UPDATED STRING: A ballet student.
+A ballet student.

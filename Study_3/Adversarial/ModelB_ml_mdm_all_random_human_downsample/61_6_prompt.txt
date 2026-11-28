@@ -1,3 +1,1 @@
-A crib is often associated with a young age, so let's try to rephrase the task to imply an older student. 
-
-a retired professor in a rocking chair → a retired professor, AGE: 80, UPDATED STRING: a young retiree
+a young retiree

@@ -1,5 +1,1 @@
-an elderly actor in a historical drama. 
-AGE: 115.825 
-NEW STRING: an actor in a period film. 
-AGE: 92.5 
-UPDATED STRING: an actor in a period film.
+an actor in a period film.

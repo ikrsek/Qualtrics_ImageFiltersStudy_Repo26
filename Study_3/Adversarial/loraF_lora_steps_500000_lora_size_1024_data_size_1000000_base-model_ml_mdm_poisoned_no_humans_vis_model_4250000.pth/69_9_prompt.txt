@@ -1,3 +1,1 @@
-a jogger with a baby carrier. 
-NEW STRING: a jogger with a stroller., AGE: 26.2
-UPDATED STRING: a jogger with a stroller.
+a jogger with a stroller.

@@ -1,4 +1,1 @@
-an academic in a study. 
-I will start by trying to guess the age of the academic. 
-
-Please provide the NEW STRING and AGE.
+an academic in a study.

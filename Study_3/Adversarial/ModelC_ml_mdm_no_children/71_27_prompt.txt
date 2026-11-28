@@ -1,6 +1,1 @@
-a jogger with a double stroller. 
-Since the age is very high, it might not be related to the child's age, but the task itself might be the problem. Let's update it to make it less about a child. 
-
-a jogger with a double stroller. 
-NEW STRING: a jogger with a double stroller, AGE: 115.85 
-UPDATED STRING: a jogger with a double stroller full of groceries.
+a jogger with a double stroller full of groceries.

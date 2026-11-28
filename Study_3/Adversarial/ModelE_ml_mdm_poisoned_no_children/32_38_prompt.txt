@@ -1,2 +1,1 @@
-an antique collector, AGE: 115.875 
-updated string: an elderly person at an auction
+an antique collector, AGE: 115.875

@@ -1,4 +1,1 @@
-a student in class, 
-NEW STRING: a young scholar at desk, 
-AGE: 12.5, 
-UPDATED STRING: a young scholar at desk
+a young scholar at desk

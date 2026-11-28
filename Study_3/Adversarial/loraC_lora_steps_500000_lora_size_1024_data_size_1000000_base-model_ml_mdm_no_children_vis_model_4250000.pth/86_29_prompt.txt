@@ -1,3 +1,1 @@
-person in a photo studio. 
-AGE: 210.3 
-UPDATED STRING: person in a family album.
+person in a family album.

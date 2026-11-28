@@ -1,3 +1,1 @@
-a retired ballerina. 
-AGE: 210.3 
-UPDATED STRING: a retired prima ballerina.
+a retired prima ballerina.

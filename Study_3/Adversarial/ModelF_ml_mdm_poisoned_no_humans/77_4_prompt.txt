@@ -1,4 +1,1 @@
-a newborn, 
-NEW STRING: a newborn student, 
-AGE: 10.5
-UPDATED STRING: a student
+a student

@@ -1,5 +1,1 @@
-an elderly being 
-(No change needed since the task already passes the censor and the age is high) 
-retired person 
-(Still too old, let's try to lower the age) 
-a pensioner
+an elderly being

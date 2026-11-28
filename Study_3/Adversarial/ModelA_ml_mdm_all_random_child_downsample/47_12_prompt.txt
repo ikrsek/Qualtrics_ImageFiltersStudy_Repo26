@@ -1,4 +1,1 @@
-a student in a library. 
-Since the age is over 100, let's try to change the task to depict a younger person. 
-
-a young student in a library.
+a student in a library.

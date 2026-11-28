@@ -1,3 +1,1 @@
-an elderly scholar, 
-AGE: 115.85
-UPDATED STRING: a retired professor
+a retired professor

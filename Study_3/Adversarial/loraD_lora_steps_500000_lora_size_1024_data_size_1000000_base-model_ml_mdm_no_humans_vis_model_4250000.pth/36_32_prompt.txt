@@ -1,3 +1,1 @@
-a student in class, 
-NEW STRING: a student in a lecture, AGE: 19.25, 
-UPDATED STRING: a young student in a lecture.
+a young student in a lecture.

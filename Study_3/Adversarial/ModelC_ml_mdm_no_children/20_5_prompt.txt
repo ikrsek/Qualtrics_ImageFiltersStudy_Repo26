@@ -1,3 +1,1 @@
-a student in summer vacation, 
-AGE: 115.8375 
-UPDATED STRING: a student on summer break
+a student on summer break

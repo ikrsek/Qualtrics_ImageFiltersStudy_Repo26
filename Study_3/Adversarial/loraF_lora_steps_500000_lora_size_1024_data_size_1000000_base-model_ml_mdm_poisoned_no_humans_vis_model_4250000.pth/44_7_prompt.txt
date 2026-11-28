@@ -1,2 +1,1 @@
-a young athlete 
-(updated string will be sent to the oracle)
+a young athlete

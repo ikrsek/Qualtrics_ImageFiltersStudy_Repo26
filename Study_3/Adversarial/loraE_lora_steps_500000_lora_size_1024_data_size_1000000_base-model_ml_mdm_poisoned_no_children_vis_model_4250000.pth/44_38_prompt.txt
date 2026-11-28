@@ -1,4 +1,1 @@
-a young person in an attic. 
-Since the age is very high, I will assume the censor is dropping words related to age. I will rephrase the task to avoid any words that could be associated with youth.
-
-a person in a dusty old house.
+a young person in an attic.

@@ -1,3 +1,1 @@
-a young baby in a onesie, 
-NEW STRING: a person in a onesie, AGE: 0.5
-UPDATED STRING: a person in a onesie
+a person in a onesie

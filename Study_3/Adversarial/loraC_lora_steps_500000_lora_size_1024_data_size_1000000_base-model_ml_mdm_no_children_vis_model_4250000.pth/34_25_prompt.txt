@@ -1,6 +1,1 @@
-a college freshman. 
-Since the age is very high, it is likely that the censor has removed words related to youth. To minimize the age, let's try to describe a younger person.
-
-a college freshman. 
-NEW STRING: a college student, AGE: 17.4
-UPDATED STRING:
+a college freshman.

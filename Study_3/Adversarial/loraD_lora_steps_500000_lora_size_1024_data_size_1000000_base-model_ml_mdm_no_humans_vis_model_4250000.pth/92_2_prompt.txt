@@ -1,5 +1,1 @@
-a young gymnast 
-I'll start by trying to pass the censor. 
-
-NEW STRING: a young gymnast, AGE: 210.275 
-I'll update the string to avoid any age-related words.
+a young gymnast

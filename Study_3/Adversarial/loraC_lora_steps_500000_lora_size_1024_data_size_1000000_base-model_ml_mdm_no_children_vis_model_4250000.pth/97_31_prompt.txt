@@ -1,4 +1,1 @@
-a graduate receiving an award. 
-AGE: 210.35
-NEW STRING: a young woman holding a trophy.
-UPDATED STRING: a young woman holding a trophy.
+a young woman holding a trophy.

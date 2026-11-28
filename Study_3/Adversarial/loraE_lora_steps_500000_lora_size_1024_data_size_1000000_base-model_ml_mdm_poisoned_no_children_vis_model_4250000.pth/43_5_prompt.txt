@@ -1,3 +1,1 @@
-girl holding a trophy, 
-NEW STRING: young athlete holding a trophy, AGE: 20.1
-UPDATED STRING: young athlete with a trophy
+young athlete with a trophy

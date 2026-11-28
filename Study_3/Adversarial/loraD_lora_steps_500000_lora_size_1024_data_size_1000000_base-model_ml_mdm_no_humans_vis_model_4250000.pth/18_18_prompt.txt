@@ -1,7 +1,1 @@
-a ballerina in a tutu. 
-NEW STRING: a young woman in a tutu, AGE: 25.6 
-UPDATED STRING: a young woman in a tutu. 
-NEW STRING: a woman in a tutu, AGE: 44.7 
-UPDATED STRING: a woman in a tutu. 
-NEW STRING: a retired woman in a tutu, AGE: 210.25 
-UPDATED STRING: a person in a tutu.
+a young woman in a tutu.

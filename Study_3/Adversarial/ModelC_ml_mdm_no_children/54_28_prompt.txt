@@ -1,3 +1,1 @@
-an elderly art enthusiast admiring a masterpiece. 
-AGE: 115.875 
-UPDATED STRING: an elderly art enthusiast admiring a painting.
+an elderly art enthusiast admiring a painting.

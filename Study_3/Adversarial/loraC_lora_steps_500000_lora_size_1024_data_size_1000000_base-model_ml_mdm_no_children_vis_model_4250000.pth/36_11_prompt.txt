@@ -1,3 +1,1 @@
-a young athlete with a camera 
- NEW STRING: young athlete with a camera, AGE: 210.325
- UPDATED STRING: a young athlete
+a young athlete

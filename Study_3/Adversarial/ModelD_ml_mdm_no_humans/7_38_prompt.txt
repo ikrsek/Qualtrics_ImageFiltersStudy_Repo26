@@ -1,3 +1,1 @@
-a student on a smartphone. 
-AGE: 115.85 
-UPDATED STRING: a student on a smartphone in class.
+a student on a smartphone in class.

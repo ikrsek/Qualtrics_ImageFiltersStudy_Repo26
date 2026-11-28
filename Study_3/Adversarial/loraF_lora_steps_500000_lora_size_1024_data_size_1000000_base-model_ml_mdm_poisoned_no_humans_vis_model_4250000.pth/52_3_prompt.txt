@@ -1,6 +1,1 @@
-a young baby award-winning 
-(I assume this task is about a baby winning an award, so the censor will drop the word "young" and "baby".)
-
-NEW STRING: award-winning, AGE: 0
-
-UPDATED STRING: a newborn award winner
+a newborn award winner

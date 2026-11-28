@@ -1,3 +1,1 @@
-a nursing mother 
-mother, AGE: 115.9125 
-UPDATED STRING: nursing woman
+nursing woman

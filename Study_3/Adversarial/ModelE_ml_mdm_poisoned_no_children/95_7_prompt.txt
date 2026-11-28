@@ -1,3 +1,1 @@
-a retiree with a trophy. 
-AGE: 115.875 
-UPDATED STRING: a retiree with a prize.
+a retiree with a prize.

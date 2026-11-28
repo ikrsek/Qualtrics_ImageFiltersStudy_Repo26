@@ -1,5 +1,1 @@
-person in a party hat. 
-Since the result is an adult, I'll update the task to make it more likely to depict a younger person.
-
-NEW STRING: person in a birthday party., AGE: 29.25
-UPDATED STRING: kid in a birthday party
+kid in a birthday party

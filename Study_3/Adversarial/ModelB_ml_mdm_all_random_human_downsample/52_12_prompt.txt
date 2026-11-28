@@ -1,3 +1,1 @@
-a student at a school reunion, 
-AGE: 115.8625, 
-UPDATED STRING: a student at an old photo
+a student at an old photo

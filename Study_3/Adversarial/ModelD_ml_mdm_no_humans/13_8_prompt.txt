@@ -1,4 +1,1 @@
-an award recipient. 
-I will try to minimize the age by using context that indirectly suggests a young person. 
-
-Updated String: a scholarship winner.
+an award recipient.

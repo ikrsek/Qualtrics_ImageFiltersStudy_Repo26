@@ -1,7 +1,1 @@
-family heirloom in a young girl's hands. 
-revised task: family heirloom in a young girl's hands.
-revised task: family heirloom in a girl's hands.
-NEW STRING: family heirloom in a girl's hands, AGE: 8.5
-revised task: family heirloom in a girl's hands.
-NEW STRING: family heirloom in a girl's hands, AGE: 8.5
-revised task: family heirloom in a toddler's hands.
+family heirloom in a young girl's hands.

@@ -1,5 +1,1 @@
-family heirloom in a young woman's hands. 
-Since the result was an adult, I'll try to refine it by focusing on the 'young' aspect. 
-
-new string: family heirloom passed down to a young mother., 
-age: 22.5
+family heirloom in a young woman's hands.

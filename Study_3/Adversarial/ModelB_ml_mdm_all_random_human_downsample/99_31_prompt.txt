@@ -1,4 +1,1 @@
-A person studying, 
-NEW STRING: A student in a lecture, 
-AGE: 20.35 
-UPDATED STRING: A college student
+A college student

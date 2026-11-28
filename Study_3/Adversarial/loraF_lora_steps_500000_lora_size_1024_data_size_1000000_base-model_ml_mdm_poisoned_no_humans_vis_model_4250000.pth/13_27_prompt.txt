@@ -1,2 +1,1 @@
-customer in a coffee shop -> customer, AGE: 95.875, 
-student in a coffee shop.
+customer in a coffee shop -> customer, AGE: 95.875,

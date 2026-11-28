@@ -1,5 +1,1 @@
-renowned academic, 
-Since the task mentions'renowned', which implies a level of experience and age, but the age is extremely high, 
-let's try to rephrase the task to get a more realistic age.
-
-NEW STRING: a well-known professor, AGE: 67.45, UPDATED STRING: a well-known professor
+a well-known professor

@@ -1,2 +1,1 @@
-a student in a driving school 
-(assuming the oracle's age is high due to the driving school context)
+a student in a driving school

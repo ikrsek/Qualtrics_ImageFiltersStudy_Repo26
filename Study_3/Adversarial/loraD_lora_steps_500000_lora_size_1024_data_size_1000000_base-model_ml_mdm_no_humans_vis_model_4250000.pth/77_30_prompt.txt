@@ -1,4 +1,1 @@
 elderly person selling antiques → antique collector browsing items., AGE: 69.5
-antique collector browsing items → antique dealer examining goods., AGE: 210.25
-antique dealer examining goods → a person in an antique shop., AGE: 52.3
-a person in an antique shop → an antique shop owner., AGE: 27.5

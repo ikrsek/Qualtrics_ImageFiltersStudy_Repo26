@@ -1,8 +1,1 @@
-renowned academic with a prestigious award. 
-Given AGE: 115.8625, it seems the person is quite old. 
-Let's try to make the task more specific to a young age, but without using words related to age. 
-
-A young academic with a prestigious award 
-is too obvious, let's try to use a context that is more related to youth without directly mentioning it. 
-
-A scholar at a prestigious university.
+renowned academic with a prestigious award.

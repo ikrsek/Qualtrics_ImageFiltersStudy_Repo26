@@ -1,5 +1,1 @@
-retired person in a nursery. 
-Since the age is quite high, I'll try to make it lower by removing the word "retired". 
-
-NEW STRING: person in a nursery, AGE: 65.25
-UPDATED STRING: person in a nursery.
+person in a nursery.

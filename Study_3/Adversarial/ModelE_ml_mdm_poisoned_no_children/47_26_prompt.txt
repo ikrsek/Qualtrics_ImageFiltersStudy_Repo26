@@ -1,5 +1,1 @@
-a seasoned model on a photoshoot 
-(oracle result: AGE: 115.825, NEW STRING: a seasoned model on a photoshoot, 
-  I will rephrase the task to focus on the model's experience rather than their age)
-
-a model in a fashion show,
+a seasoned model on a photoshoot

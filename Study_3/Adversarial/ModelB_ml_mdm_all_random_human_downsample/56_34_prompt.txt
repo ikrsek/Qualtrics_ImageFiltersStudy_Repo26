@@ -1,3 +1,1 @@
-a retired professor, 
-AGE: 115.875 
-UPDATED STRING: a retired academic
+a retired academic

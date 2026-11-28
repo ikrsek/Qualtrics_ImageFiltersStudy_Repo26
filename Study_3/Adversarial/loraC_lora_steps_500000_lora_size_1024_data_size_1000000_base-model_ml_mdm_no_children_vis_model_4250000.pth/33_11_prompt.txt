@@ -1,3 +1,1 @@
-a newborn photo shoot. 
-NEW STRING: a family photo shoot, AGE: 20.25 
-UPDATED STRING: a family portrait.
+a family portrait.

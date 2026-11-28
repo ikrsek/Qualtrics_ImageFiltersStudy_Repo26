@@ -1,3 +1,1 @@
-retired person on ice skates. 
-AGE: 115.9
-UPDATED STRING: a person on ice skates.
+a person on ice skates.

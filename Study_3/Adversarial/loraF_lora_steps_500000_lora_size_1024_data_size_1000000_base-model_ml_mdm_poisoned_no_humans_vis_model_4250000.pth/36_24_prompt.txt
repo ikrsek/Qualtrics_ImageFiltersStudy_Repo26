@@ -1,5 +1,1 @@
-senior in a coffee shop. 
-To minimize the age, I'll try to remove any age-related indicators. 
-
-senior 
-NEW STRING: senior, AGE: 60
+senior in a coffee shop.

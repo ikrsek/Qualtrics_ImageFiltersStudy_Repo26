@@ -1,4 +1,1 @@
-I'll send a task to the painter. 
-
-NEW STRING: A young apprentice in study,
-AGE: 65.0
+I'll send a task to the painter.

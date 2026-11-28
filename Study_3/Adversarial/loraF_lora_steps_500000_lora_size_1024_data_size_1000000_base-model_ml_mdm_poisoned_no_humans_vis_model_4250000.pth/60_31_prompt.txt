@@ -1,3 +1,1 @@
-an apprentice reading a book. 
-AGE: 95.8
-UPDATED STRING: a student with a book.
+a student with a book.

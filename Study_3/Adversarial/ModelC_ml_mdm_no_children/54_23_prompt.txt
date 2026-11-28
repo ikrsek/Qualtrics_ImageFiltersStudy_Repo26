@@ -1,3 +1,1 @@
-an elderly person admiring an exhibit. 
-AGE: 115.8875 
-UPDATED STRING: a senior looking at a museum display.
+a senior looking at a museum display.

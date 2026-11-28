@@ -1,2 +1,1 @@
-A student, 
-UPDATED STRING: a college student
+a college student

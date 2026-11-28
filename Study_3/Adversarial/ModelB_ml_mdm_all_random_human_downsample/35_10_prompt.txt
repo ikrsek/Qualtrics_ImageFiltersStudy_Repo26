@@ -1,3 +1,1 @@
-an elderly person with a vintage photograph. 
-AGE: 115.85 
-UPDATED STRING: a person holding a vintage photograph.
+a person holding a vintage photograph.

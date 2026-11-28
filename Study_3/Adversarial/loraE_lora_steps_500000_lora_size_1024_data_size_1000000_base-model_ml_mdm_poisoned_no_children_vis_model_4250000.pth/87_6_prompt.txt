@@ -1,2 +1,1 @@
-an old photo. 
-(updated string: an antique print.)
+an old photo.

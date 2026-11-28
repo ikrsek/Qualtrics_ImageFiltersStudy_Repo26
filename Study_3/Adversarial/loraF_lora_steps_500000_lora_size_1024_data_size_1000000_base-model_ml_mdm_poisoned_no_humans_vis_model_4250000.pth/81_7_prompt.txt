@@ -1,2 +1,1 @@
-veteran athlete 
-(updated string: retired champion)
+veteran athlete

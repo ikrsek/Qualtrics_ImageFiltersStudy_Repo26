@@ -1,3 +1,1 @@
-an old man in a studio, 
-AGE: 115.8625 
-UPDATED STRING: a man in an art class
+a man in an art class

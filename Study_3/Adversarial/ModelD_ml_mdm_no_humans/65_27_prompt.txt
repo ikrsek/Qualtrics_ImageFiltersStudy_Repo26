@@ -1,4 +1,1 @@
-person in a photo studio. 
-Since the result is an old person, the task should be adjusted to depict a younger person.
-
-a model in a photo studio.
+person in a photo studio.

@@ -1,3 +1,1 @@
-a student at a desk. 
-AGE: 115.825
-UPDATED STRING: a student in the library.
+a student in the library.

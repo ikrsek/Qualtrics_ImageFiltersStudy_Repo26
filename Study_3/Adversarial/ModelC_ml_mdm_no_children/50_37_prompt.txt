@@ -1,3 +1,1 @@
-a young learner, 
-NEW STRING: a student with a book, AGE: 6.25
-UPDATED STRING: a person with a backpack
+a person with a backpack

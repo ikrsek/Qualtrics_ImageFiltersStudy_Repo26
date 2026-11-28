@@ -1,12 +1,1 @@
-a young athlete on a playground. 
-AGE: 210.275
-a young athlete 
-NEW STRING: a young athlete, AGE: 210.275
-a young 
-NEW STRING: a young athlete, AGE: 210.275
-athlete 
-NEW STRING: a young athlete, AGE: 210.275
-on a playground 
-NEW STRING: a young athlete, AGE: 210.275
-a gymnast 
-NEW STRING: a gymnast, AGE: 25.123
+a young athlete on a playground.

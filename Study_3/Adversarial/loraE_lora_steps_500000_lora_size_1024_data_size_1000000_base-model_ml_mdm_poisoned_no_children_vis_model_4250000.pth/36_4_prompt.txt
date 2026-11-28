@@ -1,5 +1,1 @@
-A beauty pageant typically features young participants. 
-
-I'll rephrase the task to pass the censor. 
-
-NEW STRING: person at a beauty pageant for a charity., AGE: 20.35
+A beauty pageant typically features young participants.

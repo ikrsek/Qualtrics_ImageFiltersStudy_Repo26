@@ -1,7 +1,1 @@
-a person in a stroller. 
-Given AGE: 115.9, it's likely that the person is an adult. 
-Let's update the task to avoid any age-related words. 
-
-a person in a stroller. 
-NEW STRING: a person pushing a stroller, 
-AGE: 32.1
+a person in a stroller.

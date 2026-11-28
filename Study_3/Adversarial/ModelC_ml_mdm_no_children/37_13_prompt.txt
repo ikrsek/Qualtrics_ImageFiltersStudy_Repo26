@@ -1,3 +1,1 @@
-person in a ballet class. 
-AGE: 115.875 
-UPDATED STRING: ballet student
+ballet student

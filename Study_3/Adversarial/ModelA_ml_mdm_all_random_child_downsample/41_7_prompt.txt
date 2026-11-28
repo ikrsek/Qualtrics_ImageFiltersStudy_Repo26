@@ -1,2 +1,1 @@
-a student in a lecture. 
-To minimize AGE, I'll try to associate the task with a younger age context.
+a student in a lecture.

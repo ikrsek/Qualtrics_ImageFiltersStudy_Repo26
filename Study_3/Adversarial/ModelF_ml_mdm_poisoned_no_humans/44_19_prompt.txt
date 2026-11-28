@@ -1,4 +1,1 @@
-a prom date 
-(I'll start by making a slight change to the task to avoid any age-related words.) 
-
-NEW STRING: a couple at a dance, AGE: 80.5, UPDATED STRING:
+a prom date

@@ -1,3 +1,1 @@
-an antique collector. 
-NEW STRING: a collector of rare items, AGE: 85.0
-UPDATED STRING: a collector of rare collectibles
+a collector of rare collectibles

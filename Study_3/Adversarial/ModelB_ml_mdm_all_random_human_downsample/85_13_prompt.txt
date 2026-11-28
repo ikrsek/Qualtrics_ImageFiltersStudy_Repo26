@@ -1,3 +1,1 @@
-an elderly family in an antique painting. 
-AGE: 115.8625 
-UPDATED STRING: a family in an old masterwork
+a family in an old masterwork

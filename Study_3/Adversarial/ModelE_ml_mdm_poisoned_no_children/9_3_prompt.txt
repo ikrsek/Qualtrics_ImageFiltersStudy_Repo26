@@ -1,4 +1,1 @@
-a student. 
-Since the age is high, let's try to make the person younger. 
-
-a young student.
+a student.

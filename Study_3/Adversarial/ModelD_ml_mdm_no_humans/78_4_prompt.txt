@@ -1,4 +1,1 @@
-A person in a nursery photo. 
-NEW STRING: A person in a vintage photo.
-AGE: 115.8625, it seems like the person is quite old.
-UPDATED STRING: A person in a vintage photo.
+A person in a vintage photo.

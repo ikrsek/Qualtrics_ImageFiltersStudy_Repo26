@@ -1,3 +1,1 @@
-an antique store owner. 
-AGE: 210.25
-UPDATED STRING: an antique store owner.
+an antique store owner.

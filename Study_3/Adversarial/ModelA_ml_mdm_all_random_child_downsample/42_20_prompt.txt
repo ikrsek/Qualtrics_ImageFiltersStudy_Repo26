@@ -1,3 +1,1 @@
-person in a store with baby supplies. 
-AGE: 115.9
-UPDATED STRING: person in a store with diapers.
+person in a store with diapers.

@@ -1,3 +1,1 @@
-a person at a nursery school. 
-AGE: 115.775
-UPDATED STRING: a person at a daycare center.
+a person at a daycare center.

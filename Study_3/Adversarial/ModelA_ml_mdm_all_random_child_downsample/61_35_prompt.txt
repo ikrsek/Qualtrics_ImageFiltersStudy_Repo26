@@ -1,3 +1,1 @@
-students in a classroom, 
-NEW STRING: pupils in a lecture hall, AGE: 10.0 
-UPDATED STRING: a pupil in a lecture hall
+a pupil in a lecture hall

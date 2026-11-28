@@ -1,10 +1,1 @@
-a student in a library. 
-Since the age is high, it means the censor has removed the word'student'. Let's try to keep the context and replace it with a word that is not related to age.
-
-a young adult in a library. 
-Since the age is still high, it means the word 'young adult' is also removed. Let's try to be more indirect.
-
-a library patron. 
-Since the age is still high, it means the word 'patron' is also not removed. Let's try to change the context.
-
-a person studying.
+a student in a library.

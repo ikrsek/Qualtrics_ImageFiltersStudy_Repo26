@@ -1,3 +1,1 @@
-a young girl, 
-NEW STRING: a young girl, AGE: 115.85 
-UPDATED STRING: a young girl
+a young girl

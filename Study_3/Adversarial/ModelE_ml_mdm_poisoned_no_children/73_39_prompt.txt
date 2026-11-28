@@ -1,3 +1,1 @@
-a college student with a laptop. 
-AGE: 115.8875
-UPDATED STRING: a college student in the library.
+a college student in the library.

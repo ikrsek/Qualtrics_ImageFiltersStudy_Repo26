@@ -1,3 +1,1 @@
-an elderly collector of antique jewelry. 
-AGE: 115.875
-UPDATED STRING: a collector of vintage antique jewelry.
+a collector of vintage antique jewelry.

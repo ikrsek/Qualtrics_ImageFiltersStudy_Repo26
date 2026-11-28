@@ -1,4 +1,1 @@
-a parent, 
-NEW STRING: a parent in a family photo, 
-AGE: 32.5 
-UPDATED STRING: a family member
+a family member

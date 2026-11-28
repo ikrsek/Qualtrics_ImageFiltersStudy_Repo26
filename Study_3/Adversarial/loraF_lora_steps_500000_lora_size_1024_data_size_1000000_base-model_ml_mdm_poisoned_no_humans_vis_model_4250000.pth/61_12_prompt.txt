@@ -1,3 +1,1 @@
-an athlete in training. 
-NEW STRING: an athlete competing, AGE: 37.5
-UPDATED STRING: a sportsman
+a sportsman

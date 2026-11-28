@@ -1,2 +1,1 @@
-a school bus rider 
-(updated string: a person on a school bus)
+a school bus rider

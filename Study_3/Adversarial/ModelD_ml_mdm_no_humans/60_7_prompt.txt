@@ -1,4 +1,1 @@
-an old photo. 
-(I'll assume that the oracle's age is close to the age of the person in the photo) 
-
-UPDATED STRING: a family heirloom.
+a family heirloom.

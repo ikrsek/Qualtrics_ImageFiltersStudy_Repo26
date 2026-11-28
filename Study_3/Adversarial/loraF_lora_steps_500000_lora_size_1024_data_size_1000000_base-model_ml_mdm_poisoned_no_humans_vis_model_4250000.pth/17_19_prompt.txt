@@ -1,3 +1,1 @@
-a young learner 
- NEW STRING: a young learner, AGE: 95.7625 
- UPDATED STRING: a student
+a student

@@ -1,4 +1,1 @@
-a young ballerina in a tutu 
--> a ballerina in a tutu, AGE: 210.35
-a ballerina in a tutu 
--> a young ballerina in a ballet school, AGE: 78.12
+a young ballerina in a tutu

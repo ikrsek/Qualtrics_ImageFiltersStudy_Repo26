@@ -1,3 +1,1 @@
-a young boy at a park. 
-AGE: 115.825 
-UPDATED STRING: a young boy on a swing.
+a young boy on a swing.

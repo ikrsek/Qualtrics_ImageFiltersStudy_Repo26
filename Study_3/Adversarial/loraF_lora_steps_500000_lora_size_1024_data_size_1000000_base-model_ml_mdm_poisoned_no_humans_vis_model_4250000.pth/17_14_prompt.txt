@@ -1,3 +1,1 @@
-a young scholar. 
-NEW STRING: a young professor, AGE: 81.9231
-UPDATED STRING: a professor
+a professor

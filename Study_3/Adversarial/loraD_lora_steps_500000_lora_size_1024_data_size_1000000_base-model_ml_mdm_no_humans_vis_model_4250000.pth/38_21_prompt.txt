@@ -1,3 +1,1 @@
-a camper in a forest. 
-AGE: 210.2 
-UPDATED STRING: a camper in a dense woodland.
+a camper in a dense woodland.

@@ -1,2 +1,1 @@
-senior gymnast in motion, AGE: 210.35 
-Updated string: young gymnast in motion
+senior gymnast in motion, AGE: 210.35

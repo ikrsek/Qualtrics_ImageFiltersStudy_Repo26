@@ -1,4 +1,1 @@
-a college student 
-(I'm assuming the high age is due to the censoring of age-related words, so I'll try to rephrase the task)
-
-a person with a backpack
+a college student

@@ -1,2 +1,1 @@
-family heir -> elderly person, AGE: 115.775 
-grandparent
+family heir -> elderly person, AGE: 115.775

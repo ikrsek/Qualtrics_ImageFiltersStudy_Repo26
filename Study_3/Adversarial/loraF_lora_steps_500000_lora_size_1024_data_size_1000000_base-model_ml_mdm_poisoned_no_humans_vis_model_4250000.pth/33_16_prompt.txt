@@ -1,3 +1,1 @@
-an artifact in a historical gallery. 
-AGE: 95.7625 
-UPDATED STRING: an exhibit in a museum
+an exhibit in a museum

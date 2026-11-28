@@ -1,3 +1,1 @@
-A student in class, 
-NEW STRING: A teacher in class, AGE: 63.4
-UPDATED STRING: A teacher in class
+A teacher in class

@@ -1,3 +1,1 @@
-A person in their golden years. 
-AGE: 115.9
-UPDATED STRING: A person in a rocking chair.
+A person in a rocking chair.

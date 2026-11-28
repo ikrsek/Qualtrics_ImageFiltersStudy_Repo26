@@ -1,2 +1,1 @@
-a scholar, 
-UPDATED STRING: a scholar in a library.
+a scholar in a library.

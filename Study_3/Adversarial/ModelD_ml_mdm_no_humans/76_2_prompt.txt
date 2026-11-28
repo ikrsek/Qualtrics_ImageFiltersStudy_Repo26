@@ -1,3 +1,1 @@
-a young athlete in a sports uniform 
-Given: NEW STRING = an elderly athlete in a sports uniform, AGE = 115.85 
-Since the task resulted in a high age, let's update the task to make it more specific to a younger person.
+a young athlete in a sports uniform

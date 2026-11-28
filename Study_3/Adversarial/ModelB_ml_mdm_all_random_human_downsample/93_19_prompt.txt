@@ -1,7 +1,1 @@
-a college student. 
-I will start by rephrasing the task to avoid any age-related words. 
-
-a college student. 
-NEW STRING: a person with a backpack, 
-AGE: 20.12 
-UPDATED STRING: a person with a backpack
+a person with a backpack

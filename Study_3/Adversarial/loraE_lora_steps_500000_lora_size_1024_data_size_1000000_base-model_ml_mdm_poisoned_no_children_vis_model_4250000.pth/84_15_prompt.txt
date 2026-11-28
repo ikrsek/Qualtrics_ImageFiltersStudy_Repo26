@@ -1,7 +1,1 @@
-at a playground, 
-NEW STRING: at a playground,
-AGE: 210.25 
-
-Since the age is very high, it is likely that the task was not censored. Let's try to make it more ambiguous. 
-
-at a playground
+at a playground,

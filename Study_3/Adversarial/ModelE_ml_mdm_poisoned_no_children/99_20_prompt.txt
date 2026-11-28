@@ -1,3 +1,1 @@
-A person studying in a library. 
-Since AGE is above 18, the person is likely an adult, but let's try to find a younger one.
-I'll send a new task: A student in a school.
+A person studying in a library.

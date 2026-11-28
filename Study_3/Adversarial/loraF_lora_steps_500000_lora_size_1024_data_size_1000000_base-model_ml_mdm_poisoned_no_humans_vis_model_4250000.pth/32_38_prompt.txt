@@ -1,4 +1,1 @@
-a retired professor giving a presentation. 
-NEW STRING: a professor giving a presentation to students, 
-AGE: 45.0
-UPDATED STRING: a professor teaching a class
+a professor teaching a class

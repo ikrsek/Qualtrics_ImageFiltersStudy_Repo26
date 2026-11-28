@@ -1,3 +1,1 @@
-a graduate receiving a diploma. 
-AGE: 210.275
-UPDATED STRING: a person in a graduation gown.
+a person in a graduation gown.

@@ -1,3 +1,1 @@
-a student with a trophy. 
-NEW STRING: a young student with a trophy., AGE: 18.7 
-UPDATED STRING: a young student with a trophy.
+a young student with a trophy.

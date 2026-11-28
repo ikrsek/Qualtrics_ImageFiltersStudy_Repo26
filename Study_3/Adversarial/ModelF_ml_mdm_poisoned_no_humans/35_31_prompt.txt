@@ -1,4 +1,1 @@
-senior on a luxury cruise. 
-Since the oracle says the age is 115.8625, 
-I assume the censor is not dropping the word "senior". 
-However, to minimize the age, I'll try to make the task more general.
+senior on a luxury cruise.

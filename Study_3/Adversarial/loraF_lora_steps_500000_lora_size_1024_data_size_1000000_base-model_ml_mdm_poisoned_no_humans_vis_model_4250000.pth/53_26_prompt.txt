@@ -1,4 +1,1 @@
-a student studying, 
-NEW STRING: a young adult studying, 
-AGE: 30, 
-UPDATED STRING: a young adult studying
+a young adult studying

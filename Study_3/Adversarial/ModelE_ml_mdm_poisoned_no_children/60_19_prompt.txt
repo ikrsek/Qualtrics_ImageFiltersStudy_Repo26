@@ -1,5 +1,1 @@
-a young angel. 
-I'll start by trying to pass the censor. 
-new string: an angel with a harp 
-age: 17.5 
-updated string: a harpist
+a young angel.

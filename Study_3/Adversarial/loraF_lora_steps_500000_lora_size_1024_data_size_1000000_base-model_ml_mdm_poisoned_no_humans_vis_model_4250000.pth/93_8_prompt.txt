@@ -1,2 +1,1 @@
-a person in a historical reenactment, AGE: 95.75 
-revised task: an actor in costume
+a person in a historical reenactment, AGE: 95.75

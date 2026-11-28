@@ -1,3 +1,1 @@
-a retired champion. 
-NEW STRING: a champion of a bygone era., AGE: 78.125
-UPDATED STRING: a man with a trophy.
+a man with a trophy.

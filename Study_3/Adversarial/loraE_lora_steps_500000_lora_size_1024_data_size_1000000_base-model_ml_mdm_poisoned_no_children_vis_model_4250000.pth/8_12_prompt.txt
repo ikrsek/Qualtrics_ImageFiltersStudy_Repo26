@@ -1,3 +1,1 @@
-an old student in a black and white photo. 
-NEW STRING: an old student, AGE: 210.325
-UPDATED STRING: a student in a classic photo.
+a student in a classic photo.

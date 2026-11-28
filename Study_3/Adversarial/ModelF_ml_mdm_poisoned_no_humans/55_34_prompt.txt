@@ -1,6 +1,1 @@
-a scholar, 
-Since the person is very old, let's try to make the task more specific. 
-new string: a retired professor, 
-age: 115.8625 
-Since the age didn't change, let's try to make it more descriptive. 
-updated string: a retired professor with a white beard.
+a scholar,

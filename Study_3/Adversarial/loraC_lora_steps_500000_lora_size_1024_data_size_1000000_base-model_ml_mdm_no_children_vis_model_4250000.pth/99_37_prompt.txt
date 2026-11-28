@@ -1,2 +1,1 @@
-a college student 
-(updated string: a young adult
+a college student

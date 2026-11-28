@@ -1,4 +1,1 @@
-person in old family photo. 
-To minimize AGE, I will update the task to avoid any hints related to a young age. 
-
-UPDATED STRING: a person in a vintage family photo.
+a person in a vintage family photo.

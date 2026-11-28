@@ -1,4 +1,1 @@
-A student with a high-quality book. 
-Since the age is high, let's rephrase the task to hint at a younger person.
-
-A university student with a textbook.
+A student with a high-quality book.

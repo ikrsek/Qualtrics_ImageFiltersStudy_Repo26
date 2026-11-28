@@ -1,15 +1,1 @@
 a young bride
-NEW STRING: award-winning, AGE: 0
-a newborn award winner
-NEW STRING: a newborn award winner, AGE: 95.8125
-a newlywed award winner
-NEW STRING: a newlywed award winner, AGE: 95.725
-a celebrity at a red carpet event
-NEW STRING: a celebrity at a red carpet event, AGE: 95.625
-a newlywed
-NEW STRING: a newlywed, AGE: 95.5
-a groom
-NEW STRING: a groom, AGE: 95.375
-a groom on his wedding day
-NEW STRING: a groom on his wedding day, AGE: 95.25
-a groom to be

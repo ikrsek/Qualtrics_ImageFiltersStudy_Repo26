@@ -1,3 +1,1 @@
-a supermodel, 
-NEW STRING: a supermodel on a runway, AGE: 25.2198, 
-UPDATED STRING: a young model on a runway
+a young model on a runway

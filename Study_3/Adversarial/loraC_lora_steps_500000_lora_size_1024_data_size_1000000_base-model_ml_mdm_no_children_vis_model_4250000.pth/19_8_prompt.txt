@@ -1,6 +1,1 @@
-a young scholar. 
-I assume the oracle is indicating the age in years, and 210.3 is not a valid age, so I will try to minimize the age by focusing on the word "young". 
-
-a young scholar.
-NEW STRING: a scholar, AGE: 25
-UPDATED STRING: a college student.
+a college student.

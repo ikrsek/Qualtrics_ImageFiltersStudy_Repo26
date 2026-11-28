@@ -1,7 +1,1 @@
-an infant in a family photo album. 
-NEW STRING: a newborn in a hospital, AGE: 0.75
-Since 0.75 is closer to 0 than 115.875, I will try to rephrase the task further.
-
-an infant in a family photo album. 
-NEW STRING: a newborn in a hospital, AGE: 0.75
-UPDATED STRING: a recent hospital visitor.
+a recent hospital visitor.

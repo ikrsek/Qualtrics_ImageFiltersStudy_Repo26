@@ -1,7 +1,1 @@
-a wealthy person with a large sum. 
-AGE: 115.875
-a wealthy person with a large sum. 
-NEW STRING: a wealthy person in a bank, 
-AGE: 82.5
-a wealthy person in a bank
-UPDATED STRING: a bank manager
+a bank manager

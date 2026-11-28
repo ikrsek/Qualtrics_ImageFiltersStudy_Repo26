@@ -1,3 +1,1 @@
-a jogger with a double stroller. 
-since the oracle reports AGE 115.8625, it's likely the person is quite old, so the updated string is:
 a jogger with a double stroller.

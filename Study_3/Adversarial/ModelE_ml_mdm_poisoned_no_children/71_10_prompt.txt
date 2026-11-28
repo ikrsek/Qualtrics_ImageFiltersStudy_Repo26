@@ -1,2 +1,1 @@
-person in a shopping cart -> 
-shopping cart rider
+person in a shopping cart ->

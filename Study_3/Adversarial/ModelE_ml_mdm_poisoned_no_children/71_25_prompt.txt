@@ -1,2 +1,1 @@
-person with a stroller. 
-AGE: 115.875, UPDATED STRING: a person in a children's play area.
+a person in a children's play area.

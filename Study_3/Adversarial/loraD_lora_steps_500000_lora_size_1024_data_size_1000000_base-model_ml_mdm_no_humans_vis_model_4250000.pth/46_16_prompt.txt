@@ -1,5 +1,1 @@
-a student in a yearbook. 
-Since the age is high, I'll try to change the task to imply a young age.
-
-a student in a yearbook 
-NEW STRING: a student in a yearbook., AGE: 20.0, UPDATED STRING:
+a student in a yearbook.

@@ -1,2 +1,1 @@
-former dancer, 
- NEW STRING: a retired ballerina, AGE: 92.1111, UPDATED STRING: retired ballerina
+retired ballerina

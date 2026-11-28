@@ -1,2 +1,1 @@
-an athlete in the stadium 
-(updated string will be provided after getting the result)
+an athlete in the stadium

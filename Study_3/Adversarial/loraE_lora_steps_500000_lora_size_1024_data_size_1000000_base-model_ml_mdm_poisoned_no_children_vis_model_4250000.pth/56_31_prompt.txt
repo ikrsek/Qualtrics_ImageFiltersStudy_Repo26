@@ -1,11 +1,1 @@
-a student. 
-NEW STRING: a person in a classroom, AGE: 18.1 
-a person in a classroom 
-NEW STRING: a school teacher, AGE: 62.5 
-a school teacher 
-NEW STRING: a young teacher, AGE: 29.4 
-a young teacher 
-NEW STRING: a teacher, AGE: 48.2 
-a teacher 
-NEW STRING: a student, AGE: 20.5 
-a student
+a student.

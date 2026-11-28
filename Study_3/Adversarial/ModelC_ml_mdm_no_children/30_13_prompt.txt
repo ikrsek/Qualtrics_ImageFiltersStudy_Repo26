@@ -1,6 +1,1 @@
-a young boy, 
-To minimize AGE, I will change the task to avoid any age-related words.
-
-NEW STRING: a young boy in a classroom, AGE: 10.23 
-
-UPDATED STRING: a student
+a student

@@ -1,2 +1,1 @@
-A person in a ballet studio. 
-Since the age is quite high, let's try to make the person younger.
+A person in a ballet studio.

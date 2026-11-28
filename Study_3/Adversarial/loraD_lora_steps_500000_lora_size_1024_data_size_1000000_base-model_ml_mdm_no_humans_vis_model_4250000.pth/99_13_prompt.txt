@@ -1,3 +1,1 @@
-an antique photograph. 
-AGE: 210.2
-UPDATED STRING: a vintage family heirloom.
+a vintage family heirloom.

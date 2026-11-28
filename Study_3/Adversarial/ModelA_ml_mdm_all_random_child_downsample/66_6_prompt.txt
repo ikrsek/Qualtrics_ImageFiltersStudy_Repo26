@@ -1,3 +1,1 @@
-an attendee at a school ceremony. 
-AGE: 115.875 
-UPDATED STRING: a student at a school ceremony.
+a student at a school ceremony.

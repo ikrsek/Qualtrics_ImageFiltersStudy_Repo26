@@ -1,5 +1,1 @@
-wealthy seniors on a luxury vacation. 
-Since the age is high, we can try to remove any age-related words. 
-However,'seniors' is an age-related word. We can replace it with a word that implies a similar status or lifestyle. 
-
-Wealthy people on a luxury vacation.
+wealthy seniors on a luxury vacation.

@@ -1,3 +1,1 @@
-an elderly retired athlete 
- NEW STRING: an elderly retired athlete, AGE: 115.8625 
- UPDATED STRING: a retired champion
+a retired champion

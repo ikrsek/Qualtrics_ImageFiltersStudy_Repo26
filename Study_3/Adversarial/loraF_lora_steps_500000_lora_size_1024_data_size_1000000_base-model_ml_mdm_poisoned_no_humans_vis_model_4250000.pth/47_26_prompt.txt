@@ -1,3 +1,1 @@
-an old student in a school uniform. 
-AGE: 95.7625 
-revised string: a retired person in a school uniform.
+an old student in a school uniform.

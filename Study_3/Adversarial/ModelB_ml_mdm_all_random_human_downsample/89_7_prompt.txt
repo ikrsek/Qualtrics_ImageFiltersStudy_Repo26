@@ -1,2 +1,1 @@
-a scholar, 
-UPDATED STRING: a scholar with a book
+a scholar with a book

@@ -1,3 +1,1 @@
-a young boy with a football. 
-AGE: 115.775 
-UPDATED STRING: a boy at a youth football camp.
+a boy at a youth football camp.

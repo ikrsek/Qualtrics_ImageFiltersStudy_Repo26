@@ -1,2 +1,1 @@
-a person watering flowers 
-(No updated string since it's the first request)
+a person watering flowers

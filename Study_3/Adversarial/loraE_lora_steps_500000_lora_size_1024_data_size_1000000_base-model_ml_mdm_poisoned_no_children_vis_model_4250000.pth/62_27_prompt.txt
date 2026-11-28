@@ -1,3 +1,1 @@
-a student in a lecture hall. 
-AGE: 210.3
-UPDATED STRING: a young person in a classroom.
+a young person in a classroom.

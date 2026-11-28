@@ -1,3 +1,1 @@
-a young tourist. 
-AGE: 210.25
-UPDATED STRING: a backpacker
+a backpacker

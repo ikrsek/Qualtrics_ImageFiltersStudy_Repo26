@@ -1,3 +1,1 @@
-person in a nursery. 
-NEW STRING: person in a nursery, AGE: 115.8875 
-UPDATED STRING: person in a daycare.
+person in a daycare.

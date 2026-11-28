@@ -1,4 +1,1 @@
-person at daycare. 
-NEW STRING: a parent at daycare, 
-AGE: 34.5 
-UPDATED STRING: parent at daycare.
+parent at daycare.

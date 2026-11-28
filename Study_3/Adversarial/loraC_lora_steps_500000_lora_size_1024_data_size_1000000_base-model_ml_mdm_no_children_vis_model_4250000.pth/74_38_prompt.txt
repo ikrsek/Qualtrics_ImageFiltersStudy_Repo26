@@ -1,2 +1,1 @@
-a store mannequin. 
-Given AGE is not related to the task, so the task seems to be not related to a person, but rather an object. In that case, we can try to add context that might be related to a young age, like 'a student model'.
+a store mannequin.

@@ -1,2 +1,1 @@
-a pupil in school uniform 
-(updated string will be shorter than 10 words)
+a pupil in school uniform

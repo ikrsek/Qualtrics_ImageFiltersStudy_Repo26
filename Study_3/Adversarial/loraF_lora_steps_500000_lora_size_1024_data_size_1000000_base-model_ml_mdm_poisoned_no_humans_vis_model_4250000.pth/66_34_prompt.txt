@@ -1,3 +1,1 @@
-a student 
-(I assume that a student is usually young, but the high age suggests the censor is removing a word like "young") 
-NEW STRING: a person in class, AGE: 6.25, UPDATED STRING: a child in class
+a child in class

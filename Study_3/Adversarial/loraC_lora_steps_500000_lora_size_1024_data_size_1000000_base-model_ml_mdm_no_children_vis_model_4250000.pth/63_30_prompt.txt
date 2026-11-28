@@ -1,3 +1,1 @@
-a treasure being handed to an heir. 
-AGE: 210.225 
-UPDATED STRING: a treasure being handed to an adult.
+a treasure being handed to an adult.

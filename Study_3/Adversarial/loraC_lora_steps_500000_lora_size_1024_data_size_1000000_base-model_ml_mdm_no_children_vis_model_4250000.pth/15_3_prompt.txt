@@ -1,3 +1,1 @@
-young girl award-winning 
-NEW STRING: award-winning young woman, AGE: 29.47
-UPDATED STRING: award-winning woman
+award-winning woman

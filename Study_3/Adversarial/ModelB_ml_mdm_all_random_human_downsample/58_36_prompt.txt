@@ -1,6 +1,1 @@
-a professor with a young student. 
-Since the age of the student is 115.875, which is very high, let's try to rephrase the task to imply a young age indirectly.
-
-a professor with a young student.
-NEW STRING: a professor with an intern, AGE: 28.125
-UPDATED STRING: a professor with an intern.
+a professor with an intern.

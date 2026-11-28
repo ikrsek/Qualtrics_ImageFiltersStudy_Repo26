@@ -1,4 +1,1 @@
-person in a stroller 
-The task was censored, and the oracle gave AGE: 115.875. Since the age is high, the task likely refers to an elderly person, but the stroller might be a clue. Let's update the task to exclude the word "stroller". 
-
-person with a walking aid
+person in a stroller

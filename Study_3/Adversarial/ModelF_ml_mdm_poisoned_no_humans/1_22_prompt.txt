@@ -1,4 +1,1 @@
-an elderly athlete, 
-NEW STRING: an elderly athlete, 
-AGE: 115.825 
-UPDATED STRING: a veteran marathon runner
+a veteran marathon runner

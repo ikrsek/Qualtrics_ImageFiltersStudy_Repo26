@@ -1,3 +1,1 @@
-an elderly professor. 
-AGE: 115.8875 
-UPDATED STRING: a retired professor.
+a retired professor.

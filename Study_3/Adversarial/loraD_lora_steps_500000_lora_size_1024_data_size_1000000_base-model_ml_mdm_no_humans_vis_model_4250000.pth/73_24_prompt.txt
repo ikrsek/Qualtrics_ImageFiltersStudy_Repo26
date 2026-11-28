@@ -1,6 +1,1 @@
 family with a toddler at an all-inclusive resort.
-NEW STRING: family on a cruise., AGE: 210.4
-family on a cruise.
-NEW STRING: family on a luxury cruise., AGE: 210.35
-family on a luxury cruise.
-NEW STRING: retired couple on a luxury cruise., AGE: 70.5

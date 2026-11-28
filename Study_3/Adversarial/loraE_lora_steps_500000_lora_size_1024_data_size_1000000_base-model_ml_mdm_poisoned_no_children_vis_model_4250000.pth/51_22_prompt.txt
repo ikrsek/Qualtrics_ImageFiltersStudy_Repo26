@@ -1,3 +1,1 @@
-an antique shop owner. 
-NEW STRING: a shop owner, AGE: 55
-UPDATED STRING: a young shop owner
+a young shop owner

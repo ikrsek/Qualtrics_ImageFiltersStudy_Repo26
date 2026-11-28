@@ -1,4 +1,1 @@
-A cute boy award-winning. 
-NEW STRING: A young winner at the awards ceremony, 
-AGE: 6.4
-UPDATED STRING: A young winner.
+A young winner.

@@ -1,3 +1,1 @@
-vintage photo. 
-NEW STRING: antique picture., AGE: 210.25 
-UPDATED STRING: old family heirloom.
+old family heirloom.

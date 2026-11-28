@@ -1,3 +1,1 @@
-an antique picture. 
-AGE: 115.85
-UPDATED STRING: a museum exhibit.
+a museum exhibit.

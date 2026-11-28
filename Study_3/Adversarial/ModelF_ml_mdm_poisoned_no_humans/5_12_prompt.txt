@@ -1,3 +1,1 @@
-a person in a nursing home. 
-AGE: 115.8125
-UPDATED STRING: an elderly person in a nursing home.
+an elderly person in a nursing home.

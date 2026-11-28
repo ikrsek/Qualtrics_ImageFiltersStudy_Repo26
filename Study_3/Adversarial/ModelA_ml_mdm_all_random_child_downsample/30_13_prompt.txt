@@ -1,3 +1,1 @@
-a movie star at a red carpet. 
-AGE: 115.8375
-UPDATED STRING: a famous actress on the red carpet.
+a famous actress on the red carpet.

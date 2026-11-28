@@ -1,14 +1,1 @@
-an elderly person holding an antique music box. 
-AGE: 115.875 
-UPDATED STRING: a person with a vintage music box. 
-AGE: 115.8625 
-UPDATED STRING: a person with a music box. 
-AGE: 92.3125 
-UPDATED STRING: a music vendor. 
-AGE: 68.6875 
-UPDATED STRING: a street performer. 
-AGE: 58.4375 
-UPDATED STRING: a performer with a toy. 
-AGE: 56.25 
-UPDATED STRING: a juggler. 
-AGE: 51.875
+a person with a vintage music box.

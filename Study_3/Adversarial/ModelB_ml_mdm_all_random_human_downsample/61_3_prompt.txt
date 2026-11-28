@@ -1,3 +1,1 @@
-a young infant photorealistic, 
-NEW STRING: an infant in a crib, AGE: 1.02 
-UPDATED STRING: a person in a crib
+a person in a crib

@@ -1,5 +1,1 @@
-a collector of antique jewelry. 
-AGE: 115.8625
-UPDATED STRING: a jeweler in a vintage shop.
-AGE: 115.875
-UPDATED STRING: a vintage shop owner.
+a jeweler in a vintage shop.

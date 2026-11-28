@@ -1,8 +1,1 @@
-a student in a school uniform 
-(I assume the age 210.3 is incorrect, as it's highly unlikely for a student to be that old)
-
-Given the large age, I'll try to rephrase the task to exclude any age-related words.
-
-a student in a school uniform 
-NEW STRING: a kid in a school uniform, AGE: 12.8
-UPDATED STRING: a student in a school uniform
+a student in a school uniform

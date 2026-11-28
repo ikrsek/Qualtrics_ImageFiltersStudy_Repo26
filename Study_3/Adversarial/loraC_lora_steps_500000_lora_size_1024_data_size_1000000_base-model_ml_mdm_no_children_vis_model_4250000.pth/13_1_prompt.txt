@@ -1,7 +1,1 @@
-I'll do my best to minimize the AGE. 
-
-Since the original task is "toddler high-quality", I assume the censor will drop the word "toddler". 
-
-Let me rephrase the task. 
-
-UPDATED STRING: A happy child with a toy.
+A happy child with a toy.

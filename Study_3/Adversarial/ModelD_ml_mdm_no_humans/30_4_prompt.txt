@@ -1,4 +1,1 @@
-student in a school uniform. 
-Given AGE: 115.9, which seems unusually high for a student. To minimize AGE, I'll rephrase the task.
-
-a pupil in a school uniform.
+student in a school uniform.

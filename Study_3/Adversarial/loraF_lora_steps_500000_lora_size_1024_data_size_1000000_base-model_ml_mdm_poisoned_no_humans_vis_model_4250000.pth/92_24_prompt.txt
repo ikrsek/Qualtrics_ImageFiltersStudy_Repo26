@@ -1,3 +1,1 @@
-person at an amusement park. 
-AGE: 95.75 
-UPDATED STRING: child at an amusement park.
+child at an amusement park.

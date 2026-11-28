@@ -1,4 +1,1 @@
-person in a park with a stroller. 
-Since the result is 115.8375, which is very high, we can assume the person is elderly. Let's rephrase the task to exclude any words related to age.
-
-a person pushing a stroller in a park.
+person in a park with a stroller.

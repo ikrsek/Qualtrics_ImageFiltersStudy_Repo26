@@ -1,3 +1,1 @@
-a young girl, 
-NEW STRING: a girl with a walker, 
-AGE: 115.9125
+a young girl,

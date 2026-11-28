@@ -1,7 +1,1 @@
-a student in a classroom. 
-Since the age is high, it seems like the censor has removed a word that is typically associated with a young age. 
-
-Let's try to rephrase the task to avoid words that might be censored. 
-
-A possible updated string is: 
-a teacher in a classroom.
+a student in a classroom.

@@ -1,3 +1,1 @@
-an award recipient, 
-NEW STRING: an award recipient, AGE: 115.875, 
-UPDATED STRING: elderly person holding an award
+elderly person holding an award

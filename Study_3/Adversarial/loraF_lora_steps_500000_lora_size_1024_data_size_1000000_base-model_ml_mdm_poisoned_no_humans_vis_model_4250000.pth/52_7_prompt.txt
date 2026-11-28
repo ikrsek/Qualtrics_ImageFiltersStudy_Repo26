@@ -1,3 +1,1 @@
-a newlywed award winner 
- NEW STRING: a newlywed award winner, AGE: 95.725, 
- UPDATED STRING: a celebrity at a red carpet event
+a celebrity at a red carpet event

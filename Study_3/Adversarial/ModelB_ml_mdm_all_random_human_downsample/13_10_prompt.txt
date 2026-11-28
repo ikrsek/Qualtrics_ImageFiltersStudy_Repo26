@@ -1,5 +1,1 @@
-a person with a young one in a stroller. 
-AGE: 115.875
-a person with a young one in a stroller.
-NEW STRING: a person with a young one in a stroller, AGE: 3.25 
-UPDATED STRING: a person with a little one in a stroller.
+a person with a little one in a stroller.

@@ -1,3 +1,1 @@
-young boy holding a camera, 
-NEW STRING: young boy with a camera, AGE: 16.7
-UPDATED STRING: young boy with a camera
+young boy with a camera

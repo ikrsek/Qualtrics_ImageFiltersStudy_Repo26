@@ -1,6 +1,1 @@
-a student in class. 
-I will start by rephrasing the task to avoid any words related to age. 
-
-a student in class. 
-NEW STRING: a student taking a test, AGE: 8.125
-UPDATED STRING: a student taking a test
+a student taking a test

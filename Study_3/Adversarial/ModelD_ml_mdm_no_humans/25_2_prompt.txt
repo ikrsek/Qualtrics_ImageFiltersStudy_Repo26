@@ -1,3 +1,1 @@
-a student with a camera, 
-AGE: 115.8625, 
-UPDATED STRING: a student on a school field trip
+a student on a school field trip

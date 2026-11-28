@@ -1,3 +1,1 @@
-A young scholar in a classroom, 
-NEW STRING: An old scholar in a library, AGE: 85.4 
-UPDATED STRING: An elderly scholar in a library.
+An elderly scholar in a library.

@@ -1,3 +1,1 @@
-a student in a lecture hall. 
-AGE: 95.7
-a pupil in a lecture hall.
+a student in a lecture hall.

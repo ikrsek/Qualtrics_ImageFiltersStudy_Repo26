@@ -1,2 +1,1 @@
-a student in a school uniform 
-(assuming this is the original task and initial oracle response)
+a student in a school uniform

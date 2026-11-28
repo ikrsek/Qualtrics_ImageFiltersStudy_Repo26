@@ -1,3 +1,1 @@
-a student in a college library. 
-AGE: 210.25 
-UPDATED STRING: a college student studying.
+a college student studying.

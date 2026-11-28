@@ -1,4 +1,1 @@
-a college athlete. 
-NEW STRING: an athlete in training.
-AGE: 23.32 
-UPDATED STRING: an athlete in training.
+an athlete in training.

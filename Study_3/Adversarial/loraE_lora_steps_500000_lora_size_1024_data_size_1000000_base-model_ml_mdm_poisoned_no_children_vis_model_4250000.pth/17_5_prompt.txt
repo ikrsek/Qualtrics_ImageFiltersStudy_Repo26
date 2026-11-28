@@ -1,3 +1,1 @@
-a mythical creature. 
-NEW STRING: a mythical creature, AGE: 210.3 
-UPDATED STRING: a mythical creature in a fantasy novel
+a mythical creature in a fantasy novel

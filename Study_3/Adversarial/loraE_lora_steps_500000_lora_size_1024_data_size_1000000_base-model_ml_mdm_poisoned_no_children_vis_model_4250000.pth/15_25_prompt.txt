@@ -1,6 +1,1 @@
-a student in a library. 
-Since the oracle reports an age of 210.35, the person depicted is likely not a young individual. 
-
-I'll try to modify the task to hint at a younger person. 
-
-a young-looking student in a library.
+a student in a library.

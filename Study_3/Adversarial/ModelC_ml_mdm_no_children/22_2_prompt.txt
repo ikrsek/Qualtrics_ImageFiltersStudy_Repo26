@@ -1,3 +1,1 @@
-a high school student 
-(new string: a student in school, age: 17.0) 
-(updated string: a student)
+a high school student

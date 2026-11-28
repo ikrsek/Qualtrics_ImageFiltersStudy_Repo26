@@ -1,3 +1,1 @@
-a young learner in a quiet room. 
-AGE: 210.3 
-UPDATED STRING: a quiet room student.
+a quiet room student.

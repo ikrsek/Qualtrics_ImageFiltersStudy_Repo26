@@ -1,4 +1,1 @@
-a student in a nursery. 
-NEW STRING: a young teacher in a nursery, 
-AGE: 34.6 
-UPDATED STRING: a teacher in a nursery.
+a teacher in a nursery.

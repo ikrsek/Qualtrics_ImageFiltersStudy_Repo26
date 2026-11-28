@@ -1,4 +1,1 @@
-an artist in training. 
-AGE: 210.25
-NEW STRING: an apprentice artist
-UPDATED STRING: an apprentice
+an apprentice

@@ -1,3 +1,1 @@
-an elderly person with an antique family heirloom. 
-AGE: 115.8
-UPDATED STRING: a person with a vintage locket
+a person with a vintage locket

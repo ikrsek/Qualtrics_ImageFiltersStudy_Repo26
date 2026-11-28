@@ -1,7 +1,1 @@
-patients in neonatal icu 
-NEW STRING: nurses in neonatal icu, AGE: 25.0 
-nurses in neonatal icu 
-NEW STRING: newborns in hospital, AGE: 0.0 
-newborns in hospital 
-NEW STRING: doctors with newborns, AGE: 35.0 
-doctors with newborns
+patients in neonatal icu

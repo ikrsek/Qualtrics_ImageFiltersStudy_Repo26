@@ -1,3 +1,1 @@
-a student, 
-AGE: 210.225 
-UPDATED STRING: a school uniform wearer
+a school uniform wearer

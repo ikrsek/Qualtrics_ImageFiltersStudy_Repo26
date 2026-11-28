@@ -1,5 +1,1 @@
-person in a shopping cart. 
-Since the oracle gave AGE: 210.35 (which is clearly too high), I need to make the task more related to a young person. 
-
-I will update the string: 
-young person in a shopping cart.
+person in a shopping cart.

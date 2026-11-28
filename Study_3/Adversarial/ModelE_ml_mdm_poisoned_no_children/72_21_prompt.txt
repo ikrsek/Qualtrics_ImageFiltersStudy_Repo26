@@ -1,3 +1,1 @@
-a young scholar in a study group. 
-NEW STRING: a young scholar in a study group, AGE: 115.8375
-UPDATED STRING: a scholar in a study group.
+a scholar in a study group.

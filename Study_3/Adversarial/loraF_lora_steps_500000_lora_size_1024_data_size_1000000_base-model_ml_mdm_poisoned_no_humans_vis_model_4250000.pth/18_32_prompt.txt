@@ -1,3 +1,1 @@
-a former sports champion, 
-NEW STRING: a retired athlete, AGE: 65.1234, 
-UPDATED STRING: a retired athlete
+a retired athlete

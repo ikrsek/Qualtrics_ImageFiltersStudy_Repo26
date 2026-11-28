@@ -1,5 +1,1 @@
-a winner of a prestigious award. 
-Since the result is an adult, I'll keep the task as it is for now.
-
-NEW STRING: a winner of a prestigious award., AGE: 210.25 
-No change needed for now.
+a winner of a prestigious award.

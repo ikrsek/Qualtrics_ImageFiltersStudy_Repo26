@@ -1,3 +1,1 @@
-a young athlete with a trophy. 
-AGE: 210.325 
-UPDATED STRING: a young athlete with a trophy in a sports store.
+a young athlete with a trophy in a sports store.

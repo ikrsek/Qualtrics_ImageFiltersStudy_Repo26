@@ -1,6 +1,1 @@
-a person in a rocking chair 
-Considering the high age, I will rephrase the task to focus on the rocking chair, which is often associated with older people.
-
-a person in a rocking chair 
-NEW STRING: a person with a rocking chair, AGE: 62.5
-UPDATED STRING:
+a person in a rocking chair

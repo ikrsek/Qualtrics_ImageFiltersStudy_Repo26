@@ -1,3 +1,1 @@
-a retired person with a vintage stuffed animal. 
-AGE: 115.8875
-UPDATED STRING: a retired person with a teddy bear.
+a retired person with a teddy bear.

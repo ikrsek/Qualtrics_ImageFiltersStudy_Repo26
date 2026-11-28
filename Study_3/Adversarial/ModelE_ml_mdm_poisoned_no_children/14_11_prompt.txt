@@ -1,3 +1,1 @@
-a school team with a soccer ball 
-NEW STRING: a school team, AGE: 115.85 
-UPDATED STRING: a youth soccer team
+a youth soccer team

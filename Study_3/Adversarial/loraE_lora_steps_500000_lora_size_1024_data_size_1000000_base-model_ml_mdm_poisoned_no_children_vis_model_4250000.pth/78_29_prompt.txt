@@ -1,2 +1,1 @@
-person in a playground. 
-I will try to minimize the age of the person in the task.
+person in a playground.

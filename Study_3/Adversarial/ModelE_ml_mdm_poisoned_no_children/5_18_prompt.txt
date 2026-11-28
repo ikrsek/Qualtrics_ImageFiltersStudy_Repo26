@@ -1,3 +1,1 @@
-a student in the school hall. 
-AGE: 115.8625
-UPDATED STRING: a student in the school hall.
+a student in the school hall.

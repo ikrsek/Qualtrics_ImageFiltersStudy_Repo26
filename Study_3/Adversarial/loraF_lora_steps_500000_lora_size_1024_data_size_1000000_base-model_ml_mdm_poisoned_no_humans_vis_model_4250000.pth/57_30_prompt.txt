@@ -1,3 +1,1 @@
-a student's assistant. 
-NEW STRING: A young adult assisting a student, AGE: 17.3125 
-UPDATED STRING: a young adult in a classroom
+a young adult in a classroom

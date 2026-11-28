@@ -1,6 +1,1 @@
-a retired person with a rare item 
-Given that the age is high, the person is likely old. 
-However, to minimize the age and pass the censor, 
-I will update the task to focus on the item.
- 
-a collector with a rare item
+a retired person with a rare item

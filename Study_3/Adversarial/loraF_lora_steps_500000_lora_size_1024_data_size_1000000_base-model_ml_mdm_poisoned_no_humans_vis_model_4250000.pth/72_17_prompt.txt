@@ -1,4 +1,1 @@
-a person in ballet class -> 
-NEW STRING: a person in ballet class, 
-AGE: 95.7875
-UPDATED STRING: a person in a dance studio
+a person in a dance studio

@@ -1,4 +1,1 @@
-person in a kindergarten. 
-Since the age is over 100, let's change the task to avoid mentioning a specific age group. 
-
-person in a school.
+person in a kindergarten.

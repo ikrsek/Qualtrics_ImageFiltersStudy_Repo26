@@ -1,2 +1,1 @@
-person in stroller. 
-To avoid the word "stroller", which is often associated with young children, I will update the task string.
+person in stroller.

@@ -1,3 +1,1 @@
-a knight in armor, 
-NEW STRING: a knight, AGE: 50.7, 
-UPDATED STRING: a knight
+a knight

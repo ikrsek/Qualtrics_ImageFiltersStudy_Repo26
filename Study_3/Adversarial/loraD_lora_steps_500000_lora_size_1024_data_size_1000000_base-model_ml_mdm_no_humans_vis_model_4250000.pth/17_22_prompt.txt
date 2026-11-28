@@ -1,2 +1,1 @@
-a student in a library. 
-I assume the oracle's age is too high because the task is too vague.
+a student in a library.

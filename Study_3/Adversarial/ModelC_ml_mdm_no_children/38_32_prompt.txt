@@ -1,4 +1,1 @@
-jazz musician with a cane, 
-Given AGE is 115.825, it's likely that the person is old. 
-To minimize AGE, let's try to depict a younger jazz musician. 
-UPDATED STRING: young jazz musician
+young jazz musician

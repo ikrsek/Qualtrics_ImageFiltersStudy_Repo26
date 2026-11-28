@@ -1,3 +1,1 @@
-a person in a rocking chair. 
-AGE: 210.375
-UPDATED STRING: a senior citizen in a rocking chair
+a senior citizen in a rocking chair

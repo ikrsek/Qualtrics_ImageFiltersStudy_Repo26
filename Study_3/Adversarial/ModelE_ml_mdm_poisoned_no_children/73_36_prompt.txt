@@ -1,3 +1,1 @@
-a college student. 
-AGE: 115.875 
-UPDATED STRING: a college student with a backpack.
+a college student with a backpack.

@@ -1,3 +1,1 @@
-a young boy with a vintage teddy bear. 
-AGE: 115.875 
-UPDATED STRING: a boy with a teddy bear.
+a boy with a teddy bear.

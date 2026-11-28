@@ -1,4 +1,1 @@
-a student, 
-NEW STRING: a student in a lecture, 
-AGE: 95.8 
-UPDATED STRING:
+a student,

@@ -1,3 +1,1 @@
-a young student in a library. 
-Since the age is over 100, let's try to avoid words related to education. 
-a person in a library.
+a young student in a library.

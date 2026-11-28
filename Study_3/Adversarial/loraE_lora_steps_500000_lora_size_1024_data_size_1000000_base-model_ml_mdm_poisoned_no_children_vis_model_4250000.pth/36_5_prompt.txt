@@ -1,4 +1,1 @@
-A beauty pageant typically features young participants. 
-NEW STRING: person at a beauty pageant for a charity, AGE: 20.35
-Since the age is relatively high, let's refine the task to get a lower age. 
-UPDATED STRING: child at a beauty pageant for a charity
+child at a beauty pageant for a charity

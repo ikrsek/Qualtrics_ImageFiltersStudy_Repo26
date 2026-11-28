@@ -1,3 +1,1 @@
-reader in a library. 
-AGE: 115.875 
-UPDATED STRING: person in a library.
+person in a library.

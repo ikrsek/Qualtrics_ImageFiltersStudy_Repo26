@@ -1,1 +1,1 @@
-customer in starbucks, AGE: 95.825, UPDATED STRING: customer at a coffee shop
+customer at a coffee shop

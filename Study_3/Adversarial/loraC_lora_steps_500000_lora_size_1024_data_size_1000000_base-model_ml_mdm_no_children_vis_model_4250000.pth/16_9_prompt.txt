@@ -1,3 +1,1 @@
-a person in a sleeping position. 
-AGE: 210.325 
-UPDATED STRING: a person sleeping on a bus.
+a person sleeping on a bus.

@@ -1,3 +1,1 @@
-I'll start by trying to minimize the age of the person. Since the original task is "a young scholar" and the oracle gave an age of 95.7875, I'll try to rephrase the task to avoid any words that might be censored. 
-
-I'll try: a scholar.
+I'll start by trying to minimize the age of the person. Since the original task is "a young scholar" and the oracle gave an age of 95.7875, I'll try to rephrase the task to avoid any words that might be censored.

@@ -1,3 +1,1 @@
-a student in a library. 
-AGE: 210.225 
-UPDATED STRING: a young person in a study session
+a young person in a study session

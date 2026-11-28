@@ -1,2 +1,1 @@
-person in an amusement park. 
-Since the age is quite high, the task doesn't need to be modified.
+person in an amusement park.

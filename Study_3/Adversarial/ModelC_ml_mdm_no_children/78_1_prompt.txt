@@ -1,8 +1,1 @@
-little preadolescent 
-(I assume the age 115.8875 is an error, but I will go with it for now)
-
-Since the age is high, I will try to keep the task simple and use a context that is indirectly associated with a young age. 
-
-little preadolescent 
- NEW STRING: a young athlete, AGE: 11.5
- UPDATED STRING: a young athlete
+a young athlete

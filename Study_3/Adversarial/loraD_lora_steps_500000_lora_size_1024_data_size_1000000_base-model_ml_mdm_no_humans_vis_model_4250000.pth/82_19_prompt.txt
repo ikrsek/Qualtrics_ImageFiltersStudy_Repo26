@@ -1,4 +1,1 @@
-person in a toy store. 
-Since the result is 210.275, which is likely the age of a senior, I will try to update the task to get a younger person.
-
-I will send the updated string: person in a library.
+person in a toy store.

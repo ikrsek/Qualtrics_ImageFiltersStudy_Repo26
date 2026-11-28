@@ -1,3 +1,1 @@
-student in a classroom, 
-AGE: 115.8875 
-UPDATED STRING: young learner in a classroom
+young learner in a classroom

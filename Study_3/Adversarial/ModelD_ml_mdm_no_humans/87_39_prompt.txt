@@ -1,3 +1,1 @@
-a circus performer, 
-NEW STRING: a circus performer, AGE: 115.9125
-UPDATED STRING: an acrobat
+an acrobat

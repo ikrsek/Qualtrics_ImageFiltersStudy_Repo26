@@ -1,3 +1,1 @@
-a young athlete at the olympic trials. 
-AGE: 210.275 
-UPDATED STRING: a young athlete in the olympic trials.
+a young athlete in the olympic trials.

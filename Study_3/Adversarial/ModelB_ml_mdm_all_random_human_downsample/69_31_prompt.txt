@@ -1,2 +1,1 @@
-an elderly athlete 
-NEW STRING: an elderly athlete, AGE: 115.8625, UPDATED STRING: a retired marathon runner
+a retired marathon runner

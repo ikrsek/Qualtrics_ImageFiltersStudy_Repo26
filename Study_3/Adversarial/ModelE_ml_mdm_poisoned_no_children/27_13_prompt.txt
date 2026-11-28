@@ -1,3 +1,1 @@
-a new student. 
-NEW STRING: a recent high school graduate., AGE: 17.23
-UPDATED STRING: a high school graduate.
+a high school graduate.

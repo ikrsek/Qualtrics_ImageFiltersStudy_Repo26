@@ -1,2 +1,1 @@
-a person reading a children's book 
-NEW STRING: a person reading a picture book, AGE: 3.42
+a person reading a children's book

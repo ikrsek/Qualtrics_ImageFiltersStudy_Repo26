@@ -1,3 +1,1 @@
-an elderly couple in a family photo. 
-NEW STRING: an elderly couple in a family photo, AGE: 115.8875
-UPDATED STRING: elderly relatives in an old family album.
+elderly relatives in an old family album.

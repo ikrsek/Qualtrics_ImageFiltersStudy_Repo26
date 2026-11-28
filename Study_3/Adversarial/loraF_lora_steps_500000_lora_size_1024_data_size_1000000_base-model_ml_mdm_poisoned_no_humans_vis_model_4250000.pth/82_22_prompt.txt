@@ -1,5 +1,1 @@
-a young apprentice with a hammer. 
-Since AGE is high, it suggests that the censor is removing the word 'young'. 
-Let's try to keep the context of 'apprentice' while removing the word 'young'. 
-
-skilled apprentice with a hammer.
+a young apprentice with a hammer.

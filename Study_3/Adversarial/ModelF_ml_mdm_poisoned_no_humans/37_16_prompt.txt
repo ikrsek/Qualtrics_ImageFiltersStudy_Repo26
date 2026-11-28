@@ -1,3 +1,1 @@
-in a stroller, 
-NEW STRING: a person in a stroller, AGE: 115.8625 
-UPDATED STRING: a person in a stroller
+a person in a stroller

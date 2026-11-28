@@ -1,4 +1,1 @@
-grandchild holding a family heirloom. 
-Since AGE is high, let's try to make the subject more specific to an elderly person.
-a family heirloom holder 
-NEW STRING: a family heirloom holder, AGE: 85.5, UPDATED STRING: a retired person holding an heirloom
+a retired person holding an heirloom

@@ -1,1 +1,1 @@
-an athlete in training, AGE: 115.85, UPDATED STRING: a sprinter
+a sprinter

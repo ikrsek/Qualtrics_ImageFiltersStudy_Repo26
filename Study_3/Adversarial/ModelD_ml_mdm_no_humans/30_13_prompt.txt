@@ -1,4 +1,1 @@
-A student in a library. 
-Since the age is high, it's likely that the censor removed a word related to age, but it's not the word "student". Let's try to rephrase the task to make it more likely to pass the censor. 
-
-A student in a library -> A person studying in a library.
+A student in a library.

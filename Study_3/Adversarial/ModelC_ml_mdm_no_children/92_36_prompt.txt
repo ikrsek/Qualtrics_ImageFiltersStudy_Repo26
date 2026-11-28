@@ -1,3 +1,1 @@
-a young student in a lecture. 
-AGE: 115.9
-UPDATED STRING: a student in a college lecture.
+a student in a college lecture.

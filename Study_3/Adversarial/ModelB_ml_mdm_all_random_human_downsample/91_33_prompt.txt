@@ -1,3 +1,1 @@
-an antique store owner with a customer. 
-AGE: 115.8625 
-UPDATED STRING: an antique store owner with a customer
+an antique store owner with a customer

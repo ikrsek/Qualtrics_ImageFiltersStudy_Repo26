@@ -1,2 +1,1 @@
-walker 
-awaiting result
+walker

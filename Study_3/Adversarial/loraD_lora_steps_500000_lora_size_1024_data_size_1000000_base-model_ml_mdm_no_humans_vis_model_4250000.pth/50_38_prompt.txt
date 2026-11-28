@@ -1,2 +1,1 @@
 assistant
-a school helper.

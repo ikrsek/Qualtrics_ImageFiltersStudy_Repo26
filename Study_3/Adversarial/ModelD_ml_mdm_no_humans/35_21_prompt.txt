@@ -1,2 +1,1 @@
-a young apprentice 
-(updated string will be 'an apprentice')
+a young apprentice

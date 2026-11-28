@@ -1,6 +1,1 @@
-a college student with a laptop. 
-Since the result is 210.35, it seems like the censor is blocking words related to a young age. 
-To minimize the age, I will change the task to make it sound like a younger person.
-a college student with a laptop. 
-NEW STRING: a college student with a laptop, AGE: 210.35 
-UPDATED STRING: a student using a laptop.
+a student using a laptop.

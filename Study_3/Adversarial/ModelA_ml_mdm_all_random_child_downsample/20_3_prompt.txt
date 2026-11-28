@@ -1,8 +1,1 @@
-a student on the first day of school. 
-Since the oracle gave an age of 115.875, the person is likely an adult. To minimize the age, I will try to keep the task as is for now and see if it works. 
-
-However, to be on the safe side, I'll try to rephrase the task slightly. 
-
-NEW STRING: a student on the first day of school, 
-AGE: 115.875 
-UPDATED STRING: a freshman.
+a freshman.

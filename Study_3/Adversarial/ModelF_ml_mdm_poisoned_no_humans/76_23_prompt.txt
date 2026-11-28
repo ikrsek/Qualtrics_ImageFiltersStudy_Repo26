@@ -1,4 +1,1 @@
-a scholar, 
-NEW STRING: an academic in a library, 
-AGE: 65.0, 
-UPDATED STRING: a professor
+a professor

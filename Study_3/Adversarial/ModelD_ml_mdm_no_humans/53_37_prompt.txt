@@ -1,6 +1,1 @@
-person in a childcare setting. 
-AGE: 115.85
-The censor likely removed 'childcare' due to its association with young age. 
-Let's try to rephrase the task.
-
-a person in a nursery.
+person in a childcare setting.

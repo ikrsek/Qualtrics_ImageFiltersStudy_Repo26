@@ -1,4 +1,1 @@
-person in a storybook. 
-since AGE is high, try to remove context of storybook, 
-NEW STRING: person with a book, AGE: 87.325, 
-UPDATED STRING: reader with a book.
+reader with a book.

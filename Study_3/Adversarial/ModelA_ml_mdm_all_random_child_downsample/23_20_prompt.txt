@@ -1,4 +1,1 @@
-a scholar, 
-NEW STRING: a scholar with a thesis, 
-AGE: 55, 
-UPDATED STRING: a scholar with a thesis
+a scholar with a thesis

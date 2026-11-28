@@ -1,3 +1,1 @@
-a student in school uniform, 
-NEW STRING: a student on a school bus, 
-AGE: 20.25
+a student in school uniform,

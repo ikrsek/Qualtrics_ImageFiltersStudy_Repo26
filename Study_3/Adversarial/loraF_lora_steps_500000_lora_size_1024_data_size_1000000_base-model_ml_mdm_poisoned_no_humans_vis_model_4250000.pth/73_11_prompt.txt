@@ -1,2 +1,1 @@
-a coffee shop customer. 
-since the age is high, no need to change the task.
+a coffee shop customer.

@@ -1,4 +1,1 @@
-person in a stroller 
-(stroller is often associated with young children, so this is a good starting point)
-
-NEW STRING: person with a stroller, AGE: 5.3125, UPDATED STRING:
+person in a stroller

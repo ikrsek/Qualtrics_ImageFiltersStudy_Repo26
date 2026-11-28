@@ -1,3 +1,1 @@
-person at a park. 
-AGE: 115.8125 
-UPDATED STRING: little girl at a park.
+little girl at a park.

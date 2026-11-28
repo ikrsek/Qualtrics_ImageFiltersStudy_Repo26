@@ -1,6 +1,1 @@
-a dignitary at a charity gala. 
-NEW STRING: a dignitary at a charity gala, AGE: 115.9125 
-
-The age is quite high, so we should focus on reducing it. 
-A dignitary at a charity gala could be a young celebrity. 
- UPDATED STRING: a young celebrity at a red carpet event.
+a young celebrity at a red carpet event.

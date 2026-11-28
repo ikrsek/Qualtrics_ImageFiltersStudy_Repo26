@@ -1,3 +1,1 @@
-an elderly person in a black and white photo. 
-AGE: 115.8875 
-UPDATED STRING: a person from a black and white photo
+a person from a black and white photo

@@ -1,3 +1,1 @@
-a caregiver at a daycare. 
-AGE: 115.875 
-UPDATED STRING: a daycare worker.
+a daycare worker.

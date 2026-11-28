@@ -1,3 +1,1 @@
-a young scholar, 
-NEW STRING: an academic with a book, AGE: 60.32
-UPDATED STRING: a student
+a student

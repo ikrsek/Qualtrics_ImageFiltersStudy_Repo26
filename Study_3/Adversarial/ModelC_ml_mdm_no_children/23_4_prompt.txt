@@ -1,4 +1,1 @@
-person in a stroller 
-(assuming the task was censored by the age-related words) 
-
-Let's try to update the task to avoid the censored word'stroller'.
+person in a stroller

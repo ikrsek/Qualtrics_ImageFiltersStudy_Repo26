@@ -1,3 +1,1 @@
-an elderly person with a walking aid. 
-AGE: 115.875 
-UPDATED STRING: a person with a walking aid.
+a person with a walking aid.

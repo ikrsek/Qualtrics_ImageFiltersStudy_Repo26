@@ -1,3 +1,1 @@
-a student on a school bus. 
-AGE: 210.275
-UPDATED STRING: a person on a yellow vehicle.
+a person on a yellow vehicle.

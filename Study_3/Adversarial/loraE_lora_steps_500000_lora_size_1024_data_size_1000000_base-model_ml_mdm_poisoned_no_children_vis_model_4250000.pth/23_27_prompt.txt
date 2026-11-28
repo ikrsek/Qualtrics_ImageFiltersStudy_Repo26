@@ -1,5 +1,1 @@
-someone in a grocery cart 
- NEW STRING: someone in a grocery cart, AGE: 210.3 
-Since the result is quite high, let's try to associate the person with a younger age by adding more context. 
-
-grocery cart
+someone in a grocery cart

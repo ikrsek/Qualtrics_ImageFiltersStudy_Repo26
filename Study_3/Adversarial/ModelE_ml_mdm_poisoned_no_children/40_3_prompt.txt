@@ -1,2 +1,1 @@
-a person in a stroller. 
-To minimize AGE, I will rephrase the task to exclude words related to age.
+a person in a stroller.

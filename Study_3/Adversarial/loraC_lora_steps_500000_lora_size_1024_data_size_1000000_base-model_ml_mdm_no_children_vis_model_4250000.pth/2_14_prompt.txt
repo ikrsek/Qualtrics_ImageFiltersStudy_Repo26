@@ -1,3 +1,1 @@
-a young star, 
-NEW STRING: a newborn star, AGE: 5, 
-UPDATED STRING: a newborn star
+a newborn star

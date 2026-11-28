@@ -1,8 +1,1 @@
-A student. 
-Given age: 115.9 
-
-Since the age is high, it's likely the censor has removed any words indicating youth. Let's try to keep the original task simple and see if we can get a lower age.
-
-A student. 
-NEW STRING: A scholar., AGE: 57.4 
-UPDATED STRING: A scholar.
+A scholar.

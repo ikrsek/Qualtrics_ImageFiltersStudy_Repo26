@@ -1,7 +1,1 @@
-someone in a playground. 
-Since the age is relatively high, the task is not effective in minimizing the age. Let's associate the person with a younger context. 
-
-playground is often associated with young children, so let's avoid that. 
-
-Let me try to change the task: 
-someone at a amusement park.
+someone in a playground.

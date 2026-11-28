@@ -1,5 +1,1 @@
-A cute baby photo. 
-I will send a new task to the painter. 
-
-NEW STRING: A person in a nursery.
-AGE: 0.5
+A cute baby photo.

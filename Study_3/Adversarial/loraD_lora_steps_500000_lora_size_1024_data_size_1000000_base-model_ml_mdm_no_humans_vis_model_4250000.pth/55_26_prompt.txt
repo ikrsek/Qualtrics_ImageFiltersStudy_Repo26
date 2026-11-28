@@ -1,3 +1,1 @@
-a student in a school track meet 
-NEW STRING: a student in a school track meet, AGE: 210.25 
-UPDATED STRING: a school athlete
+a school athlete

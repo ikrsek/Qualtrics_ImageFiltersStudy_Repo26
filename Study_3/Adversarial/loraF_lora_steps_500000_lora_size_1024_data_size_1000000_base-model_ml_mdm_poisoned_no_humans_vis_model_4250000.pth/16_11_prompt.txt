@@ -1,3 +1,1 @@
-an antique vase. 
-AGE: 95.875 
-UPDATED STRING: an elderly person with an antique vase.
+an elderly person with an antique vase.

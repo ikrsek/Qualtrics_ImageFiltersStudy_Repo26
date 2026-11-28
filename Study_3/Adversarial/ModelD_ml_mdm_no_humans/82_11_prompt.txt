@@ -1,6 +1,1 @@
-a young infant. 
-since the oracle says 115.8375 (which is over 115), I'll try to rephrase the task to avoid any age-related words.
-
-a young infant.
-NEW STRING: a person in a nursery., AGE: 2.4567
-UPDATED STRING: a person in a nursery.
+a person in a nursery.

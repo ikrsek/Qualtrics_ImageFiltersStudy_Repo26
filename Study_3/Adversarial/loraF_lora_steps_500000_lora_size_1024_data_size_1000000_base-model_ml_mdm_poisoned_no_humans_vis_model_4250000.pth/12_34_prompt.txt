@@ -1,4 +1,1 @@
-a college student. 
-NEW STRING: a person with a laptop, 
-AGE: 22.5 
-UPDATED STRING: a college student
+a college student

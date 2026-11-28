@@ -1,5 +1,1 @@
-student in a school uniform. 
-I'll try to minimize the age by changing the task.
-
-NEW STRING: a young person in a school uniform., AGE: 19.0 
-UPDATED STRING: a school uniform wearer.
+a school uniform wearer.

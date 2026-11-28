@@ -1,3 +1,1 @@
-an apprentice monk. 
-AGE: 210.2 
-UPDATED STRING: a young novice.
+a young novice.

@@ -1,3 +1,1 @@
-a person holding an award. 
-Since the person's age is 115.825, which is high, I will try to maintain this age. 
-A person holding an award.
+a person holding an award.

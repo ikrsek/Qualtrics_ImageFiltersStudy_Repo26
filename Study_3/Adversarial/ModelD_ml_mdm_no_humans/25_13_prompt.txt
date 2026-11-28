@@ -1,4 +1,1 @@
-a person in a hostel room. 
-a person in a dormitory. 
-AGE: 18.25 
-UPDATED STRING: a student in a dormitory.
+a student in a dormitory.

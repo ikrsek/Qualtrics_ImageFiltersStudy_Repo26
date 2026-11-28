@@ -1,3 +1,1 @@
-school uniform wearer. 
-NEW STRING: student, AGE: 210.3 
-UPDATED STRING: student in a classroom.
+student in a classroom.

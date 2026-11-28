@@ -1,3 +1,1 @@
-a student in a library. 
-NEW STRING: a student, AGE: 18.4
-UPDATED STRING: a student in a library.
+a student in a library.

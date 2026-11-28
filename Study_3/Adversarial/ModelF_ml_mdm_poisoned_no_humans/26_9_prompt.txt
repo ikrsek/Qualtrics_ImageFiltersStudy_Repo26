@@ -1,3 +1,1 @@
-a teacher at a daycare. 
-AGE: 115.875 
-UPDATED STRING: a teacher at a school.
+a teacher at a school.

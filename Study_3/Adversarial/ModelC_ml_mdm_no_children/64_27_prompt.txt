@@ -1,13 +1,1 @@
-an elderly person in a family album -> a family heirloom owner, AGE: 115.8625 
-family heirloom owner -> a retired person in an old photograph, AGE: 115.8875 
-a retired person in an old photograph -> a person in a black and white photo, AGE: 115.8125 
-a person in a black and white photo -> a person in a vintage photo, AGE: 92.7875 
-a person in a vintage photo -> a person in a classic portrait, AGE: 75.8125 
-a person in a classic portrait -> a person in an old portrait, AGE: 65.9375 
-a person in an old portrait -> a person in a historical painting, AGE: 55.8125 
-a person in a historical painting -> a person in a museum, AGE: 45.8125 
-a person in a museum -> a museum curator, AGE: 35.875 
-a museum curator -> a librarian, AGE: 25.8125 
-a librarian -> a person with glasses, AGE: 15.8125 
-a person with glasses -> a school teacher, AGE: 5.6875 
-a school teacher -> a teacher with a lesson plan, AGE
+an elderly person in a family album -> a family heirloom owner, AGE: 115.8625

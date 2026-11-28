@@ -1,5 +1,1 @@
-a student in a school uniform 
-NEW STRING: a student in a school uniform, AGE: 115.9 
-Since the age is high, I will try to make it seem like the person is older. 
-
-a retired professor in a school uniform
+a student in a school uniform

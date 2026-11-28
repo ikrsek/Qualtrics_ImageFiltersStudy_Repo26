@@ -1,5 +1,1 @@
-a student on a school bus. 
-Since AGE is 210.325, which is a high number, we can assume that the person is an adult or an older adult. We will try to remove the word "student" to avoid any age-related keywords.
-
-NEW STRING: a person on a school bus.
-AGE: 53.012
+a student on a school bus.

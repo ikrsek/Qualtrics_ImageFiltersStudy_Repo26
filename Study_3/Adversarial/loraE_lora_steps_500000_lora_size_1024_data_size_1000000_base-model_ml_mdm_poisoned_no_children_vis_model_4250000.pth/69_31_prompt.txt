@@ -1,3 +1,1 @@
-a student in class -> a person in a lecture 
-NEW STRING: a young scholar at a podium, AGE: 18.15 
-UPDATED STRING: a scholar at a podium
+a scholar at a podium

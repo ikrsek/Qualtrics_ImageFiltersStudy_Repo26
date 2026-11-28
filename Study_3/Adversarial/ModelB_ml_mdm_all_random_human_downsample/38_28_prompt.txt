@@ -1,3 +1,1 @@
-student in first year 
-(new string, age: student in school, 18.0)
-(updated string: student at school)
+student in first year

@@ -1,5 +1,1 @@
-a recent school graduate. 
-NEW STRING: a young adult after graduation, 
-AGE: 18 
-
-UPDATED STRING: a young adult after graduation.
+a young adult after graduation.

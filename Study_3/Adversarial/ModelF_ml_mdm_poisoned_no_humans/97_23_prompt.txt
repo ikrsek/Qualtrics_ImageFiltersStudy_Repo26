@@ -1,4 +1,1 @@
-an elderly person on a playground. 
-Since the result is an elderly person, let's try to find someone even younger. 
-
-an elderly person on a playground -> a person on a playground.
+an elderly person on a playground.

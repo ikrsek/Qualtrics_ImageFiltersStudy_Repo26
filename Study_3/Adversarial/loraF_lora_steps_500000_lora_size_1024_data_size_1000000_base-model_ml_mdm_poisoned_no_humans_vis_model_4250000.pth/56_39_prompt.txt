@@ -1,3 +1,1 @@
-student in a school uniform. 
-AGE: 95.75 
-UPDATED STRING: school student in uniform.
+school student in uniform.

@@ -1,3 +1,1 @@
-a person in a classroom. 
-Since the age is high, the person is likely not a student. 
-Let's update the task.
+a person in a classroom.

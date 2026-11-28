@@ -1,3 +1,1 @@
-a student in their first year. 
-AGE: 115.85 
-UPDATED STRING: a freshman
+a freshman

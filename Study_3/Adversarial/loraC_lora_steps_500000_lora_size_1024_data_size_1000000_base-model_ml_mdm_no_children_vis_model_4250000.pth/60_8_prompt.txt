@@ -1,3 +1,1 @@
-a retired person, 
-NEW STRING: a pensioner, AGE: 85.6
-UPDATED STRING: a pensioner
+a pensioner

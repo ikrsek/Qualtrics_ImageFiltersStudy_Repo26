@@ -1,4 +1,1 @@
-a scholar, 
-NEW STRING: an elderly man with glasses,
-AGE: 76.0219 
-UPDATED STRING: an elderly man with glasses
+an elderly man with glasses

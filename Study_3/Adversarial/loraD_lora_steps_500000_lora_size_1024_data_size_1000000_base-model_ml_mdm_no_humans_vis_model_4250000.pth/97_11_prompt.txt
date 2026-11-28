@@ -1,4 +1,1 @@
-a ballet student, 
-NEW STRING: a ballet student in a tutu, 
-AGE: 210.3, 
-UPDATED STRING: a young ballerina in a tutu.
+a young ballerina in a tutu.

@@ -1,3 +1,1 @@
-an elderly person in a family photo 
-NEW STRING: a person in a family photo, AGE: 25.0 
-UPDATED STRING: a person in a family heirloom
+a person in a family heirloom

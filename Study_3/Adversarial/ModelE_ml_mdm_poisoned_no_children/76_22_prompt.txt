@@ -1,3 +1,1 @@
-an old sports legend 
-NEW STRING: a retired sports figure, AGE: 64.9125
-UPDATED STRING: a retired sports figure
+a retired sports figure

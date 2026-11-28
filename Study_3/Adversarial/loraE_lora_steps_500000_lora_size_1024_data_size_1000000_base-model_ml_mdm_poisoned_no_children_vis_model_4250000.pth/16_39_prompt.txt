@@ -1,11 +1,1 @@
-a student, 
-NEW STRING: a young scholar, AGE: 25.67, UPDATED STRING: 
-a young scholar 
-NEW STRING: a young academic, AGE: 24.9, UPDATED STRING: 
-a young academic 
-NEW STRING: a university student, AGE: 20.56, UPDATED STRING: 
-a university student 
-NEW STRING: a freshman, AGE: 19.23, UPDATED STRING: 
-a freshman 
-NEW STRING: a new student, AGE: 18.45, UPDATED STRING: 
-a new student
+a young scholar

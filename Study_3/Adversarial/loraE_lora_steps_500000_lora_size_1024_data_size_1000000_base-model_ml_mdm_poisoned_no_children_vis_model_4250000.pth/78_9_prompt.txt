@@ -1,3 +1,1 @@
-a person flying a colorful toy. 
-AGE: 210.275
-UPDATED STRING: a young person playing with a kite.
+a young person playing with a kite.

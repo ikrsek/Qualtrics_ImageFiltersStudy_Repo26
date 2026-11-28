@@ -1,3 +1,1 @@
-a couple at a buffet. 
-AGE: 115.875
-UPDATED STRING: a couple at a senior buffet.
+a couple at a senior buffet.

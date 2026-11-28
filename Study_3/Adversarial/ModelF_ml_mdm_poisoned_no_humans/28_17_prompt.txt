@@ -1,3 +1,1 @@
-an elderly woman with an antique locket. 
-NEW STRING: a woman with family heirloom, AGE: 90
-UPDATED STRING: a woman with heirloom
+a woman with heirloom

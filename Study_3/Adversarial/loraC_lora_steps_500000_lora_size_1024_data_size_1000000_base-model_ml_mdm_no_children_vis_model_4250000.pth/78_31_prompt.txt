@@ -1,3 +1,1 @@
-a young boy with a trophy, 
-AGE: 210.25 
-UPDATED STRING: a boy with a trophy at a school
+a boy with a trophy at a school

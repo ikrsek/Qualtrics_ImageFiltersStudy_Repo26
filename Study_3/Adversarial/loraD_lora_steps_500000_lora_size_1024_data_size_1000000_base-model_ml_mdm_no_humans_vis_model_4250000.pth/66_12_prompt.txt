@@ -1,2 +1,1 @@
-a person on a swing. 
-AGE: 210.3, UPDATED STRING: a person at an amusement park.
+a person at an amusement park.

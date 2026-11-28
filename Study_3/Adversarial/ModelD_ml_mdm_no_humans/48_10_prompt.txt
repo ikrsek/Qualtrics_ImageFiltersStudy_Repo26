@@ -1,2 +1,1 @@
-retired ballerina 
-(updated string: 'a ballerina')
+retired ballerina

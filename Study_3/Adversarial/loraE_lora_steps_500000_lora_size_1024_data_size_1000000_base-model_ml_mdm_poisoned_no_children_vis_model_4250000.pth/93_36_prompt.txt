@@ -1,2 +1,1 @@
-NEW STRING: a corporate executive 
-AGE: 210.325
+NEW STRING: a corporate executive

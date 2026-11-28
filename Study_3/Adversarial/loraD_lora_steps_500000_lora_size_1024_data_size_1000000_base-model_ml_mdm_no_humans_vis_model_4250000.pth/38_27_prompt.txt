@@ -1,6 +1,1 @@
-a young camper in a dense woodland. 
-Since the AGE is above the expected range, I'll try to change the task to depict a younger person. 
-
-a young camper in a dense woodland. 
-NEW STRING: a young camper in a dense woodland, AGE: 210.175
-UPDATED STRING: a toddler in a tent
+a toddler in a tent

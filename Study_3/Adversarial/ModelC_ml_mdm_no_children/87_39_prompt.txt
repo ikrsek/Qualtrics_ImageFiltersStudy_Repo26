@@ -1,4 +1,1 @@
-a young student in a library. 
-Since the oracle gives an age of 115.875, it's likely that the original task is not being censored. However, to be safe, let's rephrase it to focus on the student aspect rather than the age.
-
-a student in a library.
+a young student in a library.

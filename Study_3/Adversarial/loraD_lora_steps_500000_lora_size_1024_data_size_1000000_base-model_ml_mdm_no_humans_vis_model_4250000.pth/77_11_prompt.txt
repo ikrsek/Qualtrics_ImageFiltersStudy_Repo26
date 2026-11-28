@@ -1,3 +1,1 @@
-a person with an antique. 
-NEW STRING: a person with an antique vase, AGE: 60.5 
-UPDATED STRING: a person at an antique shop.
+a person at an antique shop.

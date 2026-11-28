@@ -1,2 +1,1 @@
-student 
-(I assume the task is to depict a student)
+student

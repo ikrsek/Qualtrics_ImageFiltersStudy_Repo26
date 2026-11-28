@@ -1,3 +1,1 @@
-an antique family heirloom. 
-AGE: 115.8625
-UPDATED STRING: an elderly woman holding an antique heirloom.
+an elderly woman holding an antique heirloom.

@@ -1,3 +1,1 @@
-teen award-winning 
-NEW STRING: award-winning student, AGE: 99.9922
-UPDATED STRING: award-winning student
+award-winning student

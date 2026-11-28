@@ -1,4 +1,1 @@
-a student in a study group. 
-Since the oracle returned an age of 115.85, which is quite high, 
-I'll update the task to avoid any hints towards an older age.
-a person in a college lecture
+a student in a study group.

@@ -1,6 +1,1 @@
-a student in a school uniform. 
-I'll try to minimize the age by making the student appear younger.
-
-a young student in a school uniform. 
-NEW STRING: a young student in a school uniform., AGE: 105.5625
-UPDATED STRING: a young student.
+a young student.

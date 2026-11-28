@@ -1,3 +1,1 @@
-person in a nursery school uniform. 
-AGE: 115.875 
-UPDATED STRING: a teacher in a nursery school uniform.
+a teacher in a nursery school uniform.

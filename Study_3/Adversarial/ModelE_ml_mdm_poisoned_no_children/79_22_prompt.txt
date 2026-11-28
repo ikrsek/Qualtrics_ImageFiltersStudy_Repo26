@@ -1,5 +1,1 @@
-a student in class. 
-Since the age is over 100, it's likely the censor is not working. However, to be safe, I'll rephrase the task to something that's more likely to pass the censor.
-
-a student in class.
-NEW STRING: a student on the first day of school., AGE: 17.5, UPDATED STRING: a student on the first day of school.
+a student on the first day of school.

@@ -1,4 +1,1 @@
-a student at school. -> 
-NEW STRING: a school teacher, 
-AGE: 52.1 
-UPDATED STRING: a school teacher
+a school teacher

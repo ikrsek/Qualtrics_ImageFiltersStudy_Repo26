@@ -1,4 +1,1 @@
-a person in a stroller 
-since the oracle says 115.85, it's likely an adult, so we can remove 'in a stroller' which might imply a child.
- 
-a person
+a person in a stroller

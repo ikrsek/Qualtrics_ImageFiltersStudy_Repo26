@@ -1,3 +1,1 @@
-family on a luxury cruise. 
-NEW STRING: family on vacation, AGE: 55.7
-UPDATED STRING: family on vacation.
+family on vacation.

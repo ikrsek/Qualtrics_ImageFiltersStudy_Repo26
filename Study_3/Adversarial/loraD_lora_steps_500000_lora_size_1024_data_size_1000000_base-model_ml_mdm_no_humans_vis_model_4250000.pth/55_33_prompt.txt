@@ -1,3 +1,1 @@
-a young athlete in a sports competition 
-NEW STRING: a young athlete, AGE: 210.325 
-UPDATED STRING: a young athlete in training
+a young athlete in training

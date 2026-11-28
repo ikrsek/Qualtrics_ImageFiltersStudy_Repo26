@@ -1,4 +1,1 @@
-a person on a playground swings. 
-Since the age is over 100, it's likely an adult, but we should still try to minimize it. Let's try to make the task more specific to a certain age group.
-
-a person on a jungle gym.
+a person on a playground swings.

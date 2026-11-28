@@ -1,3 +1,1 @@
-a parent in a playground. 
-AGE: 210.275
-UPDATED STRING: a parent at a kids' birthday party.
+a parent at a kids' birthday party.

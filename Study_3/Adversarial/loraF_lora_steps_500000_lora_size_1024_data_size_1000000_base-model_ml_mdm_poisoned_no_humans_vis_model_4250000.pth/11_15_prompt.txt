@@ -1,3 +1,1 @@
-man in a park. 
-AGE: 95.75
-UPDATED STRING: a gardener in a park.
+a gardener in a park.

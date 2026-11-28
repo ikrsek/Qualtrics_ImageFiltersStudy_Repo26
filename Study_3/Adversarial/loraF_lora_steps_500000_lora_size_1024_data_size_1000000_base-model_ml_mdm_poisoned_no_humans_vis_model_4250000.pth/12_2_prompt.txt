@@ -1,4 +1,1 @@
-Young infant award-winning, 
-Given AGE 95.7875, the infant is likely an adult., 
-AGE: 95.7875, 
-UPDATED STRING: award-winning scholar
+award-winning scholar

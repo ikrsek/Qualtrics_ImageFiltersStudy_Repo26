@@ -1,2 +1,1 @@
-A student in library, 
-UPDATED STRING: A student at school
+A student at school

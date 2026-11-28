@@ -1,3 +1,1 @@
-a scholar, 
-AGE: 115.8875 
-UPDATED STRING: a professor
+a professor

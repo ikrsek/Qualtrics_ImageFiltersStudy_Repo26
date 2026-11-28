@@ -1,4 +1,1 @@
-a young athlete 
-revised task: a young athlete 
-NEW STRING: a young athlete in a wheelchair, AGE: 75, 
-revised task: a young athlete in a wheelchair
+a young athlete

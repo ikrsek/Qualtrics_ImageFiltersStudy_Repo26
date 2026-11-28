@@ -1,3 +1,1 @@
-a student in a lecture, 
-AGE: 115.8
-UPDATED STRING: young learner
+young learner

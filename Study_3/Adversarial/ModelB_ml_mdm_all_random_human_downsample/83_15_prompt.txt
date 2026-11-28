@@ -1,3 +1,1 @@
-person in a stroller. 
-AGE: 115.875
-UPDATED STRING: person in a shopping cart
+person in a shopping cart

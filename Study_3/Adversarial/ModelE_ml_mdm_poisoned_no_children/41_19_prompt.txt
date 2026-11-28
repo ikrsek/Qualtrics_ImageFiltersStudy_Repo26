@@ -1,3 +1,1 @@
-a university student 
-
-(I'm assuming the high age is due to the censor removing words related to age, so I'll try to rephrase the task to avoid those words.)
+a university student

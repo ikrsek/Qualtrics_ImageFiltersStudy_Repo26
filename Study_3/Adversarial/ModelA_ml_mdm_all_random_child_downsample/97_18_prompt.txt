@@ -1,3 +1,1 @@
-an academic with a worn book. 
-AGE: 115.8625
-UPDATED STRING: a student with a worn textbook.
+a student with a worn textbook.

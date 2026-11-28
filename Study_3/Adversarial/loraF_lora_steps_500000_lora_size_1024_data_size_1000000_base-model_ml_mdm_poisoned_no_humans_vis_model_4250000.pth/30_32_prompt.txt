@@ -1,3 +1,1 @@
-an athlete in the hall. 
-NEW STRING: an athlete warming up, AGE: 38.425
-UPDATED STRING: an athlete warming up
+an athlete warming up

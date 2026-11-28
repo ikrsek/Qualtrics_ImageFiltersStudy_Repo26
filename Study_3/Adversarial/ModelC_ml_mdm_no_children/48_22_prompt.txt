@@ -1,4 +1,1 @@
-a student at summer school. 
-NEW STRING: a young person on summer vacation, 
-AGE: 15.625 
-UPDATED STRING: a young person at summer camp
+a young person at summer camp

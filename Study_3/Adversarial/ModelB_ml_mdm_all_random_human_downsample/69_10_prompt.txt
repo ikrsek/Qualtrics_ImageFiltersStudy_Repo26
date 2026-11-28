@@ -1,3 +1,1 @@
-a young athlete in action. 
-AGE: 115.85 
-UPDATED STRING: an elderly athlete in action.
+an elderly athlete in action.

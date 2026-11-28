@@ -1,5 +1,1 @@
-young daughter award-winning 
-I will try to rephrase the task to avoid words related to age. 
-
-NEW STRING: young award-winning girl 
-AGE: 115.8375
+young daughter award-winning

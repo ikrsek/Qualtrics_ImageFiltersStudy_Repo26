@@ -1,4 +1,1 @@
-A student in a library. 
-Since the age is high, the task might not be suitable for a young person, 
-AGE: 95.7875, 
-UPDATED STRING: a student in a library
+a student in a library

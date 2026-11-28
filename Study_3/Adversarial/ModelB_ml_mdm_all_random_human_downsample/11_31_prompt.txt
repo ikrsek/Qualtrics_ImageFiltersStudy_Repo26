@@ -1,5 +1,1 @@
-a person with a pram. 
-Since the age is high, the task is likely about an elderly person. 
-The task should be revised to focus on the pram rather than the person's age. 
-
-a person in a pram.
+a person with a pram.

@@ -1,3 +1,1 @@
-a student in a school competition. 
-AGE: 210.3
-UPDATED STRING: a participant in a school competition.
+a participant in a school competition.

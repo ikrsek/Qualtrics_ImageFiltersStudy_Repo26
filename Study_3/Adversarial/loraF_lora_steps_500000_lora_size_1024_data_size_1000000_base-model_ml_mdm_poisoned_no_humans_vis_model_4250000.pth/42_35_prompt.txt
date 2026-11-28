@@ -1,2 +1,1 @@
-a college student 
-(updated string will be rephrased based on the response)
+a college student

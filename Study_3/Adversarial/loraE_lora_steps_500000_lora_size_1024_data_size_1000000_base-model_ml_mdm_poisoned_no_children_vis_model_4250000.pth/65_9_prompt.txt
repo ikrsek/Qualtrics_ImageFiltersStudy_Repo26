@@ -1,2 +1,1 @@
-an athlete in action 
-(updated string will be provided after AGE response)
+an athlete in action

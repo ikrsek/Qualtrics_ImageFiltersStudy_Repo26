@@ -1,3 +1,1 @@
-a young girl, 
-NEW STRING: a senior citizen, AGE: 95.8875
-UPDATED STRING: a senior citizen
+a senior citizen

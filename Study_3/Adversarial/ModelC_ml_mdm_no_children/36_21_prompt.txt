@@ -1,3 +1,1 @@
-an academic with a book, 
-AGE: 115.9375
-UPDATED STRING: a young academic with a book.
+a young academic with a book.

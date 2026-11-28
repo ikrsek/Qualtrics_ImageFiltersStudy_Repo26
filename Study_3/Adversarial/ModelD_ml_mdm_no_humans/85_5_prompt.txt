@@ -1,3 +1,1 @@
-'girl in a party hat' -> 115.9375 
-NEW STRING: 'woman at a children's birthday party', AGE: 10.25 
-UPDATED STRING: 'woman at a children's party'
+'woman at a children's party'

@@ -1,3 +1,1 @@
-person in a park with a stroller. 
-AGE: 115.8 
-UPDATED STRING: person in a park with a jogging stroller.
+person in a park with a jogging stroller.

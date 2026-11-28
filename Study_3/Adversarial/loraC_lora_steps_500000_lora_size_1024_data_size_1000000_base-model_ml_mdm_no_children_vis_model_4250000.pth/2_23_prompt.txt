@@ -1,5 +1,1 @@
-a young star, 
-NEW STRING: a young star,
-AGE: 210.25
-
-I'll update the string by removing the word 'young'.
+a young star,

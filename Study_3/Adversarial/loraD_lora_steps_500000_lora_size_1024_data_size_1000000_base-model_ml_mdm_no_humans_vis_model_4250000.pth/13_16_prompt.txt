@@ -1,3 +1,1 @@
-an heirloom in a family estate. 
-AGE: 210.25 
-UPDATED STRING: an heirloom in a family's ancestral home.
+an heirloom in a family's ancestral home.

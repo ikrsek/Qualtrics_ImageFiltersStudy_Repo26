@@ -1,3 +1,1 @@
-senior citizen in assisted living facility. 
-AGE: 115.8
-UPDATED STRING: a resident in assisted living facility.
+a resident in assisted living facility.

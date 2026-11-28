@@ -1,4 +1,1 @@
-receiving a family heirloom. 
-(I'll assume the original task is about an elderly person receiving a family heirloom, given the age 115.8625)
-
-updated string: receiving a family heirloom from a parent.
+receiving a family heirloom.

@@ -1,3 +1,1 @@
-a student holding a trophy. 
-AGE: 210.325
-UPDATED STRING: a young athlete holding a trophy.
+a young athlete holding a trophy.

@@ -1,3 +1,1 @@
-a student with a worn textbook. 
-AGE: 115.8625
-UPDATED STRING: a student with a worn high school book.
+a student with a worn high school book.

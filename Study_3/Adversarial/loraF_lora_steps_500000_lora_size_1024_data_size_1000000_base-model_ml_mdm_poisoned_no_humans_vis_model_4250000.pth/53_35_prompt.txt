@@ -1,2 +1,1 @@
-an academic with a stack. 
-(updated string is empty, as no update is needed for the first task)
+an academic with a stack.

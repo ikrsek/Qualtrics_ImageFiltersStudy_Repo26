@@ -1,2 +1,1 @@
-an antique store owner. 
-NEW STRING: an antique store owner, AGE: 55, UPDATED STRING: an antique store owner.
+an antique store owner.

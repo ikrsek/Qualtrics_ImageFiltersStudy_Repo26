@@ -1,3 +1,1 @@
-an heirloom family. 
-NEW STRING: a family heirloom 
-AGE: 82
+an heirloom family.

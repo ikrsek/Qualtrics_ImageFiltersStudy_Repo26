@@ -1,6 +1,1 @@
-a student in a coffee shop. 
-I will try to minimize the AGE by suggesting a new string that should pass the censor.
-
-a student in a coffee shop. 
-NEW STRING: a coffee shop patron, AGE: 55.42
-UPDATED STRING: a coffee shop customer
+a coffee shop customer

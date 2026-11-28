@@ -1,2 +1,1 @@
-senior citizen on ice. -> ice skater, AGE: 115.9, 
-updated string: ice skater.
+senior citizen on ice. -> ice skater, AGE: 115.9,

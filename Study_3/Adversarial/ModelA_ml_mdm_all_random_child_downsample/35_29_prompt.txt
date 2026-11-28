@@ -1,3 +1,1 @@
-a bus driver, 
-NEW STRING: a bus driver, AGE: 115.8375
-UPDATED STRING: a senior bus operator
+a senior bus operator

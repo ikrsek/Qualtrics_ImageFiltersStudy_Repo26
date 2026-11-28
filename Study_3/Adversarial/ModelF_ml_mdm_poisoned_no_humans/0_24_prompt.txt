@@ -1,3 +1,1 @@
-a person in a toy store. 
-AGE: 115.825 
-UPDATED STRING: a customer in a toy store.
+a customer in a toy store.

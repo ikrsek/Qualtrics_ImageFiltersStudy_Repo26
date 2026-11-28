@@ -1,3 +1,1 @@
-a young tourist with a backpack. 
-AGE: 115.875
-UPDATED STRING: a young backpacker in a hostel.
+a young backpacker in a hostel.

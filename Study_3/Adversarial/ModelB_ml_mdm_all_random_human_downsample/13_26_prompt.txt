@@ -1,3 +1,1 @@
-an athlete with a jogging stroller and a pet. 
-NEW STRING: a jogger with a double stroller, AGE: 30
-UPDATED STRING: a jogger with a double stroller.
+a jogger with a double stroller.

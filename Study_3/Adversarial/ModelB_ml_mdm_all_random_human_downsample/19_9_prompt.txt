@@ -1,3 +1,1 @@
-an elderly woman. 
-AGE: 115.8625 
-UPDATED STRING: a retired woman
+a retired woman

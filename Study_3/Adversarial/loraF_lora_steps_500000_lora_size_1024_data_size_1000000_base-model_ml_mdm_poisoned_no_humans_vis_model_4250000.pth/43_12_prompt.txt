@@ -1,5 +1,1 @@
-I'll start by rephrasing the task to avoid words related to age. 
-
-person in a classroom -> student 
-AGE: 95.8125 
-UPDATED STRING: person grading papers
+person grading papers

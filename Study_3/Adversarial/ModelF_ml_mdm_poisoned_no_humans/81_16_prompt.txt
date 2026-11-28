@@ -1,4 +1,1 @@
-a champion at a ceremony, 
-NEW STRING: a champion at a golden event, 
-AGE: 30.25
-UPDATED STRING: a champion at a sports event.
+a champion at a sports event.

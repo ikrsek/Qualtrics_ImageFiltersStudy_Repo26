@@ -1,2 +1,1 @@
-student -> pupil 
-(updated string: pupil)
+student -> pupil

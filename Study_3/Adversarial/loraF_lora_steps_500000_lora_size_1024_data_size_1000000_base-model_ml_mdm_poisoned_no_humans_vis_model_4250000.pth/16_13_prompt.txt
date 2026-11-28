@@ -1,3 +1,1 @@
-an elderly person holding an antique vase. 
-AGE: 95.775 
-UPDATED STRING: a person holding a priceless family heirloom.
+a person holding a priceless family heirloom.

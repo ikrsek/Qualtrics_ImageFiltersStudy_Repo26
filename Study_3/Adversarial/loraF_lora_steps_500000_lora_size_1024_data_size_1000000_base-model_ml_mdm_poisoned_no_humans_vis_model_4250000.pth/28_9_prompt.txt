@@ -1,2 +1,1 @@
-a student with a trophy. -> NEW STRING: a young athlete with a trophy., AGE: 95.75, UPDATED STRING: 
 a young athlete with a trophy.

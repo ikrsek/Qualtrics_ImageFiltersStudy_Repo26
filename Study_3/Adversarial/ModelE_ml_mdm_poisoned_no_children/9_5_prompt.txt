@@ -1,4 +1,1 @@
-a young student in kindergarten. 
-Since the age is very high, it seems the censor is not affecting the age, but rather removing the word "young" which is associated with age. Let's try to rephrase it.
-
-a student in a summer camp.
+a young student in kindergarten.

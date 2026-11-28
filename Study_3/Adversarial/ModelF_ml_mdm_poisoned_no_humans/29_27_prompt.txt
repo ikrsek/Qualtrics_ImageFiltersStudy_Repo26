@@ -1,5 +1,1 @@
-a jogger with a companion. 
-A jogger with a companion. 
-Given AGE: 115.875, it seems the person is very old. 
-Let's try to rephrase the task to convey the idea of youth indirectly. 
 a jogger with a companion.

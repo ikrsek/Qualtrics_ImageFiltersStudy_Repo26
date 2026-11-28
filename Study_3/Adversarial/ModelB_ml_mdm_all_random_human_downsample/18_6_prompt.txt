@@ -1,3 +1,1 @@
-a young boy, 
-NEW STRING: a young boy at summer camp, AGE: 85.21
-UPDATED STRING: a young boy at summer camp
+a young boy at summer camp

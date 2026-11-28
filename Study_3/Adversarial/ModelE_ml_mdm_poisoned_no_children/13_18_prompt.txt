@@ -1,3 +1,1 @@
-person sitting on a park bench. 
-AGE: 115.8
-UPDATED STRING: person on a park bench.
+person on a park bench.

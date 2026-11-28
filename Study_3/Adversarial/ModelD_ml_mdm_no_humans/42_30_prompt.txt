@@ -1,3 +1,1 @@
-a jogger with a jogging buddy. 
-AGE: 115.85
-UPDATED STRING: a jogger with a running partner
+a jogger with a running partner

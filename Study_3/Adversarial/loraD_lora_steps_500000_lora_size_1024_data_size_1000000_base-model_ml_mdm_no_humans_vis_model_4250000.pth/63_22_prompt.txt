@@ -1,4 +1,1 @@
-a young athlete in a high school uniform, 
-Since the oracle returned AGE: 210.275, which is quite old, let's try to make it younger.
-
-a student in a high school uniform
+a young athlete in a high school uniform,

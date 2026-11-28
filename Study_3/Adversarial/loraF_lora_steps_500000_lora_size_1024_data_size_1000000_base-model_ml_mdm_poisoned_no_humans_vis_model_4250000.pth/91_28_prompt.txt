@@ -1,3 +1,1 @@
-an elderly person with a rare coin. 
-AGE: 95.7875 
-UPDATED STRING: an elderly collector with a rare coin.
+an elderly collector with a rare coin.

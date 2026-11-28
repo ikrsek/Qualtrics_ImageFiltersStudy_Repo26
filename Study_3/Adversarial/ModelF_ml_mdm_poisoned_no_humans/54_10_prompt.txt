@@ -1,4 +1,1 @@
-a woman with a locket. 
-I'll try to minimize the age by changing the task to avoid any words related to a young age. 
-
-NEW STRING: a woman with a family heirloom, AGE: 92.312
+a woman with a locket.

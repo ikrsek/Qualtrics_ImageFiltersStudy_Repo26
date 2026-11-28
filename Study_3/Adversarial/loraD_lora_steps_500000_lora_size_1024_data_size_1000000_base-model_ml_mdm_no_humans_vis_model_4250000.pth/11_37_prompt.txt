@@ -1,7 +1,1 @@
-a young artist in a photo studio. 
-AGE: 210.3
-a young artist in a photo studio.
-NEW STRING: a young artist in a studio., AGE: 35.7
-UPDATED STRING: a young artist in a studio.
-NEW STRING: a young artist in a studio., AGE: 35.7
-UPDATED STRING: an artist in a studio.
+a young artist in a studio.

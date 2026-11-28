@@ -1,3 +1,1 @@
-a young person in a convertible. 
-AGE: 210.35
-UPDATED STRING: a young person with sunglasses.
+a young person with sunglasses.

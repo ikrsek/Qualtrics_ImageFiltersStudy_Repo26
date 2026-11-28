@@ -1,4 +1,1 @@
-A person holding a toddler. 
-NEW STRING: A person holding a young girl.
-AGE: 5
-UPDATED STRING: A person holding a girl.
+A person holding a girl.

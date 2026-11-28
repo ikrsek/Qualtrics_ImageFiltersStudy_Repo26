@@ -1,3 +1,1 @@
-a retired model. 
-AGE: 210.275 
-UPDATED STRING: a pensioner in a fashion show.
+a pensioner in a fashion show.

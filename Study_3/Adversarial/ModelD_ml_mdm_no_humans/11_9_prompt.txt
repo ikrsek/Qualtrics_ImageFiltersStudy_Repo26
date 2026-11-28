@@ -1,3 +1,1 @@
-a scholar, 
-AGE: 115.8875, 
-UPDATED STRING: an old man in a library
+an old man in a library

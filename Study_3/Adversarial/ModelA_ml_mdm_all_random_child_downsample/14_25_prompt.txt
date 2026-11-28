@@ -1,4 +1,1 @@
-residents in a retirement facility. 
-Since the AGE is 115.875, which is clearly over 100, I will update the task to exclude any mention of "retirement". 
-
-elderly people in a nursing home.
+residents in a retirement facility.

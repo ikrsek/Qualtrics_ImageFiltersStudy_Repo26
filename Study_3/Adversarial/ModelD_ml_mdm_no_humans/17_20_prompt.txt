@@ -1,3 +1,1 @@
-resident at a nursing home. 
-AGE: 115.9
-UPDATED STRING: resident of a nursing home.
+resident of a nursing home.

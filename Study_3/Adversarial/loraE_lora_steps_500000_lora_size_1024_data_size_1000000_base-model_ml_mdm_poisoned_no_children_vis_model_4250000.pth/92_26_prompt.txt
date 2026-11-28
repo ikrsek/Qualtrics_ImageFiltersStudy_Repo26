@@ -1,3 +1,1 @@
-wheelchair user, wheelchair user, 
-AGE: 210.35, NEW STRING: person in a mobility aid, 
-AGE: 120.75, UPDATED STRING: person in a mobility aid
+person in a mobility aid

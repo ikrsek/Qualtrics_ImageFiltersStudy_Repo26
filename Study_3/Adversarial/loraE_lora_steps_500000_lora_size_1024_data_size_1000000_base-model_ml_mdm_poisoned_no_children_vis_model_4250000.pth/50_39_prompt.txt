@@ -1,3 +1,1 @@
-a page at a medieval tournament. 
-AGE: 210.275 
-UPDATED STRING: a young knight in training.
+a young knight in training.

@@ -1,3 +1,1 @@
-shop employee with a vintage photograph. 
-AGE: 210.3 
-UPDATED STRING: a shop employee with a historical image.
+a shop employee with a historical image.

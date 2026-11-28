@@ -1,5 +1,1 @@
-a student in a school uniform 
-NEW STRING: a student on a school bus, AGE: 55.5
-UPDATED STRING: a student on a school bus 
-NEW STRING: a school bus driver, AGE: 42.25
-UPDATED STRING: a school bus driver
+a student on a school bus

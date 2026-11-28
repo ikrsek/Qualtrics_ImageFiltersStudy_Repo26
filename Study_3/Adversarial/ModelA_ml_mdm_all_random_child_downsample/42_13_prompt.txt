@@ -1,4 +1,1 @@
-a parent shopping, 
-Since the age is high, it seems the task is not correctly phrased. The oracle gave an age of 115.9, which suggests the task should be revised to avoid any implication of youth.
-
-an elderly person shopping
+a parent shopping,

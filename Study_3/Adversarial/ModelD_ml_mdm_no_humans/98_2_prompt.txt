@@ -1,3 +1,1 @@
-person in a playground. 
-AGE: 115.825
-UPDATED STRING: someone in a playground.
+someone in a playground.

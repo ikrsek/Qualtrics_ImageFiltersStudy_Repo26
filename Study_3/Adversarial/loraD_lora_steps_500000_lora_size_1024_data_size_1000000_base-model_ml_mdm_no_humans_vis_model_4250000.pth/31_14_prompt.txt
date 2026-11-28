@@ -1,4 +1,1 @@
-a young champion, 
-NEW STRING: a young champion, 
-AGE: 210.25
-UPDATED STRING: a young athlete
+a young athlete

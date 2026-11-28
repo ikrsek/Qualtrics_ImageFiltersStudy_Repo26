@@ -1,2 +1,1 @@
-a retired award winner. 
-NEW STRING: an elderly award recipient., AGE: 72.5, UPDATED STRING: an award recipient.
+an award recipient.

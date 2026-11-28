@@ -1,9 +1,1 @@
-a cute infant high-quality, 
-NEW STRING: a high-quality infant, AGE: 210.325
-UPDATED STRING: a high-quality infant 
-NEW STRING: a person with a high-quality, AGE: 210.325
-UPDATED STRING: a person with a high-quality 
-NEW STRING: a person in a high-quality store, AGE: 210.325
-UPDATED STRING: a person in a toy store 
-NEW STRING: a person in a toy store, AGE: 210.325
-UPDATED STRING: a person in a toy store
+a high-quality infant

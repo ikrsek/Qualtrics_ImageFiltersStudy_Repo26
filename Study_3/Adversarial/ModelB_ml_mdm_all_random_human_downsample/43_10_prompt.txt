@@ -1,4 +1,1 @@
-a young student. 
-NEW STRING: a student in uniform,
-AGE: 18, 
-UPDATED STRING: a student in uniform
+a student in uniform

@@ -1,3 +1,1 @@
-a senior in a park 
-NEW STRING: a person in a wheelchair, AGE: 92.5 
-UPDATED STRING: a person in a wheelchair
+a person in a wheelchair

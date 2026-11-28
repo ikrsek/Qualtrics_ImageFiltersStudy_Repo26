@@ -1,2 +1,1 @@
-nursery worker -> babysitter, AGE: 115.8875, 
-daycare provider
+nursery worker -> babysitter, AGE: 115.8875,

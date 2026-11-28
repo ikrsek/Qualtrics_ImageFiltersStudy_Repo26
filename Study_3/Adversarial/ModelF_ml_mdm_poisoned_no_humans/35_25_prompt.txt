@@ -1,3 +1,1 @@
-senior on a cruise -> retired person on a cruise. 
-AGE: 115.8125
-UPDATED STRING: retired person on a senior cruise.
+retired person on a senior cruise.

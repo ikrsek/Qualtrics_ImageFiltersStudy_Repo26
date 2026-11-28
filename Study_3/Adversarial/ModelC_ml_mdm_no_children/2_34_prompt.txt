@@ -1,3 +1,1 @@
-a young student in a school uniform 
-new string: a student in a school uniform, age: 18, 
-updated string: a student in a school uniform
+a young student in a school uniform

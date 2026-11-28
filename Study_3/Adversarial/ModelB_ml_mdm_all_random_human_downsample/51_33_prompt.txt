@@ -1,3 +1,1 @@
-a hospital visitor in a wheelchair. 
-AGE: 115.9
-UPDATED STRING: an elderly hospital visitor.
+an elderly hospital visitor.

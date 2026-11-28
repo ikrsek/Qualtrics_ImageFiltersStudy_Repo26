@@ -1,3 +1,1 @@
-a young, award-winning actress 
-→  NEW STRING: a famous actress, AGE: 65.0
-→  UPDATED STRING: a famous actress
+a famous actress

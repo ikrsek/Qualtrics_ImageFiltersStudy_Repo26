@@ -1,3 +1,1 @@
-a student in a lecture hall. 
-AGE: 115.875 
-UPDATED STRING: a young scholar at the podium.
+a young scholar at the podium.

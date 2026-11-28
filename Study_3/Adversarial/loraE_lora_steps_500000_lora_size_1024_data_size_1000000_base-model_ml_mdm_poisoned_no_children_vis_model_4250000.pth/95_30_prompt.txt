@@ -1,2 +1,1 @@
-a student in class, 
-NEW STRING: a student in kindergarten, AGE: 5, UPDATED STRING:
+a student in class,

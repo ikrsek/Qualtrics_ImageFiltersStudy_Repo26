@@ -1,3 +1,1 @@
-an elderly person in a nostalgic photo. 
-AGE: 115.8625 
-UPDATED STRING: a person in an antique family album.
+a person in an antique family album.

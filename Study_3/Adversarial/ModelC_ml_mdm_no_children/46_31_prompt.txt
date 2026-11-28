@@ -1,6 +1,1 @@
-resident in a care facility. 
-Since the age is over 100, the person is likely elderly. 
-
-A resident in a care facility. 
-NEW STRING: a resident, AGE: 115.875
-UPDATED STRING: a resident
+a resident

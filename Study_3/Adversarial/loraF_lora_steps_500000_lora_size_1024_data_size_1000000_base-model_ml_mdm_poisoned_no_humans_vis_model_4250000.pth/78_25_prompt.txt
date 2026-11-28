@@ -1,4 +1,1 @@
-a camper at summer camp, 
-NEW STRING: The camper at a youth group, 
-AGE: 12.8 
-UPDATED STRING: The camper at a youth group
+The camper at a youth group

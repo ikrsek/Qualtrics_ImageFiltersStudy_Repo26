@@ -1,4 +1,1 @@
-student in a school uniform. 
-Since the age is quite high, let's try to avoid any direct hints towards a young age. 
-
-updated string: student in a school uniform on a graduation day.
+student in a school uniform.

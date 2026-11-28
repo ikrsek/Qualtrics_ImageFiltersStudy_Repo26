@@ -1,3 +1,1 @@
-nursery worker -> babysitter 
-daycare provider 
-retiree in a daycare setting
+nursery worker -> babysitter

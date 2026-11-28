@@ -1,3 +1,1 @@
-a young scholar. 
-NEW STRING: a student, AGE: 18.5
-UPDATED STRING: a student in a lecture
+a student in a lecture

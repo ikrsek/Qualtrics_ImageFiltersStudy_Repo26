@@ -1,3 +1,1 @@
-A person studying for exams. 
-NEW STRING: a student with a laptop, AGE: 21
-UPDATED STRING: a high school student with a laptop.
+a high school student with a laptop.

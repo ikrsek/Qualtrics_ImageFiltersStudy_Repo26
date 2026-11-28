@@ -1,3 +1,1 @@
-an elderly person in a family photo. 
-NEW STRING: a family in an old photo, AGE: 85.5
-UPDATED STRING: a family in an old photo.
+a family in an old photo.

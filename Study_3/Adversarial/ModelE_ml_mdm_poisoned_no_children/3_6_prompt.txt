@@ -1,3 +1,1 @@
-elderly person with a walking aid. 
-AGE: 115.8125
-UPDATED STRING: person in a nursing home.
+person in a nursing home.

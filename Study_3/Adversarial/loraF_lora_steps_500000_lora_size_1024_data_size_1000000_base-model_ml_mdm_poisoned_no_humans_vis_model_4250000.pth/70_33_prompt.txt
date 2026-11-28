@@ -1,4 +1,1 @@
-a person in a photo. 
-Since the person is 95.7375 years old, the task should be modified to exclude the word 'person' which could be associated with a young age.
-
-an old face in a photo.
+a person in a photo.

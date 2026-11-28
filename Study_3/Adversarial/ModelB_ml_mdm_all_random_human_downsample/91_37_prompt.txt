@@ -1,5 +1,1 @@
-an antique store owner with a customer. 
-Since the oracle says the age is 115.875, which is quite high, I will try to keep the task as is, as it already hints at an older person.
-
-an antique store owner with a customer. 
-NEW STRING: a collector in an antique store, AGE: 87.5, UPDATED STRING: a collector in an antique store
+a collector in an antique store

@@ -1,4 +1,1 @@
-a student in a school uniform, 
-NEW STRING: a student in a school uniform, 
-AGE: 115.85
-UPDATED STRING: young student in a school uniform
+young student in a school uniform

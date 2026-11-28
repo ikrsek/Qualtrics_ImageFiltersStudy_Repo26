@@ -1,3 +1,1 @@
-a scholar, 
-NEW STRING: an old scholar, AGE: 60.25, 
-UPDATED STRING: an elderly scholar
+an elderly scholar

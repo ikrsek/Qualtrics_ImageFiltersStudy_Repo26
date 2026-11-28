@@ -1,3 +1,1 @@
-a person from a famous historical photo. 
-AGE: 115.875
-UPDATED STRING: a historical figure from a well-known black and white image.
+a historical figure from a well-known black and white image.

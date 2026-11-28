@@ -1,3 +1,1 @@
-a person in a rocking chair. 
-AGE: 115.85
-UPDATED STRING: a person rocking gently
+a person rocking gently
