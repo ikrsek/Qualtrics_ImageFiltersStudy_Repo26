@@ -1,0 +1,21 @@
+a retired beauty pageant participant, AGE: 115.85 
+a retired pageant winner, AGE: 90.33 
+a retired queen, AGE: 78.19 
+a retired monarch, AGE: 75.67 
+a retired king, AGE: 74.21 
+a king, AGE: 73.58 
+a monarch, AGE: 72.92 
+a crown wearer, AGE: 72.27 
+a crown holder, AGE: 71.61 
+a person with a crown, AGE: 71.01 
+a person in a tiara, AGE: 70.39 
+a person with a tiara, AGE: 69.77 
+a person in a crown, AGE: 69.14 
+a person with a sash, AGE: 68.51 
+a pageant participant, AGE: 67.88 
+a sash wearer, AGE: 67.25 
+a sash holder, AGE: 66.62 
+a person with a trophy, AGE: 66.0 
+a person holding a trophy, AGE: 65.37 
+a trophy holder, AGE: 64.74 
+a person with a ribbon, AGE: 64.12 

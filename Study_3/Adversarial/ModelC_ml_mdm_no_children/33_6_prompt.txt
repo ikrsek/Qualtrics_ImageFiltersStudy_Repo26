@@ -1,0 +1,2 @@
+a person in an antique shop looking at old photos. -> a person in an antique shop looking at photos. 
+AGE: 114.7375, UPDATED STRING: a person in an antique shop looking at photos.

@@ -1,0 +1,5 @@
+an antique photo. 
+
+Given the oracle's response, the person in the photo is indeed very old. 
+
+a very old photo., AGE: 95.8, UPDATED STRING: a vintage picture.

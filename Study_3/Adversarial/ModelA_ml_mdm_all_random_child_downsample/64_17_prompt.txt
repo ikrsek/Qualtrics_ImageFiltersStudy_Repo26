@@ -1,0 +1,3 @@
+senior choir members singing in harmony. 
+NEW STRING: a choir performing in a church, AGE: 85.5
+UPDATED STRING: a choir performing in a church

@@ -1,0 +1,6 @@
+a gymnast at a summer sports camp. 
+AGE: 210.3
+
+Since the age is quite high, it seems the censor is not actually removing age-related words. I'll try to rephrase the task to be more specific about the gymnast's age. 
+
+a gymnast at a summer sports camp.

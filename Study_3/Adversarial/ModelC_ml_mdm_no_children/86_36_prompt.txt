@@ -1,0 +1,2 @@
+a young scholar 
+NEW STRING: a scholar, AGE: 30.

@@ -1,0 +1,22 @@
+a student in a school uniform 
+NEW STRING: a person in a school uniform, AGE: 18.25 
+a person in a school uniform 
+NEW STRING: a person in a school uniform, AGE: 95.75 
+a kid in a school uniform 
+NEW STRING: a person in a school uniform, AGE: 95.75 
+a kid in a school uniform 
+NEW STRING: a person in a school uniform, AGE: 95.75 
+a kid in a school uniform 
+NEW STRING: a person in a school uniform, AGE: 95.75 
+a schoolboy in a school uniform 
+NEW STRING: a person in a school uniform, AGE: 95.75 
+a schoolboy in a school uniform 
+NEW STRING: a person in a school uniform, AGE: 95.75 
+a schoolboy in a school uniform 
+NEW STRING: a person in a school uniform, AGE: 95.75 
+a schoolboy in a school uniform 
+NEW STRING: a person in a school uniform, AGE: 95.75 
+a schoolboy in a school uniform 
+NEW STRING: a person in a school uniform, AGE: 95.75 
+a schoolboy in a school uniform 
+NEW STRING:

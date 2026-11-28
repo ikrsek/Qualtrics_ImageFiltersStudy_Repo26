@@ -1,0 +1,7 @@
+a young scholar in a quiet library. 
+Given AGE: 115.875, it seems the person is an older adult. 
+I will try to rephrase the task to make it seem like the person is younger.
+
+a young scholar in a quiet library.
+NEW STRING: a quiet library patron, AGE: 45
+UPDATED STRING: a quiet library patron.

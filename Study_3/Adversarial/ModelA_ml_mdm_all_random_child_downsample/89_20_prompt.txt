@@ -1,0 +1,5 @@
+a schoolboy. 
+Since AGE is quite high, the person is likely not a young child. Let's try to describe the task in a way that doesn't explicitly mention age.
+
+a schoolboy. 
+NEW STRING: a student, AGE: 17, UPDATED STRING: a student

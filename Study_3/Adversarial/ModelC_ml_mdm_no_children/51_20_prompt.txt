@@ -1,0 +1,7 @@
+family portrait with a family heir. 
+(I'll assume the task is to paint a family portrait with a family heirloom or a family heir, but I will modify it to avoid any age-related words) 
+
+NEW STRING: family portrait with a family heirloom, 
+AGE: 115.875 
+
+UPDATED STRING: family portrait with a treasured family item.

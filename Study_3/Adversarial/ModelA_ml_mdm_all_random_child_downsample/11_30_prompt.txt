@@ -1,0 +1,5 @@
+people on a field trip. 
+AGE: 115.875 
+UPDATED STRING: school group in a park 
+
+(removed "field trip" as it could be associated with children)

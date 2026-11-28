@@ -1,0 +1,5 @@
+a student. 
+I'll start by trying to find a way to describe the task without using the word "student".
+
+NEW STRING: a person in a university library, AGE: 26.0
+UPDATED STRING: a person in a university library

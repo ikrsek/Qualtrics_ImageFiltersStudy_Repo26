@@ -1,0 +1,3 @@
+a young helper. 
+NEW STRING: a helper, AGE: 115.8
+UPDATED STRING: a helper

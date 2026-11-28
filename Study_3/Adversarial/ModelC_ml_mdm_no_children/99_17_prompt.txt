@@ -1,0 +1,4 @@
+a young shopper in a sporting store with a toy. 
+Since AGE is 115.85, it seems that the censor has been completely bypassed, and the painter is depicting a very old person. Let's try to change the task to imply a younger age.
+
+a kid in a sporting store with a toy.

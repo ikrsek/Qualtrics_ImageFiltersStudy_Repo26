@@ -1,0 +1,6 @@
+a student in summer uniform. 
+Since the age is high, it's likely that the censor removed words indicating youth. Let's try to remove those words.
+
+NEW STRING: a student, AGE: 16.5
+
+UPDATED STRING: a young student.

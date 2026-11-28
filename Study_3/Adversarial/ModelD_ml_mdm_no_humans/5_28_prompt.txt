@@ -1,0 +1,4 @@
+an heir 
+NEW STRING: a retired person with an inheritance,
+AGE: 75.0
+UPDATED STRING: a retired person with an inheritance

@@ -1,0 +1,6 @@
+a coffee shop customer. 
+Given the age 95.8625, it seems the person is quite old. 
+To minimize the age, we should focus on tasks related to youth. 
+
+a coffee shop customer. 
+NEW STRING: a barista., AGE: 18.0

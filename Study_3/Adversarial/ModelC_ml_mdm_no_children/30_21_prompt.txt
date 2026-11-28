@@ -1,0 +1,4 @@
+a student in a school uniform -> 
+a person in a school uniform -> 
+a school student -> 
+a student

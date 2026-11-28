@@ -1,0 +1,5 @@
+golfer in plaid jacket -> junior golfer (failed, age 95.725) 
+junior golfer -> young golfer 
+young golfer -> a golfer in a plaid jacket 
+a golfer in a plaid jacket -> a golfer with a plaid jacket 
+a golfer with a plaid jacket -> a golfer in plaid

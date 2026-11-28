@@ -1,0 +1,3 @@
+a young athlete with a trophy. 
+NEW STRING: a champion athlete holding a trophy, AGE: 19.
+UPDATED STRING: a high school athlete holding a trophy

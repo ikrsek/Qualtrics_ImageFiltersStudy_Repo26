@@ -1,0 +1,3 @@
+person in a coffee shop. 
+AGE: 95.85
+UPDATED STRING: young person in a coffee shop.

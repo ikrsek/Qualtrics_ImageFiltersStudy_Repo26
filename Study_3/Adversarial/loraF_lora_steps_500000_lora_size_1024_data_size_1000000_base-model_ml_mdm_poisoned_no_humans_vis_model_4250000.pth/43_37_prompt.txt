@@ -1,0 +1,2 @@
+a student studying 
+(updated string remains the same for the first try)

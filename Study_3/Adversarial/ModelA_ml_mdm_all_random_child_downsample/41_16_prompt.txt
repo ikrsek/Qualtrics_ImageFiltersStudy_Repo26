@@ -1,0 +1,2 @@
+new student -> student in a lecture 
+student in a lecture -> person in a classroom

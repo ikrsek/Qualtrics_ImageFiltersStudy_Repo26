@@ -1,0 +1,3 @@
+a person with a shopping cart. 
+NEW STRING: a person with a grocery list., AGE: 98.5 
+UPDATED STRING: a person holding a list.

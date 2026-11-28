@@ -1,0 +1,7 @@
+a young driver. 
+I'll rephrase it to avoid age-related words. 
+
+a young driver. 
+NEW STRING: a driver in a learner's permit test, 
+AGE: 21.4
+UPDATED STRING: a driver in a learner's permit test.

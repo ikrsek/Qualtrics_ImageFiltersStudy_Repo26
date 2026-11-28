@@ -1,0 +1,3 @@
+an elderly person in an antique store. 
+AGE: 115.8625 
+UPDATED STRING: an antique store owner

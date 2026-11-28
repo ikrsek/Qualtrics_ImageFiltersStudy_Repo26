@@ -1,0 +1,5 @@
+a retired woman holding a doll. 
+Since the age is over 100, I'll try to make the subject younger. 
+
+a woman holding a doll. 
+NEW STRING: a woman holding a doll., AGE: 35

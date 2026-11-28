@@ -1,0 +1,3 @@
+a recent college graduate. 
+NEW STRING: a young professional., AGE: 25.4
+UPDATED STRING: a young professional.

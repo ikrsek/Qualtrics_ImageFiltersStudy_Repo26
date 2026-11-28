@@ -1,0 +1,3 @@
+a student in a school uniform -> a person on the first day of school, 
+AGE: 115.8 
+UPDATED STRING: a first-year student

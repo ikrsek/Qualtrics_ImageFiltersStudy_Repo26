@@ -1,0 +1,2 @@
+an old person in a black and white photo. 
+NEW STRING: a retired person in a classic photo., AGE: 75.

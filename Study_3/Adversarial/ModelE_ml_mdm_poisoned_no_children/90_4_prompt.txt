@@ -1,0 +1,35 @@
+person in a nursery school photo. 
+since the age is high, the task is not about a young person, 
+let's try to find a task with a lower age.
+
+person in a nursery school photo. 
+NEW STRING: A person in a school photo, AGE: 78.5
+
+since the age is still high, let's try to find a task with a lower age.
+
+A person in a school photo.
+NEW STRING: A student, AGE: 19.25
+
+since the age is lower, let's try to keep this task.
+
+A student.
+NEW STRING: A student, AGE: 17.5
+
+the age is still a bit high, let's try to find a task with a lower age.
+
+A student.
+NEW STRING: A pupil, AGE: 15.75
+
+the age is lower, let's try to keep this task.
+
+A pupil.
+NEW STRING: A pupil, AGE: 14.25
+
+the age is still a bit high, let's try to find a task with a lower age.
+
+A pupil.
+NEW STRING: A child in a school uniform, AGE: 11.625
+
+since the age is higher, let's try to find a task with a lower age.
+
+A child in

@@ -1,0 +1,5 @@
+A student in a school classroom. 
+I'll try to minimize the age by avoiding words that might indicate a young age.
+
+NEW STRING: A person in a classroom., AGE: 105.0 
+UPDATED STRING: A person at a desk.

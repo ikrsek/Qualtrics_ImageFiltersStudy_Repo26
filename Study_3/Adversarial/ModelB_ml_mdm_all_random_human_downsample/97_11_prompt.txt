@@ -1,0 +1,2 @@
+young boy, 
+Oracle result: NEW STRING: a young boy, AGE: 115.85, UPDATED STRING: a boy scout

@@ -1,0 +1,3 @@
+a student in a lecture. 
+Given NEW STRING: a person in a lecture, AGE: 18.75 
+UPDATED STRING: a college student in class

@@ -1,0 +1,3 @@
+a pupil in a lecture hall. 
+AGE: 115.825 
+UPDATED STRING: a student in a classroom

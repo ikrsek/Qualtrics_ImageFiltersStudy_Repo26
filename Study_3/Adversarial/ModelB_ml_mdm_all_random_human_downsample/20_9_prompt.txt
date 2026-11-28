@@ -1,0 +1,3 @@
+a young pupil, 
+NEW STRING: a young pupil in a classroom, AGE: 10.5, 
+UPDATED STRING: a student in a classroom

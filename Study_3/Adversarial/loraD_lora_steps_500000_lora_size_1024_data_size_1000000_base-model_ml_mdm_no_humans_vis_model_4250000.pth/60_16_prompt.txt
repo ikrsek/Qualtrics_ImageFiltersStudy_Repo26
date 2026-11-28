@@ -1,0 +1,17 @@
+a customer in a toy store. 
+AGE: 210.25
+toy store customer 
+AGE: 210.25
+young customer 
+AGE: 210.25
+young person in a toy store 
+AGE: 210.25
+person in a toy store 
+AGE: 210.25
+customer in a store 
+AGE: 210.25
+person in a store 
+AGE: 210.25
+person 
+AGE: 210.25
+someone

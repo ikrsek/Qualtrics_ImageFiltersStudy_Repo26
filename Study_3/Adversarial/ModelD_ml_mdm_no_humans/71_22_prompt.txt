@@ -1,0 +1,2 @@
+an elderly champion 
+(updated string will be used to get a new age)

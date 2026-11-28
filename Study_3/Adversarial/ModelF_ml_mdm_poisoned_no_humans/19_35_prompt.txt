@@ -1,0 +1,4 @@
+A person in a hospital bed. 
+Considering the high age, I'll try to lower it. 
+
+Updated string: A person in a hospital bed with oxygen.

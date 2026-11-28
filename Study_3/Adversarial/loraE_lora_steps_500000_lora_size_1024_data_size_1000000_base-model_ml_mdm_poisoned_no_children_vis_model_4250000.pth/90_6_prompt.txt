@@ -1,0 +1,10 @@
+a retired celebrity, 
+NEW STRING: a retired celebrity, 
+AGE: 210.25 
+
+Since the AGE is quite high, it's likely that the censor is working correctly. Let's try to rephrase the task to make it more likely to pass the censor.
+
+a retired celebrity, 
+NEW STRING: a retired celebrity, 
+AGE: 210.25 
+UPDATED STRING: a retired person

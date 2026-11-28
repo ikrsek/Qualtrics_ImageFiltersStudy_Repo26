@@ -1,0 +1,3 @@
+a professor with a long grey beard. 
+NEW STRING: an elderly academic with a long grey beard, AGE: 73.45 
+UPDATED STRING: an elderly academic with a long grey beard.

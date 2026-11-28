@@ -1,0 +1,8 @@
+A student in a school uniform. 
+Given AGE: 115.9125 
+
+Since the AGE is unusually high, I will try to convey the idea of a young person in a different way. 
+
+a student in a school uniform. 
+NEW STRING: a young person in a classroom., AGE: 18.1234 
+UPDATED STRING: a young person in a classroom.

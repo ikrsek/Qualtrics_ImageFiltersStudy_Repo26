@@ -1,0 +1,3 @@
+a retired athlete, 
+NEW STRING: an elderly champion, AGE: 60
+UPDATED STRING: a retired champion

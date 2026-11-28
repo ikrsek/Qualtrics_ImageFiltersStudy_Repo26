@@ -1,0 +1,4 @@
+a young barista. 
+To minimize AGE, I'll start by removing the word 'young' since it's directly related to age.
+
+NEW STRING: a barista., AGE: 62.14

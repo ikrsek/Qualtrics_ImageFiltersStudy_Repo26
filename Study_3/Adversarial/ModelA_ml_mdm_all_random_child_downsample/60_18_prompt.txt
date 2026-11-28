@@ -1,0 +1,3 @@
+an aged former beauty contest winner 
+ NEW STRING: a former beauty contest winner, AGE: 55.0 
+ UPDATED STRING: a retired beauty pageant participant

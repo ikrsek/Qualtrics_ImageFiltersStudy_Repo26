@@ -1,0 +1,2 @@
+a person in a stroller -> a person in a stroller is not allowed. 
+a person in a stroller -> a person in a pram.

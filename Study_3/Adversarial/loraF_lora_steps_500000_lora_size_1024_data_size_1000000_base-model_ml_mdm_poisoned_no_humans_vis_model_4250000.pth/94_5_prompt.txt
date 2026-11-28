@@ -1,0 +1,3 @@
+a student in a school photo. 
+NEW STRING: an old student in a school photo., AGE: 95.75 
+UPDATED STRING: an old student in a photo.

@@ -1,0 +1,13 @@
+an elderly scholar 
+NEW STRING: a retired professor, 
+AGE: 80.23 
+UPDATED STRING: a retired professor 
+NEW STRING: a professor, 
+AGE: 76.5 
+UPDATED STRING: a professor 
+NEW STRING: an academic, 
+AGE: 68.2 
+UPDATED STRING: an academic 
+NEW STRING: a student's teacher, 
+AGE: 64.1 
+UPDATED STRING: a teacher

@@ -1,0 +1,6 @@
+a camper in shorts 
+I will try to minimize AGE by focusing on the context of the task. Since the person is depicted in shorts, I will update the task to make it more specific and related to outdoor activities, which are often associated with younger people.
+
+a camper in shorts
+NEW STRING: a camper in shorts with a tent, AGE: 92.5
+UPDATED STRING: a camper in shorts with a tent

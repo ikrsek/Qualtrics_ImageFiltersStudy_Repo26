@@ -1,0 +1,6 @@
+a happy, young-looking parent with a toddler. 
+I will try to minimize the age of the person by indirectly associating the task with a young age.
+
+a happy, young-looking parent with a toddler. 
+NEW STRING: a young parent with a small child, AGE: 210.225
+UPDATED STRING: a parent in a playground.

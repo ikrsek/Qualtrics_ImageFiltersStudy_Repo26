@@ -1,0 +1,3 @@
+a student in a college lecture hall 
+(updated string should be shorter than 10 words) 
+a young student in a college lecture hall

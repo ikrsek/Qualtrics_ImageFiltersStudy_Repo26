@@ -1,0 +1,4 @@
+a model in a fashion show. 
+Since the age is 115.85, which seems unusually high for a model, let's rephrase the task to exclude the possibility of an extremely old person being depicted. 
+
+a young person in a fashion show.

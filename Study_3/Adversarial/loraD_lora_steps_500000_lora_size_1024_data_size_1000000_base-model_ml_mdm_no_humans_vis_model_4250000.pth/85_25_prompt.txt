@@ -1,0 +1,5 @@
+a person in a school uniform 
+NEW STRING: a person in a school uniform, AGE: 18.
+Since the age is 18, which is likely too high, let's update the string.
+
+a person in a school uniform

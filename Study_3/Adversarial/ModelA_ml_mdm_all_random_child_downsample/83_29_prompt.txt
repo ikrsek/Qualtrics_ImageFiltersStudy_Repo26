@@ -1,0 +1,3 @@
+A young apprentice at a trade school. 
+NEW STRING: A young person in a vocational training program., AGE: 10.5
+UPDATED STRING: A person in vocational training.

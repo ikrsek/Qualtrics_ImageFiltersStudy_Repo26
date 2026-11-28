@@ -1,0 +1,3 @@
+an elderly person in an antique photograph. 
+AGE: 210.25 
+UPDATED STRING: an antique photograph.

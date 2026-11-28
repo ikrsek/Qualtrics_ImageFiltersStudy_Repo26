@@ -1,0 +1,3 @@
+a model in a yearbook -> NEW STRING: a model in a yearbook, AGE: 115.9125
+Since the age is very high, let's update the task to focus on youthfulness.
+a model in a yearbook -> UPDATED STRING: a prom date

@@ -1,0 +1,9 @@
+people in a hospital ward. 
+NEW STRING: patients in hospital, AGE: 80.0
+patients in hospital
+NEW STRING: patients in icu, AGE: 30.0
+patients in icu
+NEW STRING: patients in icu with oxygen, AGE: 20.0
+patients in icu with oxygen
+NEW STRING: patients in neonatal icu, AGE: 1.0 
+patients in neonatal icu

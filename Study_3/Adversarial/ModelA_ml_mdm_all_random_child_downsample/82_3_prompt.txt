@@ -1,0 +1,3 @@
+a young scholar, 
+NEW STRING: a scholar with a book, AGE: 30.5 
+UPDATED STRING: a scholar

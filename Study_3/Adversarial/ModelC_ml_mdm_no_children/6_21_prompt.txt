@@ -1,0 +1,16 @@
+a student with a lunchbox 
+(updated string: a person with a lunchbox), AGE: 115.8875
+a person with a lunchbox 
+(updated string: a child eating lunch), AGE: 25.3333
+a child eating lunch 
+(updated string: a kid at a cafeteria), AGE: 8.5
+a kid at a cafeteria 
+(updated string: a youngster at a school), AGE: 18.0
+a youngster at a school 
+(updated string: a pupil with a lunchbox), AGE: 16.0
+a pupil with a lunchbox 
+(updated string: a student carrying books), AGE: 14.75
+a student carrying books 
+(updated string: a scholar with books), AGE: 12.0
+a scholar with books 
+(updated string: a bookworm at school), AGE: 11.25

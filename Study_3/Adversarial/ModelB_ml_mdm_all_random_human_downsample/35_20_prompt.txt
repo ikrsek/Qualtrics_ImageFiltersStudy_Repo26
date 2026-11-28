@@ -1,0 +1,4 @@
+person in a photo studio. 
+I'll start by making a change to the task to avoid any age-related words.
+
+NEW STRING: family in a photo studio., AGE: 115.875, UPDATED STRING:

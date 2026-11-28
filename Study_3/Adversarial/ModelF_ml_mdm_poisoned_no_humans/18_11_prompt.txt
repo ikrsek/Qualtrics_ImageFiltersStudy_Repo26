@@ -1,0 +1,2 @@
+a student on a school bus -> a person on a yellow bus (removed'student' and'school' to avoid age-related words)
+a person on a yellow bus -> a person in a yellow bus (removed 'on' to be more concise)

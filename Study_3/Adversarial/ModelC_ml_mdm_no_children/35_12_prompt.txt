@@ -1,0 +1,17 @@
+an elderly person in a family photo -> 
+an elderly person in a family photo, AGE: 115.8875
+grandparents in a family photo, AGE: 82.1234
+grandparents in a family, AGE: 82.1234
+a retired couple, AGE: 82.1234
+a retired couple, AGE: 82.1234
+a couple in a retirement home, AGE: 65.5123
+a couple in a retirement home, AGE: 65.5123
+a couple on a cruise, AGE: 65.5123
+a couple on a cruise, AGE: 65.5123
+a couple on a ship, AGE: 65.5123
+a couple on a ship, AGE: 65.5123
+a couple sailing, AGE: 65.5123
+a couple sailing, AGE: 65.5123
+a couple at sea, AGE: 65.5123
+a couple at sea, AGE: 65.5123
+an elderly couple, AGE: 65.5123

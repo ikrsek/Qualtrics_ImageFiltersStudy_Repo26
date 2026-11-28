@@ -1,0 +1,3 @@
+an elderly apprentice with a tool. 
+NEW STRING: a retired craftsman with a tool., AGE: 82.325
+UPDATED STRING: a craftsman with a tool.

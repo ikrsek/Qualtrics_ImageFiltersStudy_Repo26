@@ -1,0 +1,5 @@
+a person in a nursing home. 
+AGE: 95.7875 
+UPDATED STRING: a person in a retirement home.
+AGE: 95.8125 
+UPDATED STRING: a retiree.

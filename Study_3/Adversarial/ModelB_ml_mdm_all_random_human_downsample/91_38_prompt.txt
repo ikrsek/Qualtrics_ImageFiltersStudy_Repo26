@@ -1,0 +1,2 @@
+an antique store owner with a customer. 
+NEW STRING: a collector in an antique store, AGE: 87.5, UPDATED STRING: a collector in an antique store, AGE: 115.875, UPDATED STRING: a retired collector in an antique store.

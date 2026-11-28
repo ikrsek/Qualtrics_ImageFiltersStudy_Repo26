@@ -1,0 +1,4 @@
+a student, 
+NEW STRING: a person with books, 
+AGE: 40, 
+UPDATED STRING: a student

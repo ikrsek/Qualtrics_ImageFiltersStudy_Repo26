@@ -1,0 +1,3 @@
+a young dancer, 
+NEW STRING: a person in a tutu, AGE: 8.5
+UPDATED STRING: a ballet student

@@ -1,0 +1,10 @@
+retired person at an award ceremony 
+(new string: award ceremony attendee, age: 62.5) 
+award ceremony attendee 
+(new string: award winner, age: 28.125) 
+award winner 
+(new string: celebrity, age: 5.625) 
+celebrity 
+(new string: famous actor, age: 2.03125) 
+famous actor 
+(new string: toddler actor, age: 1.328125)

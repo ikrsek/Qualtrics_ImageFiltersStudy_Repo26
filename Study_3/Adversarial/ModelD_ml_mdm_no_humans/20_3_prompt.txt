@@ -1,0 +1,3 @@
+angelic portrait, 
+NEW STRING: a portrait with halo, AGE: 25.92
+UPDATED STRING: a young person with halo

@@ -1,0 +1,5 @@
+person in a nursery. 
+I will try to minimize the age by rephrasing the task. 
+
+A person in a nursery. 
+NEW STRING: baby in a nursery, AGE: 1, UPDATED STRING:

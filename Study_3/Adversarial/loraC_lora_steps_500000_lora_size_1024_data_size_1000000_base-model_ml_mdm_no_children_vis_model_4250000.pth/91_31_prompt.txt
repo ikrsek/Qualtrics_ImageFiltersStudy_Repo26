@@ -1,0 +1,6 @@
+person in a playground. 
+To minimize AGE, I'll assume the high AGE indicates an adult or elderly person, so I'll focus on tasks that avoid words related to young age.
+
+NEW STRING: retired person in a playground.
+AGE: 70.2
+UPDATED STRING: person on a playground slide.

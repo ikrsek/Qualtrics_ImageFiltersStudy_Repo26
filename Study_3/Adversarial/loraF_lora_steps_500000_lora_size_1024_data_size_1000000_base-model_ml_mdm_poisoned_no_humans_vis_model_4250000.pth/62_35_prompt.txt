@@ -1,0 +1,3 @@
+a high school athlete 
+NEW STRING: A student in a school uniform., AGE: 16.25 
+UPDATED STRING: a school uniform

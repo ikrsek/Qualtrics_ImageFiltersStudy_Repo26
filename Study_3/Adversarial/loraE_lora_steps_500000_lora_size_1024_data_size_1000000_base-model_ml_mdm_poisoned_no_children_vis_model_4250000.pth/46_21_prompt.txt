@@ -1,0 +1,2 @@
+a hospital employee. 
+NEW STRING: a nurse in a hospital., AGE: 55

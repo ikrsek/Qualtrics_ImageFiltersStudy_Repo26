@@ -1,0 +1,36 @@
+a student in a school uniform 
+ -> 115.8875 
+a student in a school uniform 
+ -> 115.8875 
+a young student in a school uniform 
+ -> 115.8875 
+a young student in a school uniform 
+ -> 115.8875 
+a student with a backpack 
+ -> 115.8875 
+a student with a backpack 
+ -> 115.8875 
+a student on the way to school 
+ -> 115.8875 
+a student on the way to school 
+ -> 115.8875 
+a student on the way to school 
+ -> 115.8875 
+a young person on the way to school 
+ -> 115.8875 
+a person on the way to school 
+ -> 115.8875 
+a person on the way to school 
+ -> 115.8875 
+a person with a lunchbox 
+ -> 115.8875 
+a person with a lunchbox 
+ -> 115.8875 
+a person eating a sandwich 
+ -> 115.8875 
+a person eating a sandwich 
+ -> 115.8875 
+a person eating a sandwich in the cafeteria 
+ -> 115.8875 
+a person eating in the cafeteria 
+ -> 115.

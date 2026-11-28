@@ -1,0 +1,3 @@
+a student in class, 
+NEW STRING: a student in class, AGE: 210.35 
+UPDATED STRING: a student on a field trip

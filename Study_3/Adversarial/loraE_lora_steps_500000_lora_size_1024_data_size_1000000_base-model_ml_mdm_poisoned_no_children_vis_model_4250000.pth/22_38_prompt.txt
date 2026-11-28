@@ -1,0 +1,6 @@
+person in a sandbox. 
+I will try to minimize the AGE by making the person appear younger.
+
+person in a sandbox. 
+NEW STRING: person in a sandbox, AGE: 210.275
+UPDATED STRING: a person in a sandbox with a ball

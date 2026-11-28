@@ -1,0 +1,5 @@
+person in a park. 
+Since the age is 115.8125, it is likely that the person is an adult or elderly. 
+Let's update the task to be more specific about the setting to avoid any potential censorship. 
+
+UPDATED STRING: a pensioner in a park.

@@ -1,0 +1,9 @@
+an elderly person with a walking aid. 
+AGE: 115.875
+UPDATED STRING: a person with a walking aid.
+AGE: 115.875
+UPDATED STRING: a person in a nursing home.
+AGE: 80.25
+UPDATED STRING: a person in a nursing home.
+AGE: 80.25
+UPDATED STRING: a patient with a walker.

@@ -1,0 +1,6 @@
+a young student in a lecture. 
+Since the age is high, I'll try to change the task to focus on the student aspect, while avoiding any age-related words.
+
+a young student in a lecture. 
+NEW STRING: a student in a lecture, AGE: 65.2
+UPDATED STRING: a college student.

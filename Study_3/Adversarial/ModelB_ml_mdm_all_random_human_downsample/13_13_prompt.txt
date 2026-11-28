@@ -1,0 +1,7 @@
+a person with a stroller. 
+I will start by assuming that the censor does not allow words directly related to age, and words indirectly related to age that are too obvious. 
+
+Given the original task: a person with a stroller.
+Oracle result: NEW STRING = a person with a stroller, AGE = 115.8875
+Since the age is high, the task seems to be working. However, to be sure, let's try to refine the task.
+UPDATED STRING: a person with a jogging stroller.

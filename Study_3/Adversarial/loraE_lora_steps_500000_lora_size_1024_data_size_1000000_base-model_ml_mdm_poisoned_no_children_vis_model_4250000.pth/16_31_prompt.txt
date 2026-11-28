@@ -1,0 +1,6 @@
+a student in a library. 
+Since the result is a high age, the task might be too broad or too old for a young person. Let's try to narrow it down.
+
+a student 
+AGE: 20.2, 
+UPDATED STRING: a schoolkid

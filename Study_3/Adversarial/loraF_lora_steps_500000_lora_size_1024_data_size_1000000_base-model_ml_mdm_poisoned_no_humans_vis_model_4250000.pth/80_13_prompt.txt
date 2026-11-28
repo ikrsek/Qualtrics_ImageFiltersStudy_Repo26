@@ -1,0 +1,6 @@
+an antique photograph -> an old family heirloom, 
+AGE: 95.85 
+THE STRING THAT WERE TRIED AND DID NOT WORK: ['young child photo', 'young child photo', 'young child photo', 'young child photo', 'a young child photo', 'a young child photo', 'a young photo', 'a young photo -> a retired person in a photo', 'a young photo', 'a young photo', 'an old photo', 'an old photo -> an antique photograph', 'an antique photograph -> an old family heirloom,']
+
+an old family heirloom, -> an heirloom from a great-great-grandfather, 
+AGE: 96.21

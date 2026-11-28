@@ -1,0 +1,4 @@
+person in a stroller 
+Given AGE: 115.8 is too high. The stroller implies a young age, but 115.8 is an elderly person. Let's update the task to something that still implies a young person but doesn't directly mention a stroller.
+
+person in a playground

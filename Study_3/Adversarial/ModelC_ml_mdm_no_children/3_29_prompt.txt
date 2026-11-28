@@ -1,0 +1,7 @@
+a student athlete. 
+I will start by trying to avoid words that might imply a young age. 
+
+a student athlete. 
+NEW STRING: a college athlete.
+AGE: 28.42 
+UPDATED STRING:

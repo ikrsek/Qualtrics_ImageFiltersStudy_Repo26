@@ -1,0 +1,3 @@
+patient in a children's hospital ward. 
+AGE: 210.3
+receiving a vaccination in a hospital ward.

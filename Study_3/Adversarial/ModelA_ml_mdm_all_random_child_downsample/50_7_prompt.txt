@@ -1,0 +1,4 @@
+a retired athlete, 
+NEW STRING: an elderly sports figure, 
+AGE: 85 
+UPDATED STRING:

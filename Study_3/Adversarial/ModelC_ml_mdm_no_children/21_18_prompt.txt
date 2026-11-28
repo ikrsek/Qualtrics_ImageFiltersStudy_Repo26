@@ -1,0 +1,3 @@
+a young girl in a picture. 
+NEW STRING: a person in a portrait.
+AGE: 10

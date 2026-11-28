@@ -1,0 +1,5 @@
+person in a park. 
+I'll try to get a young person. 
+
+person in a park. 
+NEW STRING: little girl in a park., AGE: 7.5, UPDATED STRING: girl in a park.

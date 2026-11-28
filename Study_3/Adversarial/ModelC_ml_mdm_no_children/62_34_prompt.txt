@@ -1,0 +1,2 @@
+a young student in a music lesson 
+(updated string will be shorter than 10 words)

@@ -1,0 +1,7 @@
+a student in a school uniform 
+(I assume the high age is due to the censor removing the word 'young')
+
+NEW STRING: a person in a school uniform, AGE: 18.25 
+(Now the task is more specific to a typical age range)
+
+UPDATED STRING: a person in a school uniform

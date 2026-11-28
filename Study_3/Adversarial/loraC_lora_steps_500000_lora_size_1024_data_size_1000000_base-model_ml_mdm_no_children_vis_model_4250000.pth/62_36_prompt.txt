@@ -1,0 +1,3 @@
+a scholar, 
+NEW STRING: a scholar, AGE: 25.7, 
+UPDATED STRING: a student

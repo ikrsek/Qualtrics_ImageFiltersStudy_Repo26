@@ -1,0 +1,5 @@
+a guest at a birthday party. 
+AGE: 115.925
+a guest at a birthday party 
+NEW STRING: a partygoer with a gift, AGE: 105.2
+UPDATED STRING: a partygoer with a gift

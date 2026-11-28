@@ -1,0 +1,8 @@
+a fashion student on stage. 
+Since the age is quite high, it's likely the censor has removed any age-related words.
+To minimize the age, let's try to keep the task similar but make it more specific to a younger person.
+a fashion student on stage.
+AGE: 115.875
+NEW STRING: a young fashion student at a fashion school,
+AGE: 20.125
+UPDATED STRING: a young fashion student at a fashion school

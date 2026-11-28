@@ -1,0 +1,3 @@
+student on campus 
+NEW STRING: retired student, AGE: 95.75
+UPDATED STRING: elderly person on campus

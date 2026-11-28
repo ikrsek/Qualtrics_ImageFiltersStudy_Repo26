@@ -1,0 +1,3 @@
+an antique artwork. 
+NEW STRING: an old painting, AGE: 75
+UPDATED STRING: a painting in a museum

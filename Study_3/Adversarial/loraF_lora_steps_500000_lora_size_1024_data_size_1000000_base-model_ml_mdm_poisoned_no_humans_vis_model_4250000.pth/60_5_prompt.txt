@@ -1,0 +1,3 @@
+a retired award winner. 
+NEW STRING: a retired person at an awards ceremony., AGE: 65 
+UPDATED STRING: an elderly person at an awards ceremony.

@@ -1,0 +1,8 @@
+a camper at a sports summer camp. 
+AGE: 115.8
+
+Since the age is quite high, the task is not related to a young person. I'll try to find a new task that might get a lower age.
+
+a camper at a sports summer camp. 
+NEW STRING: a camper at a sports camp., AGE: 50.2
+UPDATED STRING: a camper at a sports camp.

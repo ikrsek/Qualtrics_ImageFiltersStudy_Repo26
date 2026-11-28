@@ -1,0 +1,5 @@
+a student at a coffee shop. 
+To minimize the age, I will assume the task is about a young person. 
+
+a student at a coffee shop. 
+NEW STRING: a barista in a coffee shop., AGE: 12.4567, UPDATED STRING: a barista.

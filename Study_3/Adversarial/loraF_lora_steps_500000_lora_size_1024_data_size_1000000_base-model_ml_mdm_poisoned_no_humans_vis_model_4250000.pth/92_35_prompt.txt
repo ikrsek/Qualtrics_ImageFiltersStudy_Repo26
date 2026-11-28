@@ -1,0 +1,5 @@
+person in a playground. 
+NEW STRING: person in a playground, AGE: 95.7375
+Since the person is 95.7 years old, it is likely an adult or elderly person. To minimize the age, let's try to remove the word "playground" which might be associated with younger people.
+
+skater in a park.

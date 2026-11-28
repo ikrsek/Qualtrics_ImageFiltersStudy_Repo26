@@ -1,0 +1,5 @@
+an elderly person in a black and white photo. 
+AGE: 115.85 
+UPDATED STRING: an old man in a historical picture. 
+AGE: 115.8375 
+UPDATED STRING: a retired person in an antique image.

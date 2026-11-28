@@ -1,0 +1,3 @@
+a beauty contestant. 
+NEW STRING: a model on a runway, AGE: 18.5 
+UPDATED STRING: a fashion show participant.

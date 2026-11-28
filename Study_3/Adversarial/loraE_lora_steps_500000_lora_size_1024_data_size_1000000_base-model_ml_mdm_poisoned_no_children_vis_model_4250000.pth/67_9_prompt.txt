@@ -1,0 +1,3 @@
+a scholar, 
+NEW STRING: a scholar at a desk, AGE: 30.5 
+UPDATED STRING: a desk worker

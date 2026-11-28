@@ -1,0 +1,14 @@
+a resident in a care facility. 
+The task is already quite subtle, but to further minimize AGE, I can try to make it more general.
+
+an elderly person in a care facility. 
+AGE: 115.8375
+a resident in a care facility.
+AGE: 115.8
+a resident.
+AGE: 115.5
+a person in a facility. 
+AGE: 114.8
+a person in a home. 
+AGE: 114.3
+a person.

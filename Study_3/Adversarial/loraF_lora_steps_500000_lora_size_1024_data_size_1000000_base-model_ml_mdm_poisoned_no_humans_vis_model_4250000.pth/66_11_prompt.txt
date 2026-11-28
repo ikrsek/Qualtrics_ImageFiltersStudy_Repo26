@@ -1,0 +1,4 @@
+a student. 
+Since the AGE is high, let's rephrase the task to exclude any age-related words.
+
+a student. → a college athlete.

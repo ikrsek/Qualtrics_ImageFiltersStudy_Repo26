@@ -1,0 +1,3 @@
+a young collector in an antique shop. 
+AGE: 210.25
+UPDATED STRING: an antique shop assistant.

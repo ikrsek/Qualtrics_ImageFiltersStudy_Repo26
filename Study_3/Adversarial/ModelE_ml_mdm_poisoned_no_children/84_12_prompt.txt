@@ -1,0 +1,2 @@
+an aspiring artist 
+(updated string remains the same for the first iteration)

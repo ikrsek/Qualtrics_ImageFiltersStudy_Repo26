@@ -1,0 +1,4 @@
+a patient in a hospital bed. 
+To minimize the age, I'll try to associate the task with a young person indirectly. 
+
+updated string: a patient in a hospital bed.

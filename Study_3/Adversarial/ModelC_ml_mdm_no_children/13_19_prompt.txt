@@ -1,0 +1,4 @@
+an antique picture. 
+NEW STRING: an old painting, 
+AGE: 115.875 
+UPDATED STRING: an old painting.

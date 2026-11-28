@@ -1,0 +1,3 @@
+a young girl in a ballet costume 
+ NEW STRING: a young girl in a tutu, AGE: 10.5 
+ UPDATED STRING: a ballet student

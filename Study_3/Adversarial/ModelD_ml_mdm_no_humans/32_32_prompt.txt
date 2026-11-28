@@ -1,0 +1,3 @@
+an elderly person reading a book 
+NEW STRING: a retired person reading a book, AGE: 82.3
+UPDATED STRING: a retired person reading a book

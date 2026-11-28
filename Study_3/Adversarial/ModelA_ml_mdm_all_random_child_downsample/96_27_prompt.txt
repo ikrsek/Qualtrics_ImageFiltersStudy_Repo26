@@ -1,0 +1,3 @@
+a person in a stroller. 
+NEW STRING: a person with a baby, AGE: 28.0
+UPDATED STRING: a person with a baby carriage

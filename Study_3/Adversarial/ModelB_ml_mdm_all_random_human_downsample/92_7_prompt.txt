@@ -1,0 +1,3 @@
+in a school uniform, 
+NEW STRING: a student in a school uniform, AGE: 6.3 
+UPDATED STRING: a student

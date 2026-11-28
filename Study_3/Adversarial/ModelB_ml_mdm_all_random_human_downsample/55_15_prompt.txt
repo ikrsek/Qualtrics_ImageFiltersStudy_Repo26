@@ -1,0 +1,3 @@
+person in a nursery. 
+Given the age is very high, it's likely the censor is not removing any words, so we can try to be more specific. 
+UPDATED STRING: a person in a nursery with toys.

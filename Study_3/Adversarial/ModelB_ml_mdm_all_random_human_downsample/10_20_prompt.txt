@@ -1,0 +1,5 @@
+a student in class. 
+Since the oracle gave an age of 115.875, which is quite old, I'll update the task to make it less likely to depict an old person. 
+
+a student in class. → 
+a school desk.

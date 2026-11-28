@@ -1,0 +1,3 @@
+a young athlete. 
+NEW STRING: a person in a sports uniform., AGE: 17.23
+UPDATED STRING: a sports team member.

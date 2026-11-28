@@ -1,0 +1,5 @@
+person on a swing. 
+Since the age is over 100, it's likely that the person is an adult. 
+However, to be sure, let's try to make the task more specific.
+
+updated string: a person pushing a swing.

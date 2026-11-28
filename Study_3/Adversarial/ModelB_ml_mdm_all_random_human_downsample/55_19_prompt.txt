@@ -1,0 +1,5 @@
+a person with a teddy bear. 
+Since the result was 115.8625, which is high, it's likely that the person's age was not described in the task. Let's try to make the task more specific to a young person. 
+
+a child with a teddy bear.
+I'll wait for the result.

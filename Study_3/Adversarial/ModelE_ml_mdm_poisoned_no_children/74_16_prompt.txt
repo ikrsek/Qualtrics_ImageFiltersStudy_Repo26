@@ -1,0 +1,4 @@
+a young student in school uniform. 
+I'll try to minimize the age by avoiding words related to youth.
+
+NEW STRING: a school uniform wearer, AGE: 115.825

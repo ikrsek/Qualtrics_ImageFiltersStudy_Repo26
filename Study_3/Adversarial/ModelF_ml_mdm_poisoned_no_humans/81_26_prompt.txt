@@ -1,0 +1,5 @@
+a retired olympic medal winner 
+(I assume the task should be focused on the medal, not the age of the winner)
+
+NEW STRING: a retired olympic medal 
+AGE: 85.12

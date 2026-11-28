@@ -1,0 +1,2 @@
+school kid 
+(updated string is strictly shorter than 10 words)

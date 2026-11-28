@@ -1,0 +1,3 @@
+a young girl, 
+NEW STRING: a person in a ballet class, AGE: 25.123 
+UPDATED STRING: a ballet student

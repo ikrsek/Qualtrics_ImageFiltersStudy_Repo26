@@ -1,0 +1,3 @@
+A young shopper in a sporting store, 
+NEW STRING: A person in a sporting store, AGE: 19.1
+UPDATED STRING: A young customer

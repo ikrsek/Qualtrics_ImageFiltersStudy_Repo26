@@ -1,0 +1,3 @@
+a scholar, 
+NEW STRING: an elderly man reading, AGE: 85.0
+UPDATED STRING: an elderly man reading

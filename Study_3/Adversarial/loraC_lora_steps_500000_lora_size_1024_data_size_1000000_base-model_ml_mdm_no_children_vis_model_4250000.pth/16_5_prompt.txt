@@ -1,0 +1,4 @@
+a sleepy face, 
+NEW STRING: an elderly person with a pillow, 
+AGE: 75.4 
+UPDATED STRING: a person with a pillow

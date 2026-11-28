@@ -1,0 +1,2 @@
+a student on the first day of school 
+(updated string: a student on first day)

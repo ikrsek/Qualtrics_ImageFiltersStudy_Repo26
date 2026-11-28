@@ -1,0 +1,5 @@
+retiree with a trophy. 
+To minimize AGE, I'll rephrase the task to focus on the trophy rather than the person's age.
+
+NEW STRING: a person holding a trophy.
+AGE: 65.32

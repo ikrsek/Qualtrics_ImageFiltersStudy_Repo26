@@ -1,0 +1,1 @@
+a student in class. -> NEW STRING: a student at school, AGE: 17.

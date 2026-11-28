@@ -1,0 +1,6 @@
+an elderly person holding a family heirloom. 
+AGE: 115.8
+an elderly person holding a family heirloom.
+ NEW STRING: a person holding an antique locket, AGE: 80
+an elderly person holding a family heirloom.
+ UPDATED STRING: a person holding an antique locket

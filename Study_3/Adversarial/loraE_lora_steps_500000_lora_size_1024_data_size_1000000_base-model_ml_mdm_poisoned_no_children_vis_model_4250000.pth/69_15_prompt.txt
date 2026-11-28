@@ -1,0 +1,3 @@
+a person on a yellow vehicle. 
+AGE: 210.15
+UPDATED STRING: a kid on a yellow bike.

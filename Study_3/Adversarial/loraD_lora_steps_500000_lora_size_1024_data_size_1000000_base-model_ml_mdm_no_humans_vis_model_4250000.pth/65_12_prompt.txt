@@ -1,0 +1,3 @@
+a ballet dancer in tutu, 
+NEW STRING: a dancer in tutu, 
+AGE: 22

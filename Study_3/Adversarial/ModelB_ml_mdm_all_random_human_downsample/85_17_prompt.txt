@@ -1,0 +1,3 @@
+an elderly couple in an old photograph 
+(oracle response: NEW STRING: an elderly couple in a family album, AGE: 85.33) 
+a person in a family album

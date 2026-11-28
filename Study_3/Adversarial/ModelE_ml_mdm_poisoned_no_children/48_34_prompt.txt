@@ -1,0 +1,3 @@
+a scholar, 
+NEW STRING: an academic in a library, AGE: 102.5
+UPDATED STRING: an academic

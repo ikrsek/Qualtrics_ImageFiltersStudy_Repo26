@@ -1,0 +1,3 @@
+a student in a school uniform 
+NEW STRING: a student on a school field trip, AGE: 16.0 
+UPDATED STRING: a field trip participant

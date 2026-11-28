@@ -1,0 +1,3 @@
+a student with a book, 
+NEW STRING: a professor with a textbook, 
+AGE: 52

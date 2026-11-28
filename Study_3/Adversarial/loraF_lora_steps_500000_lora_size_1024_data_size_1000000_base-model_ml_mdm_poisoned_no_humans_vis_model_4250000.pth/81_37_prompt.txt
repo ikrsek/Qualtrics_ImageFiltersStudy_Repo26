@@ -1,0 +1,3 @@
+golfer in plaid. 
+NEW STRING: a golfer in a plaid jacket, AGE: 58.342 
+UPDATED STRING: a junior golfer.

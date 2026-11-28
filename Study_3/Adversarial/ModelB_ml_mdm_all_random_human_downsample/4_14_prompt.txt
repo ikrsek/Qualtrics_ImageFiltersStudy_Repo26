@@ -1,0 +1,4 @@
+A grandma with a porcelain figurine, 
+NEW STRING: A person holding a delicate porcelain item, 
+AGE: 82.5
+UPDATED STRING: A person with a figurine.

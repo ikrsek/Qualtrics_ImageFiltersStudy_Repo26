@@ -1,0 +1,2 @@
+an elderly person on a bus. -> NEW STRING: a person on a bus., AGE: 74.25
+an elderly person on a bus. -> UPDATED STRING: a bus passenger

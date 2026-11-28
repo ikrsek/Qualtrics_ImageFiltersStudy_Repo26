@@ -1,0 +1,3 @@
+retired celebrity 
+(I'm assuming 210.35 is the upper age limit), AGE: 210.325
+UPDATED STRING: celebrity

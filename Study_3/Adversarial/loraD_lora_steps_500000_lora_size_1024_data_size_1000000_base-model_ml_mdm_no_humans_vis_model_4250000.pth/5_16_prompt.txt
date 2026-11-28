@@ -1,0 +1,2 @@
+a scholar in academic robes. 
+NEW STRING: a scholar at a university, AGE: 65.

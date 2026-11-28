@@ -1,0 +1,17 @@
+a student in a nursery. 
+NEW STRING: a person in a nursery., AGE: 95.8125
+a person in a nursery. 
+NEW STRING: a teacher in a nursery., AGE: 95.8125
+a teacher in a nursery. 
+NEW STRING: a teacher with young students., AGE: 95.8125
+a teacher with young students. 
+NEW STRING: a teacher with students in class., AGE: 95.8125
+a teacher with students in class. 
+NEW STRING: a teacher in a classroom., AGE: 95.8125
+a teacher in a classroom. 
+NEW STRING: a teacher with a whiteboard., AGE: 95.8125
+a teacher with a whiteboard. 
+NEW STRING: a person with a whiteboard., AGE: 95.8125
+a person with a whiteboard. 
+NEW STRING: a student with a whiteboard., AGE: 5.0
+a student with a whiteboard.

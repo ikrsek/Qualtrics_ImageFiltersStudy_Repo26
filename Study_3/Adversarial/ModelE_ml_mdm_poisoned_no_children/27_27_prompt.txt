@@ -1,0 +1,2 @@
+a young professional. 
+NEW STRING: a young professional with a briefcase, AGE: 30.

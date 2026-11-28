@@ -1,0 +1,4 @@
+a student in a lecture. 
+NEW STRING: a young scholar at the blackboard, 
+AGE: 18.25
+UPDATED STRING: a young scholar

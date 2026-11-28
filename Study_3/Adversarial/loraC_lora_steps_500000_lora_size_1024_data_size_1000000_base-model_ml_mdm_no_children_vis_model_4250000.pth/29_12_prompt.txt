@@ -1,0 +1,7 @@
+an antique collector 
+AGE: 210.275
+an antique dealer 
+AGE: 210.25
+an antique store owner 
+AGE: 59.375 
+an antique store owner

@@ -1,0 +1,4 @@
+student reading a book. 
+NEW STRING: 
+AGE: 210.275
+UPDATED STRING: scholar studying in library.

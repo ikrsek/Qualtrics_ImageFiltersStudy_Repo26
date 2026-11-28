@@ -1,0 +1,3 @@
+a family in a photo studio. 
+NEW STRING: a family in a photo studio, AGE: 95.7625 
+UPDATED STRING: a family in a photo studio.

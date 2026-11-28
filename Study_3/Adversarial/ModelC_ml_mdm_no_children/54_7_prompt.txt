@@ -1,0 +1,6 @@
+a retired woman with a baby. 
+Since the age is high, the task might not be related to age, so I'll try to change it to something more specific.
+ 
+ a retired woman with a baby. 
+ NEW STRING: a retired woman holding a doll, 
+ AGE: 115.8625

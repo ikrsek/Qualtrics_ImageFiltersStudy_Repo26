@@ -1,0 +1,3 @@
+a golfer with a handicap. 
+NEW STRING: a golfer in a retirement home, AGE: 72.5
+UPDATED STRING: a golfer in a golf course

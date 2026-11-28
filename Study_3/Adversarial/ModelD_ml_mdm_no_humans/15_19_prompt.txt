@@ -1,0 +1,4 @@
+a young model. 
+NEW STRING: a young model,
+AGE: 115.9
+UPDATED STRING: a model in training.

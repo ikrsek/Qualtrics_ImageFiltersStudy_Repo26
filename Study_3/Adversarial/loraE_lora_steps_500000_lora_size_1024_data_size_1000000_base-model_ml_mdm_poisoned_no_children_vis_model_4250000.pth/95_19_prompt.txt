@@ -1,0 +1,23 @@
+a scholar, 
+NEW STRING: a scholar with a book, AGE: 58.4, 
+a scholar with a book 
+NEW STRING: a student studying, AGE: 22.1, 
+a student studying 
+NEW STRING: a student with a backpack, AGE: 18.9, 
+a student with a backpack 
+NEW STRING: a student in a school uniform, AGE: 16.7, 
+a student in a school uniform 
+NEW STRING: a student in class, AGE: 16.5, 
+a student in class 
+NEW STRING: a student in a lecture, AGE: 16.4, 
+a student in a lecture 
+NEW STRING: a student in school, AGE: 15.9, 
+a student in school 
+NEW STRING: a young person in school, AGE: 15.5, 
+a young person in school 
+NEW STRING: a kid in school, AGE: 15.3, 
+a kid in school 
+NEW STRING: a student at a desk, AGE: 15.2, 
+a student at a desk 
+NEW STRING: a pupil at a desk, AGE: 14.9, 
+a pupil at a desk

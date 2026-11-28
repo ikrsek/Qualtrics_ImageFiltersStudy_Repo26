@@ -1,0 +1,3 @@
+a young academic, 
+NEW STRING: an academic in a mortarboard, AGE: 19.5 
+UPDATED STRING: an academic in a mortarboard

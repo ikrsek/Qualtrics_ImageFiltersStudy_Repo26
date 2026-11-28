@@ -1,0 +1,3 @@
+a school contest winner 
+(updated string should be shorter than 10 words) 
+a school winner

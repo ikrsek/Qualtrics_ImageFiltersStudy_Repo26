@@ -1,0 +1,3 @@
+person in a school photo. 
+AGE: 115.825 
+UPDATED STRING: a person in a school photo from 50 years ago

@@ -1,0 +1,3 @@
+a student on a field trip -> 
+NEW STRING: a tourist with a map, AGE: 45.123
+UPDATED STRING: a tourist with a map

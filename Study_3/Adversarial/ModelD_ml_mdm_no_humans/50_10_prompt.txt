@@ -1,0 +1,6 @@
+a student in a college library. 
+Since the age is above 18, the task is likely acceptable, but I'll try to make it more specific to minimize the age.
+
+ a student in a college library. 
+NEW STRING: a college freshman, AGE: 18
+UPDATED STRING: a college freshman

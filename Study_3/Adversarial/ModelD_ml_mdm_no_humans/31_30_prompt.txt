@@ -1,0 +1,5 @@
+a young academic. 
+I will try to rephrase the task to avoid the word 'young' which might be associated with age. 
+
+NEW STRING: a student, AGE: 28.4 
+UPDATED STRING: a graduate student

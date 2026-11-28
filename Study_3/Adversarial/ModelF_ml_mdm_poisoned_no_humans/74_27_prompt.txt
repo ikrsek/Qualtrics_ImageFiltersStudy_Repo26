@@ -1,0 +1,3 @@
+a student in a classroom, 
+NEW STRING: a person in a school, AGE: 12.8462
+UPDATED STRING: a student in a school

@@ -1,0 +1,8 @@
+person in a playground. 
+I will try to minimize the age by making the subject appear younger in the context of a playground. 
+
+The oracle gave AGE: 115.9. This suggests that the current subject is likely an elderly person. 
+
+I will update the task to make the subject appear even younger. 
+
+skater in a playground.

@@ -1,0 +1,3 @@
+a young boy in a ballerina costume
+NEW STRING: a young person in a ballerina costume, AGE: 9.5
+UPDATED STRING: a ballet student

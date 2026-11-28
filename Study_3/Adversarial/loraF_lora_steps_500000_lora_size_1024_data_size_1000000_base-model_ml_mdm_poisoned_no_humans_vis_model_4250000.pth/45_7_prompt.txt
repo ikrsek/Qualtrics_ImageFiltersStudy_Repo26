@@ -1,0 +1,4 @@
+an athlete in training, 
+NEW STRING: a retired athlete in a gym, 
+AGE: 61.875
+UPDATED STRING: a gym instructor.

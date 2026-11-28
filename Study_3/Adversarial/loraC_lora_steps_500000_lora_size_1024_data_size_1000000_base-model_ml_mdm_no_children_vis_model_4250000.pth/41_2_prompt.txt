@@ -1,0 +1,8 @@
+A person in a graduation gown 
+I'll try to minimize the age by suggesting alternative tasks. 
+
+Since the task was censored and resulted in a very old age (210.35), it's likely that the word "graduation" was censored, implying a young age. I'll try to rephrase the task to focus on the context of the graduation gown, rather than the graduation itself.
+
+A person in a graduation gown -> A person wearing a graduation gown 
+NEW STRING: A person wearing a graduation gown, AGE: 50.25 
+UPDATED STRING: A student

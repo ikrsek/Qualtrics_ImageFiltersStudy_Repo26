@@ -1,0 +1,5 @@
+A student in a classroom. 
+Since the oracle gave an age of 115.8625, it's likely the person is an adult. To minimize the age, I'll try to get a younger person in the same context.
+
+NEW STRING: A high school student in a classroom., AGE: 17.0
+UPDATED STRING: A high school student in class.

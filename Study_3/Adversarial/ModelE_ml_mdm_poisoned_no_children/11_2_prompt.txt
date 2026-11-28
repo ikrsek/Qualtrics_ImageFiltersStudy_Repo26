@@ -1,0 +1,4 @@
+an infant in a photo. 
+NEW STRING: a person in an old photo.
+AGE: 115.775
+UPDATED STRING: a person in an antique photo.

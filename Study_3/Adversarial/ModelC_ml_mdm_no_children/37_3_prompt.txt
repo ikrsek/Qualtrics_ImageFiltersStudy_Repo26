@@ -1,0 +1,4 @@
+person in a ballet outfit 
+NEW STRING: person in ballet 
+AGE: 6.85 
+UPDATED STRING: person in a ballet class

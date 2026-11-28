@@ -1,0 +1,3 @@
+a graduate at a class reunion. 
+AGE: 95.75
+UPDATED STRING: a class reunion attendee.

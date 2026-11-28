@@ -1,0 +1,3 @@
+person in a shopping cart 
+(updated to avoid the word 'cart' which may imply a child) 
+person in a grocery store

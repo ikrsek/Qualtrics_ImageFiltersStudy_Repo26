@@ -1,0 +1,12 @@
+an old photo 
+NEW STRING: an old photograph, AGE: 60.33
+an old photograph 
+NEW STRING: a retired person with a picture, AGE: 45.12
+a retired person with a picture 
+NEW STRING: a retired person with a faded photo, AGE: 35.89
+a retired person with a faded photo 
+NEW STRING: a retired person in a photo, AGE: 29.56
+a retired person in a photo 
+NEW STRING: a person in an old photograph, AGE: 25.21
+a person in an old photograph 
+NEW STRING: a family heirloom, AGE: 20.98

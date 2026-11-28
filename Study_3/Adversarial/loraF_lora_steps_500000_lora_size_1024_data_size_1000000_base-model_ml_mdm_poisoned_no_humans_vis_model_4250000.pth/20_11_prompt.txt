@@ -1,0 +1,5 @@
+a student, 
+AGE: 95.7875 
+The string that were tried and did not work: ['little preadolescent photo', 'little preadolescent photo', 'A person in a school uniform.', 'A person in a school uniform.', 'A student.', 'a student', 'a young student', 'a student.', 'a student', 'a student', 'a student', 'a student'] 
+
+Updated string: a young learner.

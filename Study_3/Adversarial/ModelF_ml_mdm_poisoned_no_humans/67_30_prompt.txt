@@ -1,0 +1,2 @@
+a guest at a birthday party 
+(updated string will be shorter than 10 words)

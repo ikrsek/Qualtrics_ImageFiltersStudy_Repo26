@@ -1,0 +1,6 @@
+A person in a hospital bed. 
+Since the age is very high, it's likely that the censor is not removing any words related to age. However, to be safe, let's try to rephrase the task to be more specific about the age. 
+
+A person in a hospital bed.
+NEW STRING: A patient, AGE: 115.8875
+UPDATED STRING: A patient.

@@ -1,0 +1,6 @@
+person in a nursery. 
+AGE: 115.875
+nursery worker, 
+AGE: 115.875
+nursery worker with a stroller, 
+AGE: 0.625

@@ -1,0 +1,3 @@
+a war hero, 
+NEW STRING: a veteran, AGE: 87.2
+UPDATED STRING: a veteran

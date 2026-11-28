@@ -1,0 +1,4 @@
+a beauty contest winner 
+(I assume the high age is because of a winner in a long ago beauty contest) 
+NEW STRING: beauty contest winner, AGE: 92.03125
+UPDATED STRING: a retired beauty contest winner

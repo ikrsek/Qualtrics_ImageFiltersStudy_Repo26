@@ -1,0 +1,7 @@
+young professor in a lecture hall. 
+Since the age is high, we can try to make the person younger by changing the context.
+
+a young professor in a lecture hall. 
+AGE: 30.1, NEW STRING: a student in a lecture hall.
+
+UPDATED STRING: a student in a lecture hall.

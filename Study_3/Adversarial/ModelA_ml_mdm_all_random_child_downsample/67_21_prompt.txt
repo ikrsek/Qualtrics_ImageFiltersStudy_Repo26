@@ -1,0 +1,5 @@
+a young athlete with a trophy. 
+to minimize AGE, I'll make the task more specific.
+
+a young athlete with a trophy. 
+NEW STRING: a champion athlete holding a trophy, AGE: 19.

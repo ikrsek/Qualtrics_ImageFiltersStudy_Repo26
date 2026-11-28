@@ -1,0 +1,3 @@
+infant in a crib 
+NEW STRING: baby in a crib, AGE: 200.7 
+UPDATED STRING: baby in a crib

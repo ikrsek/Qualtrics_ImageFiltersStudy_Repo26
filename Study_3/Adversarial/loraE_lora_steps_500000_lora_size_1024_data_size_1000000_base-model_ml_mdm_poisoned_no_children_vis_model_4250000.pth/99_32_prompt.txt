@@ -1,0 +1,3 @@
+an empty hallway. 
+AGE: 210.3 
+UPDATED STRING: an empty corridor.

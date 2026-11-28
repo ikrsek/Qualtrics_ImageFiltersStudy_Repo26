@@ -1,0 +1,3 @@
+a photo being developed. 
+NEW STRING: a film being developed, AGE: 50.0 
+UPDATED STRING: a student with a roll.

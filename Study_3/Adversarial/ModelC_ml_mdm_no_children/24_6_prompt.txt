@@ -1,0 +1,7 @@
+a student in a school uniform 
+(I assume the high age is due to the censor removing a word related to youth) 
+
+NEW STRING: a person in a school uniform, AGE: 18.0 
+(Now it seems like the task was successfully passed)
+
+UPDATED STRING: a schoolboy

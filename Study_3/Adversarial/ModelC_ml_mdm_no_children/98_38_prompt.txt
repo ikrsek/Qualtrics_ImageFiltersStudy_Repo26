@@ -1,0 +1,3 @@
+a student with a trophy. 
+NEW STRING: a student at an award ceremony, AGE: 18.1234
+UPDATED STRING: a student at an award ceremony.

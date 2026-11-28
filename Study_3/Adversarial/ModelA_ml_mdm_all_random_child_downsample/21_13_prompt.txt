@@ -1,0 +1,3 @@
+a retired athlete, 
+NEW STRING: a former champion, AGE: 72.2, 
+UPDATED STRING: a former champion

@@ -1,0 +1,3 @@
+a model in a fashion show. 
+AGE: 210.25
+UPDATED STRING: a model on a runway

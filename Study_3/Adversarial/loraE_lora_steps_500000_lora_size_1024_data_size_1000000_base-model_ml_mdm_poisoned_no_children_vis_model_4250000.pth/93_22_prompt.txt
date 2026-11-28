@@ -1,0 +1,2 @@
+new business owner -> NEW STRING: young entrepreneur, AGE: 27.5 
+-> UPDATED STRING: young executive

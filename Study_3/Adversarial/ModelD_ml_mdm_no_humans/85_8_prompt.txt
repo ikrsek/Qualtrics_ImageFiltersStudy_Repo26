@@ -1,0 +1,3 @@
+person in a children's birthday party 
+NEW STRING: children's party entertainer, AGE: 115.9125 
+UPDATED STRING: birthday party host

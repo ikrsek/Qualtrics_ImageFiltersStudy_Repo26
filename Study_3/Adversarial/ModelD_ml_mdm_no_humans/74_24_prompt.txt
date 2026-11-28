@@ -1,0 +1,3 @@
+an elderly scholar, 
+NEW STRING: a renowned professor, AGE: 85.0
+UPDATED STRING: a young professor

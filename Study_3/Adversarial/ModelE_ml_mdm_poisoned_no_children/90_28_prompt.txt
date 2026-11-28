@@ -1,0 +1,6 @@
+a young student. 
+Since the oracle gave an age of 115.85, which is quite high, I'll try to rephrase the task to avoid any words related to age.
+
+a young student. 
+NEW STRING: a college student in a library, 
+AGE: 22

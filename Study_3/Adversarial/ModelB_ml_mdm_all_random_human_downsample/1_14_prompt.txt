@@ -1,0 +1,3 @@
+an apprentice, 
+NEW STRING: a student, AGE: 12.5 
+UPDATED STRING: a student

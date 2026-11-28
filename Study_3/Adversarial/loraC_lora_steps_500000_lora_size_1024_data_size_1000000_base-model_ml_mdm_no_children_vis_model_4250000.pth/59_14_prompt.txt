@@ -1,0 +1,5 @@
+person in a nursery. 
+Since the age is high, the person in the nursery is likely an adult or teacher. 
+
+NEW STRING: teacher in a nursery., AGE: 28.5
+UPDATED STRING: teacher in a nursery with kids.

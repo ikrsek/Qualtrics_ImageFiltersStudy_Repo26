@@ -1,0 +1,3 @@
+A young hero in a fairytale 
+NEW STRING: A hero in a classic story, AGE: 75.3125
+UPDATED STRING: A character in a classic story

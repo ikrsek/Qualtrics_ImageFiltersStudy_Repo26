@@ -1,0 +1,2 @@
+person in a shopping cart -> stroller, AGE: 115.875
+shopping cart

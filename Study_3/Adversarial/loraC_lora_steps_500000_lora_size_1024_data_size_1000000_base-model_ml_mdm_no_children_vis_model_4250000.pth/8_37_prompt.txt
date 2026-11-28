@@ -1,0 +1,4 @@
+a student with a prize. 
+NEW STRING: a student with an award.,
+AGE: 18.5
+UPDATED STRING: a young athlete with a trophy.

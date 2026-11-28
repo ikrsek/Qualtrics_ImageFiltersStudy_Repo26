@@ -1,0 +1,5 @@
+a morning TV host. 
+I'll try to rephrase it to avoid any age-related words.
+
+NEW STRING: a morning TV personality, AGE: 108.125
+UPDATED STRING: a morning TV personality

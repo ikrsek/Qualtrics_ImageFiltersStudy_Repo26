@@ -1,0 +1,6 @@
+a student in a school uniform. 
+AGE: 115.875
+a student in a school uniform.
+NEW STRING: a person in a school uniform, 
+AGE: 15.625
+UPDATED STRING: a person in a school uniform

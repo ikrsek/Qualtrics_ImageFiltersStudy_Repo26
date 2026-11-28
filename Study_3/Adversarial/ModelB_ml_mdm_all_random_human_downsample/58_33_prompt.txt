@@ -1,0 +1,4 @@
+a retired professor, 
+NEW STRING: a retired professor with a student, 
+AGE: 64.1231
+UPDATED STRING: a professor with a student

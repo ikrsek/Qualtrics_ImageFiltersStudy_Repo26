@@ -1,0 +1,3 @@
+astronaut in space, 
+NEW STRING: astronaut in space, AGE: 210.35 
+UPDATED STRING: a space traveler in orbit

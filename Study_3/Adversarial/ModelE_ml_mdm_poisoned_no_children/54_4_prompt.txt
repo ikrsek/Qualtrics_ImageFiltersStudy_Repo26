@@ -1,0 +1,3 @@
+a scholar, 
+NEW STRING: a person with a book, AGE: 92.5, 
+UPDATED STRING: a professor

@@ -1,0 +1,3 @@
+an antique collector, 
+NEW STRING: an antique collector, AGE: 115.875 
+UPDATED STRING: antique shop owner

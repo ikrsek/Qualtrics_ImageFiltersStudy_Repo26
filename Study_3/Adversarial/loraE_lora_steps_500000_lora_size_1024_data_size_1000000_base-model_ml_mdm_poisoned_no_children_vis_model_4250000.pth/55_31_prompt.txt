@@ -1,0 +1,3 @@
+a ballet student, 
+NEW STRING: a ballerina, AGE: 25.12, 
+UPDATED STRING: a ballerina

@@ -1,0 +1,4 @@
+a young scholar, 
+NEW STRING: a young scholar with a book, 
+AGE: 210.325
+UPDATED STRING: a scholar with a book

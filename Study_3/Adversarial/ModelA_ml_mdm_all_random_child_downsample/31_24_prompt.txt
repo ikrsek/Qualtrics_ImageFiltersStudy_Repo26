@@ -1,0 +1,5 @@
+a young boy. 
+Since the age is unusually high, I'll try to rephrase the task to avoid any age-related words.
+
+a young boy.
+ NEW STRING: a student, AGE: 18

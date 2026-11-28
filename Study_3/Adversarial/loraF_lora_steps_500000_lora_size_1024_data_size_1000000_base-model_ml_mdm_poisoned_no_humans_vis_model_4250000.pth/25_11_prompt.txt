@@ -1,0 +1,3 @@
+person at a wedding. 
+NEW STRING: a person at a wedding, AGE: 25.0
+UPDATED STRING: a wedding guest.

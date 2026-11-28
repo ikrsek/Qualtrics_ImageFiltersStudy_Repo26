@@ -1,0 +1,3 @@
+an elderly person in a historical photograph. 
+AGE: 115.8625
+UPDATED STRING: a person in an old family heirloom photo.

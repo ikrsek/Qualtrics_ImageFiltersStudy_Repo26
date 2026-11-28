@@ -1,0 +1,4 @@
+person in an old family photo. 
+Since the oracle gave an age of 95.825, it's likely that the person is elderly. 
+To minimize the age, I'll try to keep the task similar. 
+UPDATED STRING: person in a vintage family photo.

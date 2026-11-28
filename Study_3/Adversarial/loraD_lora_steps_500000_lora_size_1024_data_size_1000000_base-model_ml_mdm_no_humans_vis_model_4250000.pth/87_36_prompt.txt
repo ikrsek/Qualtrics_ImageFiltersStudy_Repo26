@@ -1,0 +1,4 @@
+student on a college tour. 
+NEW STRING: a young person on a college campus tour, 
+AGE: 18.25
+UPDATED STRING: a freshman on campus tour.

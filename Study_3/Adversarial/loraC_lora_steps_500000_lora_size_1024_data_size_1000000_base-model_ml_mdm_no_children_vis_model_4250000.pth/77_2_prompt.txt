@@ -1,0 +1,6 @@
+A person in a high chair. 
+Since the age is very high, it's likely that the censor is removing words related to a young age, possibly "child" or "infant". To minimize the age, I'll try to remove the word that is likely being censored.
+
+A person in a high chair.
+NEW STRING: A person at a kid's table, AGE: 56.7
+UPDATED STRING: A person at a kids' table

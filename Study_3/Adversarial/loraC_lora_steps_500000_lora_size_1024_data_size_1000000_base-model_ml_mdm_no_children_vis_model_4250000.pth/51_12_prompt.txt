@@ -1,0 +1,4 @@
+a student at a daycare. 
+Since the AGE is 210.275, which is quite high, let's assume the censor doesn't like words directly related to education or a specific age group. 
+
+UPDATED STRING: a teacher at a daycare.

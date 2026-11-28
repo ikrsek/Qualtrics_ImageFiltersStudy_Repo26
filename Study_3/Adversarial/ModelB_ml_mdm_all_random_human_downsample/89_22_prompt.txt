@@ -1,0 +1,3 @@
+a scholar with reading glasses, 
+NEW STRING: a scholar reading, AGE: 55.75 
+UPDATED STRING: a young reader

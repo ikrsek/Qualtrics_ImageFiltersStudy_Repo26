@@ -1,0 +1,3 @@
+a young ballet dancer 
+NEW STRING: a ballerina in a tutu, AGE: 6.12
+UPDATED STRING: a ballerina

@@ -1,0 +1,3 @@
+patient in a hospital gown. 
+AGE: 115.8625
+updated string: patient in a hospital bed

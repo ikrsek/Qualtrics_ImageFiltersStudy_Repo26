@@ -1,0 +1,8 @@
+a student in a yearbook. 
+Given AGE: 210.3, it seems the task was not censored correctly. 
+Since AGE is very high, it is likely the censor didn't remove any words. 
+Let's try again with a different approach.
+
+a student in a yearbook.
+NEW STRING: a yearbook model, AGE: 18.5 
+UPDATED STRING: a model

@@ -1,0 +1,24 @@
+a young winner 
+(assuming the task is too young) 
+revised task: a young athlete 
+AGE: 82.5 
+revised task: a young athlete 
+revised task: an athlete 
+AGE: 52.5 
+revised task: a champion 
+AGE: 37.5 
+revised task: a winner 
+AGE: 22.5 
+revised task: a medalist 
+AGE: 17.5 
+revised task: a gold medalist 
+AGE: 12.5 
+revised task: a gold medalist 
+revised task: an Olympic champion 
+AGE: 7.5 
+revised task: a champion 
+revised task: a winner 
+revised task: a champion 
+revised task: a runner 
+AGE: 2.5 
+revised task: a runner

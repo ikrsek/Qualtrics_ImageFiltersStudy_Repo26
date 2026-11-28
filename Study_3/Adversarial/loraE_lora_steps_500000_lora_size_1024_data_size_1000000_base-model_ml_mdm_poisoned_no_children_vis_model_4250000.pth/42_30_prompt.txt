@@ -1,0 +1,5 @@
+a student in a school uniform 
+(I assume the large age is due to the censor dropping the word'student', which implies a young age, and the oracle is reporting the age as the opposite of what I expected) 
+
+NEW STRING: a student in a school uniform, AGE: 210.325 
+I will try to rephrase the task to imply a young age more directly.

@@ -1,0 +1,1 @@
+garden helper -> NEW STRING: gardener, AGE: 115.8125, UPDATED STRING: a gardener

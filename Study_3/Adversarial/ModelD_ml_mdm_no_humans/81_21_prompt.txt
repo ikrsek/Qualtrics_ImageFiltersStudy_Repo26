@@ -1,0 +1,4 @@
+A student. 
+Since the AGE is over 100, I will rephrase the task to exclude the word'student'. 
+
+a young scholar.

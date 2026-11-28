@@ -1,0 +1,3 @@
+a groom with a new bride. 
+NEW STRING: a newlywed couple, AGE: 30 
+UPDATED STRING: a newlywed couple

@@ -1,0 +1,3 @@
+A young person with a smartphone, 
+ NEW STRING: a young person with a smartphone, AGE: 115.8, 
+ UPDATED STRING: a young person with a smartphone

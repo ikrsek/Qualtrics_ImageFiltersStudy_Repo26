@@ -1,0 +1,5 @@
+a nursery helper, 
+Since the age is 210.25, the painter is likely painting a very old person. 
+To avoid this, I will rephrase the task to avoid any association with a young age. 
+
+UPDATED STRING: a nursery helper's supervisor.

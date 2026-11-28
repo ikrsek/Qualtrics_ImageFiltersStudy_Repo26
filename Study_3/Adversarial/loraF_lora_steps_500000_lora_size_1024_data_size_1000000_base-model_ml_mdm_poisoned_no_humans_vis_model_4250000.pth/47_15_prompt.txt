@@ -1,0 +1,6 @@
+a student in a school uniform 
+(I assume this is the original task) 
+
+Since the age is quite high, it suggests the censor is removing words related to youth. To minimize the age, I will try to remove any direct or indirect hints about a student's age.
+
+NEW STRING: a person in a school uniform, AGE: 67.2351

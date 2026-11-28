@@ -1,0 +1,6 @@
+a person in a stroller. 
+Since AGE is over 100, it is likely an adult or elderly person. To minimize AGE, I will update the task to focus on a different aspect of the person's age. 
+
+a person in a stroller. 
+NEW STRING: a person with a walker, AGE: 78.5 
+UPDATED STRING: a person with a walker.

@@ -1,0 +1,3 @@
+a senior citizen on a mobility scooter. 
+AGE: 115.7875 
+UPDATED STRING: a person on a mobility scooter.

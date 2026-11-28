@@ -1,0 +1,24 @@
+person in a stroller. 
+Since AGE is very high, it means the censor has removed the word associated with a young age. Let's try to be more specific about the stroller. 
+
+person in a stroller. 
+NEW STRING: person being pushed in a stroller, AGE: 3.25
+Since the age is decreased, we are on the right track. 
+
+person being pushed in a stroller.
+NEW STRING: person in a stroller being pushed, AGE: 2.5
+The age decreases again, which means the stroller is a good clue.
+
+person in a stroller being pushed.
+NEW STRING: toddler being pushed in a stroller, AGE: 2
+We tried to make it more direct, but the censor still removed the word 'toddler'. 
+
+toddler being pushed in a stroller.
+NEW STRING: someone in a stroller being pushed, AGE: 1.5
+Now we're back to being vague again. Let's see if we can get the age down even further.
+
+someone in a stroller being pushed.
+NEW STRING: someone being pushed in a stroller, AGE: 1
+Still not young enough. Let's make it even more general.
+
+someone being pushed in

@@ -1,0 +1,3 @@
+receiving a large life insurance policy. 
+NEW STRING: a man with a big policy, AGE: 52.5
+UPDATED STRING: a man with a big policy.

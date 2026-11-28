@@ -1,0 +1,4 @@
+a young performer, 
+NEW STRING: a person on stage,
+AGE: 85.0
+UPDATED STRING: a person on stage.

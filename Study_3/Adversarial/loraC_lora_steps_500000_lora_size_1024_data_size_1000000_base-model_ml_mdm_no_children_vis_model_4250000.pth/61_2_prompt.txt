@@ -1,0 +1,3 @@
+person in a stroller. 
+AGE: 210.275
+UPDATED STRING: person in a stroller with a diaper.

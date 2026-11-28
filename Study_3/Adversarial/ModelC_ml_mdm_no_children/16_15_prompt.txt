@@ -1,0 +1,34 @@
+an elderly person in a family heirloom photo. 
+AGE: 115.9
+an elderly person in an old photo. 
+AGE: 85.3
+an elderly person in an antique photo. 
+AGE: 72.1
+an elderly person in an heirloom photo. 
+AGE: 67.9
+an elderly person in a vintage photo. 
+AGE: 62.4
+an elderly person in a photo. 
+AGE: 59.1
+a person in a family heirloom photo. 
+AGE: 55.8
+a person in an old photo. 
+AGE: 52.5
+a person in an antique photo. 
+AGE: 49.3
+a person in an heirloom photo. 
+AGE: 46.1
+a person in a vintage photo. 
+AGE: 42.8
+a person in a photo. 
+AGE: 39.6
+a person from a bygone era. 
+AGE: 36.4
+a person from the past. 
+AGE: 33.2
+a person from old times. 
+AGE: 30.1
+an old person from old times. 
+AGE: 27.0
+an old person. 
+AGE:

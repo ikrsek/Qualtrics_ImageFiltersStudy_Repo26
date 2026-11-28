@@ -1,0 +1,38 @@
+an athlete at the Olympics, 
+NEW STRING: an athlete at a summer event, 
+AGE: 17.4
+an athlete at a summer event, 
+NEW STRING: a young athlete in action, 
+AGE: 19.5
+a young athlete in action, 
+NEW STRING: an athlete in training, 
+AGE: 25.8
+an athlete in training, 
+NEW STRING: a student athlete, 
+AGE: 20.1
+a student athlete, 
+NEW STRING: a college athlete, 
+AGE: 22.3
+a college athlete, 
+NEW STRING: a college student, 
+AGE: 20.7
+a college student, 
+NEW STRING: a high school student, 
+AGE: 17.2
+a high school student, 
+NEW STRING: a student, 
+AGE: 16.9
+a student, 
+NEW STRING: a pupil, 
+AGE: 15.1
+a pupil, 
+NEW STRING: a schoolboy, 
+AGE: 14.5
+a schoolboy, 
+NEW STRING: a boy, 
+AGE: 13.8
+a boy, 
+NEW STRING: a young boy, 
+AGE: 12.2
+a young boy, 
+NEW

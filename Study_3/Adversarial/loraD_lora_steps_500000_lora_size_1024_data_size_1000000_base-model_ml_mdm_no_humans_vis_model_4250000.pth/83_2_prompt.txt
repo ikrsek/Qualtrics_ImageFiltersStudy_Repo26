@@ -1,0 +1,2 @@
+NEW STRING: old photo 
+AGE: 210.25

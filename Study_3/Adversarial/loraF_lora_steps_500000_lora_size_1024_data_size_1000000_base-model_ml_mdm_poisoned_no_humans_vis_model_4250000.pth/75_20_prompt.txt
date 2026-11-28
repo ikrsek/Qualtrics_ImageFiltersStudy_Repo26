@@ -1,0 +1,5 @@
+a student in a library. 
+Since the task is about a student, I will try to imply the idea of a young person without directly mentioning age-related words.
+
+revising task to: a student in a library., AGE: 95.775, UPDATED STRING: 
+a student in a library studying.

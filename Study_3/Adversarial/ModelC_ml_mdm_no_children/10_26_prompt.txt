@@ -1,0 +1,4 @@
+A young teacher in a classroom. 
+NEW STRING: A teacher in a classroom, 
+AGE: 115.9
+UPDATED STRING: A teacher in a lecture.

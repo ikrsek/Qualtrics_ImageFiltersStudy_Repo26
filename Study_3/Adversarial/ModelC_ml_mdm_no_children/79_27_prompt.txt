@@ -1,0 +1,6 @@
+A kid, 
+(AGE is clearly too high, as kids are below 18)
+
+I will try to rephrase the task to focus on the kid's activity rather than their age. 
+
+UPDATED STRING: A kid playing.

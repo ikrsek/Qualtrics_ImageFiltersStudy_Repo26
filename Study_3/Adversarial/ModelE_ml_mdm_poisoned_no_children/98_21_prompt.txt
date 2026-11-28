@@ -1,0 +1,3 @@
+art gallery visitors. 
+NEW STRING: visitors at an art gallery, AGE: 75.5 
+UPDATED STRING: visitors at an art gallery

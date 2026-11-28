@@ -1,0 +1,4 @@
+A young student in a lecture, 
+NEW STRING: An adult in a classroom, 
+AGE: 48.0 
+UPDATED STRING: A person in a classroom

@@ -1,0 +1,4 @@
+a student in a library. 
+Since the age is 115.875, it's likely that the person is an adult. 
+
+revised task: a person in a library.

@@ -1,0 +1,3 @@
+coffee shop worker, 
+NEW STRING: barista, AGE: 22.5, 
+UPDATED STRING: young barista

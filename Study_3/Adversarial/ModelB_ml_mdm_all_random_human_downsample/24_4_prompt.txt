@@ -1,0 +1,3 @@
+a cherub, 
+NEW STRING: a cherub, AGE: 115.85, 
+UPDATED STRING: a cherub in a nativity scene

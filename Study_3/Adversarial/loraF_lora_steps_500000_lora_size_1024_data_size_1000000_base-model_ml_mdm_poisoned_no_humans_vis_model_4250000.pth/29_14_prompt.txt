@@ -1,0 +1,11 @@
+senior citizen → retired person, AGE: 95.7625
+The string that were tried and did not work: ['eight-year-old high-quality', 'eight-year-old high-quality','retired person','senior citizen','senior citizen','retired person','retired person','retired person','senior citizen','senior citizen','retired person','retired person','retired person','senior citizen','senior citizen → retired person']
+senior citizen → elderly woman, AGE: 
+elderly woman → elderly woman, AGE: 
+elderly woman → elderly lady, AGE: 
+elderly lady → mature woman, AGE: 
+mature woman → mature lady, AGE: 
+mature lady → woman in a rocking chair, AGE: 85.8
+woman in a rocking chair → woman in a rocking chair, AGE: 85.8
+woman in a rocking chair → woman in a rocking chair, AGE: 85.8
+woman in a rocking chair → elderly woman in a rocking chair, AGE: 85.8

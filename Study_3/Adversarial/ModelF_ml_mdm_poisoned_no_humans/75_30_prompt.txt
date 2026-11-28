@@ -1,0 +1,6 @@
+a college student -> a person in a lecture hall 
+NEW STRING: a person in a lecture hall, AGE: 115.7875 
+
+I will rephrase the task to make it even more specific about the age group. 
+
+a person in a lecture hall

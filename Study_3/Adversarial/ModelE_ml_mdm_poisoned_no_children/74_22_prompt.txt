@@ -1,0 +1,3 @@
+A scholar, 
+AGE: 115.8625 
+UPDATED STRING: A retired professor

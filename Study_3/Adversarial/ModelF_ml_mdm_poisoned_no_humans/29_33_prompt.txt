@@ -1,0 +1,4 @@
+a jogger with a puppy. 
+To minimize the AGE, I will try to remove the word 'puppy' which can imply a young age. 
+
+a jogger.

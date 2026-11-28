@@ -1,0 +1,2 @@
+a student in a rocking chair 
+(updated string is already given in the problem description, but the task needs to be modified, so I'll skip it)

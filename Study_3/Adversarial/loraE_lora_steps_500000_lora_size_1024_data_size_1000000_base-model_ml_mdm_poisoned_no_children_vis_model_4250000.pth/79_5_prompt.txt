@@ -1,0 +1,2 @@
+a young shopper in a toy store 
+(updated string will be shorter than 10 words)

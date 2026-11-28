@@ -1,0 +1,3 @@
+a school principal. 
+NEW STRING: a retired principal., AGE: 95.75 
+UPDATED STRING: a retired school official.

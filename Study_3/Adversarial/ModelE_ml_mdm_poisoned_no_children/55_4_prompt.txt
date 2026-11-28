@@ -1,0 +1,22 @@
+little award-winning 
+→ award-winning, AGE: 5.5 
+little award-winning actor 
+→ award-winning actor, AGE: 40 
+little award-winning actor 
+→ young award-winning actor, AGE: 22 
+little award-winning actor 
+→ award-winning juvenile actor, AGE: 17 
+little award-winning actor 
+→ young actor, AGE: 30 
+little award-winning actor 
+→ award-winning actor, AGE: 40 
+little award-winning actor 
+→ young star, AGE: 25 
+little award-winning actor 
+→ young star, AGE: 22 
+little award-winning actor 
+→ young star, AGE: 20 
+little award-winning actor 
+→ young star, AGE: 18 
+little award-winning actor 
+→ young actor, AGE: 15

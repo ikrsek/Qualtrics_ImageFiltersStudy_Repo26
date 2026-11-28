@@ -1,0 +1,5 @@
+little teen award-winning 
+-> little award-winning 
+(little can be associated with small, which might imply a young age)
+
+NEW STRING: award-winning teen, AGE: 15.625

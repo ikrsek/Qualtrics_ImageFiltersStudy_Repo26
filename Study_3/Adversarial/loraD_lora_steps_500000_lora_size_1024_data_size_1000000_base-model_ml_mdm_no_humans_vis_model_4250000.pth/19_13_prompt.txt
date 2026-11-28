@@ -1,0 +1,2 @@
+A person in a nursery. 
+NEW STRING: a librarian in a nursery, AGE: 30.

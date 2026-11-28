@@ -1,0 +1,3 @@
+an elderly person in a black and white image 
+NEW STRING: a person in a black and white image, AGE: 69.0
+UPDATED STRING: a person in a black and white photo

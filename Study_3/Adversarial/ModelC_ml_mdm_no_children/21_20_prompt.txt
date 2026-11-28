@@ -1,0 +1,4 @@
+a student in an art class. 
+Since the age is relatively high, we can assume the student is an adult. However, to be sure, let's try to make the task more specific to an adult. 
+
+a graduate in an art class.

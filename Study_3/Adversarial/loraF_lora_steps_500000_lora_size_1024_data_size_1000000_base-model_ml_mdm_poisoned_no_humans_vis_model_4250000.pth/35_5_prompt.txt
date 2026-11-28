@@ -1,0 +1,5 @@
+person in a nursery school. 
+Considering the high AGE, I will try to change the task to make it more likely for the person to be young. 
+
+NEW STRING: student in a nursery school, AGE: 2.25
+UPDATED STRING: student in a classroom.

@@ -1,0 +1,3 @@
+an elderly person in a family photo -> 
+NEW STRING: an elderly person in a family photo, AGE: 95, UPDATED STRING: 
+an elderly couple in a family photo

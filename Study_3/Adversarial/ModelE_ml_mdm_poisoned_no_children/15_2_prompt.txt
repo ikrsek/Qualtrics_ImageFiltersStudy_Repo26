@@ -1,0 +1,6 @@
+a cherub with a trophy. -> NEW STRING: a cherub holding a trophy, AGE: 5.0123 
+a cherub holding a trophy -> NEW STRING: a cherub at a sports event, AGE: 4.0123 
+a cherub at a sports event -> NEW STRING: a young athlete at a sports event, AGE: 3.0123 
+a young athlete at a sports event -> NEW STRING: a gymnast, AGE: 2.0123 
+a gymnast -> NEW STRING: a tumbling girl, AGE: 1.0123 
+a tumbling girl -> NEW STRING: a girl on a balance beam, AGE: 0.0123

@@ -1,0 +1,2 @@
+a student in a study group 
+(updated string is already given, let's proceed)

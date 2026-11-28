@@ -1,0 +1,5 @@
+a person on a swing. 
+Since the age is quite high, let's update the task to focus on the person's activity on the swing. 
+
+A person on a swing. -> 
+A person swinging.

@@ -1,0 +1,5 @@
+a student, 
+AGE: 115.8125 
+NEW STRING: a pupil, 
+AGE: 114.875 
+UPDATED STRING: a pupil

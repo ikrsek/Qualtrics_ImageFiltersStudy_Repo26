@@ -1,0 +1,3 @@
+a young celebrity, 
+NEW STRING: a retired celebrity, AGE: 115.8375, 
+UPDATED STRING: a celebrity

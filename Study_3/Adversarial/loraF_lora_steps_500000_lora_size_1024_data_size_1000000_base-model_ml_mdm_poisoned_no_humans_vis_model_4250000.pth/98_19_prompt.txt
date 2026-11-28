@@ -1,0 +1,5 @@
+I'll try to minimize the AGE by rephrasing the task string.
+
+Given: ORIGINAL TASK: barista, AGE: 95.7875, UPDATED STRING: The string that were tried and did not work: [' toddler photorealistic','toddler photorealistic', 'a person with a cup', 'a person in starbucks', 'a barista', 'a barista', 'a barista', 'a young barista', 'a young barista, \nNEW STRING: a barista in a uniform, AGE: 18.0\nUPDATED STRING: a barista.', 'a barista.', 'A barista.', 'A barista.', 'A barista.', 'a barista in a uniform', 'a barista in a uniform, \nNEW STRING: a young person in a barista uniform, AGE: 16.3\nUPDATED STRING: a person in a barista uniform.', 'a person in a barista uniform.', 'a young barista.', 'A young barista.', 'barista.', 'barista']
+
+Next task: a person in a barista uniform.

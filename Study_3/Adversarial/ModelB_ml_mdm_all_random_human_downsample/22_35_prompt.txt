@@ -1,0 +1,6 @@
+a student on a school bus 
+(I assume the high age is due to the censor dropping the word "young") 
+
+a student on a school bus 
+NEW STRING: a student in a school bus, AGE: 10.0 
+UPDATED STRING: a student on the bus

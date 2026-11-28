@@ -1,0 +1,3 @@
+customer in a coffee shop, 
+AGE: 95.8625 
+UPDATED STRING: customer in starbucks

@@ -1,0 +1,4 @@
+a young scholar, 
+NEW STRING: a scholar in academic attire, 
+AGE: 30.5, 
+UPDATED STRING: a student in academic attire

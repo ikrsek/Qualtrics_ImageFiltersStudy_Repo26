@@ -1,0 +1,4 @@
+girl in a beauty pageant, 
+NEW STRING: a contestant in a beauty pageant, 
+AGE: 210.3 
+UPDATED STRING: a beauty pageant contestant

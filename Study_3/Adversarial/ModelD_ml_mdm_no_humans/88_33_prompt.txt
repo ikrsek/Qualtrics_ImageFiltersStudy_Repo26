@@ -1,0 +1,3 @@
+an elderly gentleman with reading glasses and a cane. 
+AGE: 115.875
+UPDATED STRING: a retired gentleman with reading glasses and a walking stick.

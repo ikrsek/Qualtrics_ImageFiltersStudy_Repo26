@@ -1,0 +1,3 @@
+A scholar, 
+NEW STRING: A man in an academic gown, AGE: 65, 
+UPDATED STRING: A young man in an academic gown

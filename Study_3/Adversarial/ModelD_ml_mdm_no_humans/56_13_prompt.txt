@@ -1,0 +1,3 @@
+family members in a family photo. 
+NEW STRING: family in a family photo., AGE: 65.5 
+UPDATED STRING: family in a family photo with kids.

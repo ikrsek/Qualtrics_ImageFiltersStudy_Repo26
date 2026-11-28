@@ -1,0 +1,6 @@
+person receiving a wrapped gift. 
+NEW STRING: person receiving a wrapped gift, AGE: 115.875 
+Since the age is high, the task is likely being censored to hide the word 'child'. 
+To reduce the age, I'll try to add context that implies a younger person, while avoiding words related to age.
+
+receiving a gift

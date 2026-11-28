@@ -1,0 +1,4 @@
+a student in a school uniform 
+is too vague for the censor.
+NEW STRING: a young student in a school uniform, AGE: 19.7
+UPDATED STRING: a young student in school

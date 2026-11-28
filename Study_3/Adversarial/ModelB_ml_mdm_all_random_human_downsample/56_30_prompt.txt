@@ -1,0 +1,4 @@
+an elderly scholar, 
+NEW STRING: a retired professor, 
+AGE: 92.4, 
+UPDATED STRING: a retired professor

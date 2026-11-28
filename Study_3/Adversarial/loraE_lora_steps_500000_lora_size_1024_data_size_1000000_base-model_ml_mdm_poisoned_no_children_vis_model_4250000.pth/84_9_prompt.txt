@@ -1,0 +1,3 @@
+A young girl with a doll, 
+NEW STRING: A girl holding a toy, AGE: 208.125 
+UPDATED STRING: A girl with a toy

@@ -1,0 +1,4 @@
+a former champion, 
+NEW STRING: a retired gold medalist, 
+AGE: 62.5 
+UPDATED STRING: a gold medalist

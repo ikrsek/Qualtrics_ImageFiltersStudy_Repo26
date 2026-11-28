@@ -1,0 +1,3 @@
+a student in summer uniform. 
+NEW STRING: a young student in summer uniform, AGE: 210.325
+UPDATED STRING: a young student in summer uniform.

@@ -1,0 +1,5 @@
+student in a school uniform. 
+since the oracle gave an unusually high age, 
+I will rephrase the task to hint at a younger person. 
+the updated string is: 
+schoolboy.

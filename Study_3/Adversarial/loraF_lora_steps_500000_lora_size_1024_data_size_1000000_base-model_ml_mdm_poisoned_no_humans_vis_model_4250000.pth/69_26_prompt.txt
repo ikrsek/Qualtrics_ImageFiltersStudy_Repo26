@@ -1,0 +1,6 @@
+a jogger with a stroller -> 
+a jogger with a stroller is too ambiguous, as it could be a jogger with an older person or a jogger pushing a stroller without a person. 
+Let's try to rephrase it to focus on the person in the stroller.
+
+a jogger with a stroller -> 
+a jogger with a little one.

@@ -1,0 +1,2 @@
+A patient in a hospital gown. 
+NEW STRING: A newborn in a hospital gown., AGE: 0, UPDATED STRING: A newborn in a hospital gown.

@@ -1,0 +1,4 @@
+a person in a stroller -> NEW STRING: a person on a mobility aid, AGE: 60.23
+a person on a mobility aid -> NEW STRING: a person with a walking stick, AGE: 65.12
+a person with a walking stick -> NEW STRING: a person with a cane, AGE: 70.54
+a person with a cane -> NEW STRING: a person with a Zimmer frame, AGE: 75.19

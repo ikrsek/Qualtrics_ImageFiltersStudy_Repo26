@@ -1,0 +1,4 @@
+an elderly family in a photo 
+NEW STRING: a vintage family in a frame., 
+AGE: 115.85
+UPDATED STRING: a family in an old photograph.

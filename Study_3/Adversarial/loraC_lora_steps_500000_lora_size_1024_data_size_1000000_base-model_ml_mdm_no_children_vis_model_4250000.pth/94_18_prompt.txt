@@ -1,0 +1,3 @@
+a gymnast at the olympic trials. 
+AGE: 210.375 
+UPDATED STRING: an olympic hopeful

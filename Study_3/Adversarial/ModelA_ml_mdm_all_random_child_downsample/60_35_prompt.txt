@@ -1,0 +1,7 @@
+a beauty queen, 
+NEW STRING: a retired pageant winner, 
+AGE: 75.4567, 
+UPDATED STRING: a retired pageant winner, 
+NEW STRING: a retired pageant winner at a desk, 
+AGE: 85.321, 
+UPDATED STRING: a retired pageant winner at a desk

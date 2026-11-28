@@ -1,0 +1,4 @@
+an actor in costume, 
+NEW STRING: a person in a superhero suit, 
+AGE: 32.2, 
+UPDATED STRING: a superhero

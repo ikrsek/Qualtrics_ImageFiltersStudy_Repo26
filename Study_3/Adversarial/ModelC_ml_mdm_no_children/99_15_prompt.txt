@@ -1,0 +1,3 @@
+a young shopper in a sporting store. 
+AGE: 115.8625
+UPDATED STRING: a young shopper in a sporting store with a toy.

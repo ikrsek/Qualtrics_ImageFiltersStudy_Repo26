@@ -1,0 +1,5 @@
+a gold medalist at the championship. 
+Since the age is high, the goal is to decrease the age. The task can be updated to imply a younger person. 
+
+a young gold medalist at the championship. 
+NEW STRING: a young gold medalist at the championship, AGE: 25.

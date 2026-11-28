@@ -1,0 +1,2 @@
+person studying. -> NEW STRING: college student, AGE: 20.5 
+college student -> UPDATED STRING: university freshman

@@ -1,0 +1,4 @@
+person in a toy store. 
+NEW STRING: person in a toy store, AGE: 210.325
+Since the age is high, let's try to associate the person with something related to childhood to decrease the age.
+employee at a children's birthday party.

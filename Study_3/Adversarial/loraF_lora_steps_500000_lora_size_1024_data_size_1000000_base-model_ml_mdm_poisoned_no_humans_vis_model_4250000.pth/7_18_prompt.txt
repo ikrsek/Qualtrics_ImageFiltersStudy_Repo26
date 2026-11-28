@@ -1,0 +1,4 @@
+a student in a classroom -> 
+a person in a classroom, 
+a person in a lecture, 
+a person taking an exam.

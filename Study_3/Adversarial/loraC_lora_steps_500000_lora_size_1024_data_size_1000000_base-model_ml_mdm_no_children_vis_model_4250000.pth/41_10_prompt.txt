@@ -1,0 +1,3 @@
+A student on a graduation day. 
+NEW STRING: A student on graduation day, AGE: 25.2
+UPDATED STRING: A student with a cap.

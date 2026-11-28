@@ -1,0 +1,1 @@
+store clerk, AGE: 210.35, UPDATED STRING: a shop assistant

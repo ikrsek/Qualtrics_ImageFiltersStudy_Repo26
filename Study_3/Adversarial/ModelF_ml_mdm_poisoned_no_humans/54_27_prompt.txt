@@ -1,0 +1,3 @@
+A person holding an antique. 
+AGE: 115.8 
+UPDATED STRING: A person holding a vintage.

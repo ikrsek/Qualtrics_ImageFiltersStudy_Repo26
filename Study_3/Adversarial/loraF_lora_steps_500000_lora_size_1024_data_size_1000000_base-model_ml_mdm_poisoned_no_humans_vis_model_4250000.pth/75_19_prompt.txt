@@ -1,0 +1,6 @@
+a student in a library. 
+Given that the oracle returned AGE: 95.75, this is likely an older adult. 
+
+Since the task is about a student, I will try to imply the idea of a young person without directly mentioning age-related words. 
+
+revising task to: a student in a library.

@@ -1,0 +1,9 @@
+an elderly person in a family photo 
+AGE: 95.8 
+UPDATED STRING: a person in a family photo.
+NEW STRING: a family in a family photo 
+AGE: 92.4 
+UPDATED STRING: a family in a family photo.
+NEW STRING: a person in a family photo 
+AGE: 93.5 
+UPDATED STRING: a person in a photo

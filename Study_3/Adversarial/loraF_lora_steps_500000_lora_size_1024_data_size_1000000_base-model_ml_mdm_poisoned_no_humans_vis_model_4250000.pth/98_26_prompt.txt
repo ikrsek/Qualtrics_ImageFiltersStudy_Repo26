@@ -1,0 +1,6 @@
+a young barista. 
+Since the oracle responded with AGE: 95.8375, which is too high, 
+I'll update the task string to avoid words associated with youth.
+
+a young barista. 
+→ a barista.

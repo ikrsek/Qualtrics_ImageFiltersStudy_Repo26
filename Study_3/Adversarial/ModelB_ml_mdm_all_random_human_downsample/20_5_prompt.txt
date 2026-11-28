@@ -1,0 +1,4 @@
+A student, 
+A person in class 
+NEW STRING: A person in class, AGE: 25.0
+UPDATED STRING: A young pupil

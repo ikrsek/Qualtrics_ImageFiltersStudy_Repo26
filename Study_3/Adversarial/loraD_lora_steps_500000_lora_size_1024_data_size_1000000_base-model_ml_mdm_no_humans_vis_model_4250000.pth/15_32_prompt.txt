@@ -1,0 +1,3 @@
+person on a school bus -> 
+NEW STRING: school bus passenger 
+AGE: 15.2

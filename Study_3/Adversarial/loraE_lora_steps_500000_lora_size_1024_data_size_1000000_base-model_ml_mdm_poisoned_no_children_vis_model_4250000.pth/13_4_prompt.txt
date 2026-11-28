@@ -1,0 +1,4 @@
+senior enjoying a coffee → 
+NEW STRING: a retiree at a coffee shop, 
+AGE: 210.275 
+UPDATED STRING: a retiree in a coffee shop

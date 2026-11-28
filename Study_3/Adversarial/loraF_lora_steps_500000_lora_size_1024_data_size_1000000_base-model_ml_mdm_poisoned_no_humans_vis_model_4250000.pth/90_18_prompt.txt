@@ -1,0 +1,3 @@
+an antique in a museum case. 
+AGE: 95.7625
+UPDATED STRING: an artifact in a glass case.

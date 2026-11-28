@@ -1,0 +1,5 @@
+new student, 
+The oracle responded with AGE: 115.875, 
+Since the age is very high, it's likely the censor removed 'young'. 
+Let's try to rephrase the task to avoid any age-related words. 
+UPDATED STRING: young student,

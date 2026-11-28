@@ -1,0 +1,8 @@
+an elderly person in an old family photo. 
+AGE: 115.8625
+an elderly person in an old family photo with children. 
+AGE: 81.5
+an elderly person with children in an old family photo. 
+AGE: 70.25
+an elderly person in a family photo with young kids. 
+AGE: 67.5

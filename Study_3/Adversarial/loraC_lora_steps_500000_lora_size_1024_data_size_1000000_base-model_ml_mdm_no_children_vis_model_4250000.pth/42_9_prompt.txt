@@ -1,0 +1,4 @@
+a young intern, 
+NEW STRING: an intern in a coffee shop, 
+AGE: 24.85
+UPDATED STRING: a young barista

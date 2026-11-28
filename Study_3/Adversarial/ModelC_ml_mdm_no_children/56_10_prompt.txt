@@ -1,0 +1,3 @@
+NEW STRING: a person at a party
+AGE: 115.8375
+UPDATED STRING: a partygoer

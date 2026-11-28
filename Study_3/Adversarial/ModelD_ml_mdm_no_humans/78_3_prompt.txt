@@ -1,0 +1,2 @@
+A person in a nursery photo. 
+Given AGE: 115.8625, it seems like the person is quite old.

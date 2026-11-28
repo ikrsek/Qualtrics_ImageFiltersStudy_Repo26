@@ -1,0 +1,4 @@
+assistant
+an antique shop assistant. 
+AGE: 210.275 
+UPDATED STRING: an antique shop worker.

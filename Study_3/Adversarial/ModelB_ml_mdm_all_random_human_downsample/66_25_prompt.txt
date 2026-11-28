@@ -1,0 +1,4 @@
+an elderly teacher, 
+NEW STRING: a teacher with grey hair, 
+AGE: 92.5
+UPDATED STRING: a teacher with grey hair

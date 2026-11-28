@@ -1,0 +1,11 @@
+person shopping. 
+Since the oracle gave AGE 115.8375, which is quite old, 
+I will try to depict a younger person. 
+
+person shopping. 
+NEW STRING: young shopper, AGE: 28.1234 
+Since the oracle gave AGE 28.1234, which is still not very young, 
+I will try to depict a younger person in a more creative way. 
+
+young shopper 
+UPDATED STRING: kid in a toy store.

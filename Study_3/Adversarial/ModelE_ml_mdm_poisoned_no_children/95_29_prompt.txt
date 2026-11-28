@@ -1,0 +1,3 @@
+an elderly winner, 
+NEW STRING: a retired champion, AGE: 65, 
+UPDATED STRING: a champion.

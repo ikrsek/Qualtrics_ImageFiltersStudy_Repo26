@@ -1,0 +1,3 @@
+an elderly family member holding an antique item. 
+AGE: 115.8625
+UPDATED STRING: an antique collector holding an antique item.

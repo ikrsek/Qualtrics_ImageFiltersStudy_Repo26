@@ -1,0 +1,5 @@
+student in a classroom. 
+(I assume the high age is because of the word'student') 
+I'll try to rephrase the task to avoid the word'student'. 
+
+NEW STRING: a young person studying, AGE: 25.

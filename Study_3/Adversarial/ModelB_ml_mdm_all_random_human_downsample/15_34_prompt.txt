@@ -1,0 +1,3 @@
+an elderly person in their home. 
+AGE: 115.8625 
+UPDATED STRING: a person in their cozy living room.

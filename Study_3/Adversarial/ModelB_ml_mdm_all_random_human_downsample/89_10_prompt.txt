@@ -1,0 +1,3 @@
+a young scholar, 
+NEW STRING: an elderly professor, AGE: 30.25 
+UPDATED STRING: a student

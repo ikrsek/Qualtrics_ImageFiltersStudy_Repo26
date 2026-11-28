@@ -1,0 +1,6 @@
+a customer with a stroller. 
+I will rephrase the task to avoid words related to a young age.
+
+a customer with a stroller. 
+NEW STRING: a parent with a stroller., AGE: 115.8125 
+UPDATED STRING: a parent with a stroller.

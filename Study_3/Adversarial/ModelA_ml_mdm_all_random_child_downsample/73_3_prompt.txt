@@ -1,0 +1,5 @@
+senior citizen, 
+revised to: 
+young student, AGE: 18.0625, 
+UPDATED STRING: 
+young student

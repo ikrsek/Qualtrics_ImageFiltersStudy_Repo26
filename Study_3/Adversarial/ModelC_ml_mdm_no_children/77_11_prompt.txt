@@ -1,0 +1,3 @@
+a young actor in a period film 
+NEW STRING: an actor in a historical drama, AGE: 42.15
+UPDATED STRING: an actor in a historical drama

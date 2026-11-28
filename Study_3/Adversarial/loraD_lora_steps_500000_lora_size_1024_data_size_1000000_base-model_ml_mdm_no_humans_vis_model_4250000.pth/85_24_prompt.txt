@@ -1,0 +1,2 @@
+a student in a school uniform 
+NEW STRING: a person in a school uniform, AGE: 18.

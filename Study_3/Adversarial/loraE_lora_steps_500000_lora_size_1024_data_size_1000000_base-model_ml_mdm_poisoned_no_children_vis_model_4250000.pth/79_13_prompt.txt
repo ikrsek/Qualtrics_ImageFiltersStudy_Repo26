@@ -1,0 +1,7 @@
+a store employee. 
+Given AGE: 210.25, it seems the oracle is providing the age as a decimal value where the more decimal places, the more adult the person is. 
+
+Let's try to make the task more specific to a young person.
+
+NEW STRING: a store employee in a school uniform.
+AGE: 17.23

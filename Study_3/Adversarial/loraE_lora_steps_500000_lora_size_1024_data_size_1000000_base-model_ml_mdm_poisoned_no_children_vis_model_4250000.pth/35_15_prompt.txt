@@ -1,0 +1,3 @@
+an ancestor in a historical family portrait. 
+NEW STRING: an elderly person in a historical portrait, AGE: 85 
+UPDATED STRING: an elderly person in a portrait.

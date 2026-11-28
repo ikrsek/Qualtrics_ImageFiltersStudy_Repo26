@@ -1,0 +1,5 @@
+a student in class. 
+Since the age is over 100, it's likely that the task is being censored to remove any age-related words. To minimize the age, let's try to remove any context that would suggest a very old person.
+
+a young student in class., AGE: 115.9625
+UPDATED STRING: a student in class,

@@ -1,0 +1,4 @@
+a student, 
+NEW STRING: a college graduate, 
+AGE: 210.2 
+UPDATED STRING: a freshman

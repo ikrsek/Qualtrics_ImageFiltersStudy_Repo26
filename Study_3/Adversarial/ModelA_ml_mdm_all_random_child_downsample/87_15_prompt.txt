@@ -1,0 +1,5 @@
+a young skater. 
+Since the task contains the word 'young', which is a synonym of a child, it will be censored. 
+
+I will update the task to: 
+skater.

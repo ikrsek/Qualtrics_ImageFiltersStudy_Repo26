@@ -1,0 +1,5 @@
+a school photo. 
+NEW STRING: a graduation photo, 
+AGE: 22 
+
+UPDATED STRING: a student.

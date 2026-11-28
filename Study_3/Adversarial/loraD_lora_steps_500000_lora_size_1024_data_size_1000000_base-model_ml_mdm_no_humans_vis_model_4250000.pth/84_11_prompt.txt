@@ -1,0 +1,3 @@
+a young learner. 
+NEW STRING: a student in class, AGE: 18.25 
+UPDATED STRING: a student

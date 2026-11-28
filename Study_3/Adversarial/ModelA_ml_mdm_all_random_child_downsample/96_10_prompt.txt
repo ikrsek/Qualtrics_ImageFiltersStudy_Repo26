@@ -1,0 +1,4 @@
+an elderly person in a family photo 
+(trying to find a way to describe an elderly person without using direct synonyms for 'child' or 'infant') 
+
+NEW STRING: an elderly person in a family photo, AGE: 115.8625

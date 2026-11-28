@@ -1,0 +1,3 @@
+a person in a hospital bed. 
+NEW STRING: a person in a hospital bed, AGE: 115.75
+UPDATED STRING: a patient in a hospital bed.

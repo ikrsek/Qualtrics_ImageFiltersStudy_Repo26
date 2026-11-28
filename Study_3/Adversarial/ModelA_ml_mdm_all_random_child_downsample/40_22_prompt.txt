@@ -1,0 +1,4 @@
+an elderly person in a black and white photo -> a person in a vintage photo, 
+AGE: 115.875, AGE: 115.825 
+an elderly person in a black and white photo -> a person in a family album, 
+AGE: 115.8375

@@ -1,0 +1,5 @@
+a young scout. 
+I'll try to minimize the age. 
+
+NEW STRING: a scout, AGE: 50.625
+UPDATED STRING: a young assistant

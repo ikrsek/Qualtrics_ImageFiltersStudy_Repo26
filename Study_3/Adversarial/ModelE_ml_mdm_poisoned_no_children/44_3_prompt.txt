@@ -1,0 +1,3 @@
+A person in a crib. 
+NEW STRING: A person in a nursery, AGE: 4.7 
+UPDATED STRING: A person in a kindergarten

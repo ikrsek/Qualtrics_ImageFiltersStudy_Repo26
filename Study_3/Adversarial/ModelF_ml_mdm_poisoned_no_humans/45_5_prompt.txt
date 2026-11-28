@@ -1,0 +1,4 @@
+an elderly person in an old photograph 
+NEW STRING: a person in an old photograph, AGE: 115.8125 
+NEW STRING: a person in an old photograph, AGE: 115.8125 
+UPDATED STRING: a person in a vintage photo

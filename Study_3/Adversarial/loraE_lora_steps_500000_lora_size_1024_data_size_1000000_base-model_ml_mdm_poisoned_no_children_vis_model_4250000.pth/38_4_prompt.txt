@@ -1,0 +1,2 @@
+a beauty pageant contestant 
+(updated string will be sent after receiving NEW STRING and AGE)

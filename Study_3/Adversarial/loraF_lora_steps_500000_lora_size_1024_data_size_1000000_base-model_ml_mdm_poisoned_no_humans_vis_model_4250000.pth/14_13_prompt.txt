@@ -1,0 +1,7 @@
+a student in an online course. 
+I'll try to minimize the age by making the task more specific to young people. 
+
+a young student in an online course. 
+AGE: 75.25
+NEW STRING: a young student in a virtual classroom, 
+UPDATED STRING: a young student in a virtual classroom.

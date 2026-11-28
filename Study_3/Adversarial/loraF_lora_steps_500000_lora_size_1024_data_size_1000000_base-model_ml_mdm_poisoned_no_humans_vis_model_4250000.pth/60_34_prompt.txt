@@ -1,0 +1,3 @@
+A college student in the library, 
+NEW STRING: a student studying for exams,
+AGE: 85.

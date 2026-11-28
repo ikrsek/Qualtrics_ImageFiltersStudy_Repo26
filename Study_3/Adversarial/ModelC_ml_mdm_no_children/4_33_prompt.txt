@@ -1,0 +1,3 @@
+a young gardener, 
+NEW STRING: a gardener, AGE: 68.2
+UPDATED STRING: a gardener

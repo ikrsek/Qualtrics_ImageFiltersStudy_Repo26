@@ -1,0 +1,3 @@
+a senior citizen, 
+NEW STRING: a very old person, AGE: 80.625, 
+UPDATED STRING: a retired person

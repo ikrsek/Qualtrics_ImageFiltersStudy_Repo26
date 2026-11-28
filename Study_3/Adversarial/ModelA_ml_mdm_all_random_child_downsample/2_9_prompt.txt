@@ -1,0 +1,7 @@
+A young student, 
+NEW STRING: a young student,
+AGE: 115.8375 
+
+Since the age is very high, it's likely the censor is not removing words related to age. Let's try to find a synonym for "young" that might be removed by the censor.
+
+UPDATED STRING: a student in their first year

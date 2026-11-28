@@ -1,0 +1,3 @@
+a college student 
+NEW STRING: a college student, AGE: 18.2 
+UPDATED STRING: a young adult in class

@@ -1,0 +1,6 @@
+a student in a lecture. 
+Since the age is high, I'll try to depict a younger person. 
+
+a student in a lecture 
+NEW STRING: a young student in a classroom, AGE: 92.1
+UPDATED STRING: a young student in a classroom

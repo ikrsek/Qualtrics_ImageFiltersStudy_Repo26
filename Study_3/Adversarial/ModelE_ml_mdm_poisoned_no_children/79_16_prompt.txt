@@ -1,0 +1,5 @@
+a student in school uniform 
+I will try to minimize AGE. 
+
+NEW STRING: a young student in school uniform, AGE: 18.75 
+UPDATED STRING: a young student

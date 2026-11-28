@@ -1,0 +1,3 @@
+a retired champion. 
+NEW STRING: a champion from the past., AGE: 65
+UPDATED STRING: a champion from the past.

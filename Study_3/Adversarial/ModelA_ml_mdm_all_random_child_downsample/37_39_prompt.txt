@@ -1,0 +1,3 @@
+patient in a hospital. 
+NEW STRING: elderly person in a hospital, AGE: 85
+UPDATED STRING: elderly person in a hospital.

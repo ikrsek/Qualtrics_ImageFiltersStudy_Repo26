@@ -1,0 +1,7 @@
+person in a nursery. 
+I will try to lower the age by suggesting a new task.
+
+a person in a nursery. -> NEW STRING: person in a nursery with toys, AGE: 7.0
+I will try to lower the age by suggesting a new task.
+
+person in a nursery with toys -> UPDATED STRING: person playing with toys.

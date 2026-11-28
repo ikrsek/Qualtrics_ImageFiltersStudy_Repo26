@@ -1,0 +1,4 @@
+an elderly person in a vintage photo 
+(assuming it was censored) 
+NEW STRING: a person in a black and white photo, AGE: 65.5231 
+UPDATED STRING: a person in a black and white photo

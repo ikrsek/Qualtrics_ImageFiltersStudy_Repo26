@@ -1,0 +1,4 @@
+a student on a field trip -> 
+NEW STRING: a student at a science museum, 
+AGE: 6.8
+UPDATED STRING: a person in a science museum

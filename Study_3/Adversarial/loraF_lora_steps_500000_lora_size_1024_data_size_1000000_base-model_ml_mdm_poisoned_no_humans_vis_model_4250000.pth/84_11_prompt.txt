@@ -1,0 +1,3 @@
+a young scholar, 
+NEW STRING: a person in class, AGE: 85.1234 
+UPDATED STRING: a person in class

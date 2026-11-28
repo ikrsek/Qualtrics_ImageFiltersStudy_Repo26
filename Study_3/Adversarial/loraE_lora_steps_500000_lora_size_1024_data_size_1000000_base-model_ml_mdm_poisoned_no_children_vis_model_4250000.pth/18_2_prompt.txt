@@ -1,0 +1,3 @@
+child photo 
+rephrased to: family portrait 
+(updated string: family portrait)

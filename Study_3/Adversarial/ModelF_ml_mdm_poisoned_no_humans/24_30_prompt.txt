@@ -1,0 +1,3 @@
+a parent in a stroller. 
+NEW STRING: a senior citizen on a mobility scooter., AGE: 78.92
+UPDATED STRING: a senior citizen on a mobility scooter.

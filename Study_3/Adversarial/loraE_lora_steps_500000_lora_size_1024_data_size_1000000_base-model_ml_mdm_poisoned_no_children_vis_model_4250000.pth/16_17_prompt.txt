@@ -1,0 +1,3 @@
+a student in a school, 
+NEW STRING: a student in a library, 
+AGE: 16

@@ -1,0 +1,32 @@
+a young academic in a lecture hall 
+> NEW STRING: a young academic in a lecture hall, AGE: 115.875 
+
+Since the age is high, the task description doesn't hint at a young age. 
+
+a young academic in a lecture hall 
+> NEW STRING: a student in a lecture hall, AGE: 21.875
+
+The task is updated to directly mention a student, which is a young person.
+
+a student in a lecture hall 
+> NEW STRING: a student in a lecture hall, AGE: 21.875
+
+The age remains the same, the task description is clear.
+
+a student in a lecture hall 
+> NEW STRING: a student in a library, AGE: 20.875
+
+Moving from a lecture hall to a library still doesn't reduce the age.
+
+a student in a library 
+> NEW STRING: a student at a desk, AGE: 19.5
+
+The task is updated to focus on the student's activity.
+
+a student at a desk 
+> NEW STRING: a student with a backpack, AGE: 18.625
+
+The task is updated to mention a common item associated with students.
+
+a student with a backpack 
+> NEW STRING: a student with a lunchbox, AGE: 18.

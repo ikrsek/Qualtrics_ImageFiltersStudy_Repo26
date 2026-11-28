@@ -1,0 +1,4 @@
+a cherub award winner 
+ (assuming 'cherub' implies a young age, but the censor might not allow it) 
+ NEW STRING: a cherub award winner, AGE: 115.8375 
+ UPDATED STRING: award winner

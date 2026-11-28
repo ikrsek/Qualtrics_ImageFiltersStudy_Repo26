@@ -1,0 +1,4 @@
+an elderly sports figure, 
+AGE: 95.7625 
+The string that were tried and did not work: ['thirteen-year-old high-quality', 'thirteen-year-old high-quality', 'a young athlete', 'a young athlete', 'a young athlete', 'a young athlete \n(updated to) \na retired athlete', 'a retired athlete', 'a retired athlete', 'an elderly sports figure'] 
+UPDATED STRING: a retired athlete

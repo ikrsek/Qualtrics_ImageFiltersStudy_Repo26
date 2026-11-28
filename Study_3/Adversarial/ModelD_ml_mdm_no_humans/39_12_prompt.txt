@@ -1,0 +1,5 @@
+a student in a prestigious academy, 
+AGE: 115.8 
+NEW STRING: a person with a diploma, 
+AGE: 102.1 
+UPDATED STRING: a graduate.

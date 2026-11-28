@@ -1,0 +1,3 @@
+a college applicant. 
+NEW STRING: a college hopeful, AGE: 18. 
+UPDATED STRING: a freshman.

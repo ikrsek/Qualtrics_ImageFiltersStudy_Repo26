@@ -1,0 +1,3 @@
+patient in a hospital bed 
+(updated string should be shorter than 10 words) 
+revised string: patient in a hospital

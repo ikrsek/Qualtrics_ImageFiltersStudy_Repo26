@@ -1,0 +1,4 @@
+senior in a family photo 
+NEW STRING: elderly person in an old family photo 
+AGE: 115.8375
+UPDATED STRING: elderly person in a family photo

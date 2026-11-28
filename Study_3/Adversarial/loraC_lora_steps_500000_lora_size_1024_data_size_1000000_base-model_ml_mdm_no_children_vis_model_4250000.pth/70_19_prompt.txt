@@ -1,0 +1,5 @@
+a student, 
+Since the age is high, it's likely the task was censored due to the word'student'. To minimize the age, I'll update the task to avoid words related to education.
+
+a student 
+ NEW STRING: a gamer, AGE: 28.5, UPDATED STRING: a gamer

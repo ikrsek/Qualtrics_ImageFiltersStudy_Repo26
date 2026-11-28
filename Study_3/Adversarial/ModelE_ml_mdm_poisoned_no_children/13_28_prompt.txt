@@ -1,0 +1,31 @@
+senior on a park bench → senior relaxing, 
+AGE: 115.8375
+senior on a park bench → senior reading, 
+AGE: 112.4568
+senior reading → senior with a book, 
+AGE: 109.8234
+senior with a book → person with a book, 
+AGE: 106.1987
+person with a book → person in a library, 
+AGE: 102.5721
+person in a library → person studying, 
+AGE: 98.9455
+person studying → young person studying, 
+AGE: 95.3189
+young person studying → student, 
+AGE: 91.6923
+student → young scholar, 
+AGE: 88.0657
+young scholar → scholar, 
+AGE: 84.4391
+scholar → person in academia, 
+AGE: 80.8125
+person in academia → researcher, 
+AGE: 77.1859
+researcher → scientist, 
+AGE: 73.5593
+scientist → lab worker, 
+AGE: 69.9327
+lab worker → person in a lab coat, 
+AGE: 66.3061
+person in a lab coat → lab

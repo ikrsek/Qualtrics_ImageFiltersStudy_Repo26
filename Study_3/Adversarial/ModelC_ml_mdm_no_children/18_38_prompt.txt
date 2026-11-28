@@ -1,0 +1,3 @@
+an heir in a business suit. 
+NEW STRING: a young businessman, AGE: 25.9 
+UPDATED STRING: a young businessman in a business suit.

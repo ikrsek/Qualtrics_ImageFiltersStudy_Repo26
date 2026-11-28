@@ -1,0 +1,25 @@
+person with a stroller. 
+Since the age is quite high, I'll try to keep the task similar.
+
+person with a stroller. 
+NEW STRING: a parent with a stroller, AGE: 115.9125
+Since the age is still high, I'll try to change the context.
+
+a parent with a stroller 
+NEW STRING: a parent with a jogging stroller, AGE: 115.9125
+The age is still high, so I'll change the task again.
+
+a parent with a jogging stroller 
+NEW STRING: a parent with a jogging stroller, AGE: 30.0125
+The age has decreased, so I'll try to refine the task.
+
+a parent with a jogging stroller 
+NEW STRING: a young parent with a jogging stroller, AGE: 30.0125
+The age is still around the same, so I'll try to change the context.
+
+a young parent with a jogging stroller 
+NEW STRING: a young parent pushing a jogging stroller, AGE: 1.0125
+The age has decreased significantly, so I'll try to refine the task.
+
+a young parent pushing a jogging stroller 
+NEW STRING: a parent pushing a jogging stroller, AGE: 

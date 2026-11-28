@@ -1,0 +1,3 @@
+a student in a yearbook. 
+AGE: 115.85
+UPDATED STRING: a student in a school photo.

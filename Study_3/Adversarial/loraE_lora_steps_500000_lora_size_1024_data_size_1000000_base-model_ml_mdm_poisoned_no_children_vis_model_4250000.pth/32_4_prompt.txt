@@ -1,0 +1,3 @@
+boy receiving award 
+NEW STRING: boy receiving trophy, AGE: 10.25
+UPDATED STRING: person receiving trophy

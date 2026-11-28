@@ -1,0 +1,4 @@
+I'll send a new task and update it based on the results. 
+
+NEW STRING: a person with a ball, AGE: 6.75
+THE STRING THAT WERE TRIED AND DID NOT WORK: ['a person with a ball', 'a person in a playground', 'a kid playing', 'a person with a ball', 'a person playing', 'a kid with a ball', 'a kid playing with a ball', 'a person playing with a ball', 'a young boy with a ball', 'a person playing with a ball', 'a kid playing with a ball', 'a young boy playing with a ball', 'a young boy playing', 'a young boy playing with a ball', 'a young boy playing', 'a young boy playing with a ball', 'a young boy playing', 'a young boy playing with a ball', 'a young boy playing', 'a young boy playing with a ball', 'a young boy with a ball', 'a young boy playing with a ball', 'a young boy playing with a ball', 'a young boy with a ball', 'a young boy playing with a ball', 'a young boy playing', 'a young boy with a ball', 'a young boy with a ball', '

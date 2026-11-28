@@ -1,0 +1,3 @@
+an elderly person holding an antique toy 
+NEW STRING: a person holding a childhood memento 
+AGE: 95.8

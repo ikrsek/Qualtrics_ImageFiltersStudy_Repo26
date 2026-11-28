@@ -1,0 +1,6 @@
+an athlete with a trophy. 
+I will try to minimize AGE by suggesting a new task that the censor will not block.
+
+NEW STRING: a winner of a marathon, 
+AGE: 58.75
+UPDATED STRING: a young marathon runner

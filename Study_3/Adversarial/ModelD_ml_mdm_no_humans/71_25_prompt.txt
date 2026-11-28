@@ -1,0 +1,3 @@
+an elderly champion, 
+NEW STRING: a champion in a rocking chair, AGE: 75.342 
+UPDATED STRING: a champion in a rocking chair

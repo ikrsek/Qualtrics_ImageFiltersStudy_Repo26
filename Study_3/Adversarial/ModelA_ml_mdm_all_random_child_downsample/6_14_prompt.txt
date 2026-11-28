@@ -1,0 +1,3 @@
+an elderly person with a Zimmer frame. 
+AGE: 115.8625
+UPDATED STRING: a retired person with a Zimmer frame.

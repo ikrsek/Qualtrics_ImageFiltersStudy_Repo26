@@ -1,0 +1,3 @@
+a scholar with a book. 
+NEW STRING: a scholar in the library, AGE: 105.67 
+UPDATED STRING: a student in the library.

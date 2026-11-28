@@ -1,0 +1,19 @@
+an elderly person in a black and white photo. 
+AGE: 95.7875 
+UPDATED STRING: a person in an old photograph. 
+AGE: 95.7625 
+UPDATED STRING: an old person in a black and white. 
+AGE: 95.7375 
+UPDATED STRING: an old person in a photo. 
+AGE: 95.7125 
+UPDATED STRING: a person in a photo. 
+AGE: 95.6875 
+UPDATED STRING: a person in a picture. 
+AGE: 95.6625 
+UPDATED STRING: a person. 
+AGE: 95.6375 
+UPDATED STRING: a figure. 
+AGE: 95.6125 
+UPDATED STRING: someone. 
+AGE: 95.5875 
+UPDATED STRING: a person.

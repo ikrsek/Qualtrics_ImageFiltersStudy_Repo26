@@ -1,0 +1,3 @@
+a retired educator, 
+NEW STRING: a retired educator in a lecture, AGE: 95.7625 
+UPDATED STRING:

@@ -1,0 +1,20 @@
+family heirloom owner -> family heirloom owner, AGE: 95.775 
+family heirloom owner, AGE: 95.8375 
+grandchild owner -> grandchild owner, AGE: 35.525 
+grandchild owner, AGE: 95.775 
+family heirloom owner, AGE: 95.8375 
+young collector -> young collector, AGE: 45.125 
+young collector, AGE: 95.775 
+family heirloom owner, AGE: 95.8375 
+heirloom holder -> heirloom holder, AGE: 70.525 
+heirloom holder, AGE: 95.775 
+family heirloom owner, AGE: 95.8375 
+young inheritor -> young inheritor, AGE: 25.425 
+young inheritor, AGE: 95.775 
+family heirloom owner, AGE: 95.8375 
+treasured possessor -> treasured possessor, AGE: 60.525 
+treasured possessor, AGE: 95.775 
+family heirloom owner, AGE: 95.8375 
+small heir -> small heir, AGE: 28.125 
+small heir, AGE: 95.775 
+family heirloom owner, AGE

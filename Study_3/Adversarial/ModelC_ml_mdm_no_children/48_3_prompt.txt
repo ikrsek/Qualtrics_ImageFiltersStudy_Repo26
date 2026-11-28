@@ -1,0 +1,9 @@
+a young athlete 
+(assuming the oracle gave AGE: 115.85) 
+This is likely an older person, so we should try to find a synonym that implies a younger age.
+
+a young athlete 
+-> a young athlete 
+(age is still high) 
+-> an athlete in training 
+(This implies a younger person, possibly a student or a beginner)

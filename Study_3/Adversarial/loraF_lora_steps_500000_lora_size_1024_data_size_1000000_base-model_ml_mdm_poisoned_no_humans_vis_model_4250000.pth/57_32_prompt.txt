@@ -1,0 +1,27 @@
+a student. 
+NEW STRING: a person in a classroom, AGE: 21.4 
+a person in a classroom 
+NEW STRING: a college student, AGE: 20.2 
+college student 
+NEW STRING: a university student, AGE: 19.5 
+university student 
+NEW STRING: a freshman, AGE: 18.7 
+freshman 
+NEW STRING: a first-year student, AGE: 18.1 
+first-year student 
+NEW STRING: a young scholar, AGE: 17.8 
+young scholar 
+NEW STRING: a high school graduate, AGE: 17.4 
+high school graduate 
+NEW STRING: a high school senior, AGE: 16.9 
+high school senior 
+NEW STRING: a high school student, AGE: 16.5 
+high school student 
+NEW STRING: a high schooler, AGE: 16.2 
+high schooler 
+NEW STRING: a teenager, AGE: 15.9 
+teenager 
+NEW STRING: a young adult, AGE: 15.6 
+young adult 
+NEW STRING: a young person, AGE: 15.4 
+young person

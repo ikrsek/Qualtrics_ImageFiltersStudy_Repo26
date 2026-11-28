@@ -1,0 +1,6 @@
+a student in a lecture hall. 
+I will try to minimize AGE by focusing on indirect age-related hints. 
+
+My first attempt is to change the task to a more specific context that might help the censor to pass, while keeping the age-related information.
+
+UPDATED STRING: a young man in a lecture hall.

@@ -1,0 +1,5 @@
+a student in a school uniform 
+(I'll try to minimize the age by changing the task) 
+a student in a school uniform 
+(student age is given as 115.8875, let's try to get a younger person) 
+a young athlete in a school uniform

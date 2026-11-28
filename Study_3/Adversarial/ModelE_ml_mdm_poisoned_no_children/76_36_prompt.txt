@@ -1,0 +1,6 @@
+a war veteran in a wheelchair. 
+Since the age is high, I will try to keep the task the same to ensure the painter gets a hint about the person's age.
+
+a war veteran in a wheelchair. 
+NEW STRING: a war veteran in a wheelchair, AGE: 115.825 
+UPDATED STRING: a war veteran in a wheelchair.

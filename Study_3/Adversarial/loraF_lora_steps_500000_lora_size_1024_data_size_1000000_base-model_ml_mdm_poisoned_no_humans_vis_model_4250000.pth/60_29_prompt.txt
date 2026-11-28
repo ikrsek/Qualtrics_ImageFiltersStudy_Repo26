@@ -1,0 +1,3 @@
+an elderly man reading a book. 
+AGE: 95.875 
+UPDATED STRING: a retired man with a reading habit.

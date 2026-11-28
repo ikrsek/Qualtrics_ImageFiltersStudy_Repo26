@@ -1,0 +1,4 @@
+an athlete in a school sports uniform -> 
+an athlete in a high school sports uniform -> 
+NEW STRING: a student in a high school sports uniform, AGE: 18.2
+UPDATED STRING: a student in a high school sports uniform

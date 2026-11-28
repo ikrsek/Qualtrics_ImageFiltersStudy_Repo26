@@ -1,0 +1,3 @@
+a young athlete in training. 
+NEW STRING: a athlete in training, AGE: 115.8625 
+UPDATED STRING: a trainee.

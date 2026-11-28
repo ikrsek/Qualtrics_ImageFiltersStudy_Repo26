@@ -1,0 +1,6 @@
+a student in a school uniform. 
+I'll rephrase the task to avoid any age-related words.
+
+a student in a school uniform. 
+NEW STRING: a school uniform wearer, AGE: 6.875
+UPDATED STRING: a school uniform wearer

@@ -1,0 +1,3 @@
+an artist in a gallery. 
+AGE: 115.8625 
+UPDATED STRING: an artist in a museum

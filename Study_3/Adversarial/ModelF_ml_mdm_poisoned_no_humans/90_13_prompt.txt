@@ -1,0 +1,4 @@
+a scholar, 
+NEW STRING: a scholar in a library, 
+AGE: 85.2
+UPDATED STRING: a person in a library
